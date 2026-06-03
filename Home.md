@@ -1,1 +1,20 @@
-Welcome to the oadp-rebase wiki!
+# OADP Rebase Status
+
+_Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-rebasebot/oadp-rebase/actions/workflows/rebase-status-wiki.yaml)_
+
+## [oadp-1.5](Rebase-Status-oadp-1.5)
+
+1/12 repos ready (8%) | 20 errors
+
+- :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
+- :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
+- :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
+- :construction: [Wave 5 — Final Dependents (0/1)](Rebase-Status-oadp-1.5#construction-wave-5--final-dependents-01)
+
+## [oadp-1.6](Rebase-Status-oadp-1.6)
+
+14/18 repos ready (77%) | 4 errors
+
+- :construction: [Wave 4 — Downstream Controllers (3/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-34)
+- :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
+
