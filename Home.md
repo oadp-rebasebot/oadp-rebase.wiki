@@ -4,9 +4,8 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-13/18 repos ready (72%) | 5 errors
+14/18 repos ready (77%) | 4 errors
 
-- :construction: [Wave 1 — Independent Dependencies (2/3)](Rebase-Status-oadp-1.6#construction-wave-1--independent-dependencies-23)
 - :construction: [Wave 4 — Downstream Controllers (3/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-34)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
 
@@ -21,7 +20,7 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-1/13 repos ready (7%) | 37 errors | 1 warnings
+1/13 repos ready (7%) | 35 errors | 1 warnings
 
 > **TODO:** Rebase configs are yet to be added for oadp-1.4
 
@@ -33,7 +32,7 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
 
 ## [oadp-1.3](Rebase-Status-oadp-1.3)
 
-1/13 repos ready (7%) | 37 errors | 4 warnings
+1/13 repos ready (7%) | 35 errors | 4 warnings
 
 > **TODO:** Rebase configs are yet to be added for oadp-1.3
 

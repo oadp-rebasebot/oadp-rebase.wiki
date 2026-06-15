@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-06-15 12:15 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-06-15 20:04 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **2/12 repos ready (16%)** | 19 errors
 
@@ -8,7 +8,7 @@ _Generated 2026-06-15 12:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [kopia](https://github.com/migtools/kopia/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [$UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO](https://github.com/project-velero/kopia/tree/$UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO) | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kopia-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kopia-oadp-1-5) | [#22](https://github.com/migtools/kopia/pull/22) | [✅](https://github.com/oadp-rebasebot/kopia/tree/rebase-bot-oadp-1.5) | [1.25.0 (tc 1.25.8)](https://github.com/migtools/kopia/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kopia) | ✅ | — | — |
+| [kopia](https://github.com/migtools/kopia/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [$UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO](https://github.com/project-velero/kopia/tree/$UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO) | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kopia-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kopia-oadp-1-5) | [#22](https://github.com/migtools/kopia/pull/22) | [✅](https://github.com/oadp-rebasebot/kopia/tree/rebase-bot-oadp-1.5) | [1.25.0 (tc 1.25.8)](https://github.com/migtools/kopia/blob/oadp-1.5/go.mod) | — | ✅ | — | — |
 | [restic](https://github.com/openshift/restic/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | | — | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP |
 
 ## :construction: Wave 2 — Velero Integration (0/1)
@@ -450,7 +450,7 @@ _Generated 2026-06-15 12:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-5) | — | ❌ | [1.25.0 (tc 1.25.8)](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/2 | [2026-06-15](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.5/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `d5a424bd6488` → `1c106642ae3b`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `d5a424bd6488` → `73790ee10c77`
   - [`2c10bb87dc47`](https://github.com/openshift/oadp-operator/commit/2c10bb87dc474e763539e86201bbdcbfe0a728ac) [oadp-1.5] OADP-6500: allow nonadmin.enabled.false (#1912)
   - [`7c035f49f104`](https://github.com/openshift/oadp-operator/commit/7c035f49f10420d258d6439350e389a9137f33c9) Use proper ConfigMap for the repository maintenance job (#1917)
   - [`98bf4f93a16f`](https://github.com/openshift/oadp-operator/commit/98bf4f93a16f101d430e8cb31c474933a7b2c439) Fix DPT Azure Authentication with Velero BSL Secret Format (#1920)
@@ -506,6 +506,11 @@ _Generated 2026-06-15 12:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`583af1785e61`](https://github.com/openshift/oadp-operator/commit/583af1785e61d1e983af80cba73103847158f7a2) 1.5
   - [`f9b1144e24c4`](https://github.com/openshift/oadp-operator/commit/f9b1144e24c4707577cdf112f9ee72744d243ccb) Update references in all places
   - [`1c106642ae3b`](https://github.com/openshift/oadp-operator/commit/1c106642ae3be0de976efcf5acfceb49a86e90bb) Merge pull request #2237 from Joeavaikath/update-hypershift-ref
+  - [`0a9a9e314e9e`](https://github.com/openshift/oadp-operator/commit/0a9a9e314e9e354217127a5d6dcae981b4984cb8) Add ConsoleCLIDownload for oadp-cli (#1997)
+  - [`0a54ec8623b4`](https://github.com/openshift/oadp-operator/commit/0a54ec8623b45645f273121fc03490877707fa02) OADP-7868: Skip CLI/VMDP download setup when Console CRD is absent
+  - [`368c878ed3ef`](https://github.com/openshift/oadp-operator/commit/368c878ed3ef7e2efaf515be7a6611ec5855f13d) Move check to main.go
+  - [`9bece3383b17`](https://github.com/openshift/oadp-operator/commit/9bece3383b1744ac60ba21ffeae65c65bf5b3d94) Pin CLI download fallback image and clarify WATCH_NAMESPACE skip
+  - [`73790ee10c77`](https://github.com/openshift/oadp-operator/commit/73790ee10c77d9591d786a24eea18fa8ea1fe831) Merge pull request #2239 from NicholasYancey/backport-cli-download-1.5
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `87a03c3d2c32`
   - [`a8ce0fe3a458`](https://github.com/openshift/velero/commit/a8ce0fe3a458378eb71c18e76552b805c142b901) Add BSL status check for backup/restore operations.
   - [`8aeb8a2e70ab`](https://github.com/openshift/velero/commit/8aeb8a2e70ab620c2efc3af73dd402bd24a13d8e) Merge pull request #9010 from blackpiglet/7785_1.16
@@ -601,7 +606,7 @@ _Generated 2026-06-15 12:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :x: no rebase config for migtools/oadp-non-admin on branch oadp-1.5
 
 **openshift-velero-plugin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `d5a424bd6488` → `1c106642ae3b`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `d5a424bd6488` → `73790ee10c77`
   - [`2c10bb87dc47`](https://github.com/openshift/oadp-operator/commit/2c10bb87dc474e763539e86201bbdcbfe0a728ac) [oadp-1.5] OADP-6500: allow nonadmin.enabled.false (#1912)
   - [`7c035f49f104`](https://github.com/openshift/oadp-operator/commit/7c035f49f10420d258d6439350e389a9137f33c9) Use proper ConfigMap for the repository maintenance job (#1917)
   - [`98bf4f93a16f`](https://github.com/openshift/oadp-operator/commit/98bf4f93a16f101d430e8cb31c474933a7b2c439) Fix DPT Azure Authentication with Velero BSL Secret Format (#1920)
@@ -657,6 +662,11 @@ _Generated 2026-06-15 12:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`583af1785e61`](https://github.com/openshift/oadp-operator/commit/583af1785e61d1e983af80cba73103847158f7a2) 1.5
   - [`f9b1144e24c4`](https://github.com/openshift/oadp-operator/commit/f9b1144e24c4707577cdf112f9ee72744d243ccb) Update references in all places
   - [`1c106642ae3b`](https://github.com/openshift/oadp-operator/commit/1c106642ae3be0de976efcf5acfceb49a86e90bb) Merge pull request #2237 from Joeavaikath/update-hypershift-ref
+  - [`0a9a9e314e9e`](https://github.com/openshift/oadp-operator/commit/0a9a9e314e9e354217127a5d6dcae981b4984cb8) Add ConsoleCLIDownload for oadp-cli (#1997)
+  - [`0a54ec8623b4`](https://github.com/openshift/oadp-operator/commit/0a54ec8623b45645f273121fc03490877707fa02) OADP-7868: Skip CLI/VMDP download setup when Console CRD is absent
+  - [`368c878ed3ef`](https://github.com/openshift/oadp-operator/commit/368c878ed3ef7e2efaf515be7a6611ec5855f13d) Move check to main.go
+  - [`9bece3383b17`](https://github.com/openshift/oadp-operator/commit/9bece3383b1744ac60ba21ffeae65c65bf5b3d94) Pin CLI download fallback image and clarify WATCH_NAMESPACE skip
+  - [`73790ee10c77`](https://github.com/openshift/oadp-operator/commit/73790ee10c77d9591d786a24eea18fa8ea1fe831) Merge pull request #2239 from NicholasYancey/backport-cli-download-1.5
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `87a03c3d2c32`
   - [`a8ce0fe3a458`](https://github.com/openshift/velero/commit/a8ce0fe3a458378eb71c18e76552b805c142b901) Add BSL status check for backup/restore operations.
   - [`8aeb8a2e70ab`](https://github.com/openshift/velero/commit/8aeb8a2e70ab620c2efc3af73dd402bd24a13d8e) Merge pull request #9010 from blackpiglet/7785_1.16
@@ -767,7 +777,7 @@ _Generated 2026-06-15 12:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`38330e033ca7`](https://github.com/migtools/oadp-non-admin/commit/38330e033ca7e958be133127c603657fb12ba3d2) Konflux: ART: Add LABEL(s) (#321)
   - [`01c719175103`](https://github.com/migtools/oadp-non-admin/commit/01c719175103cbe9a8fdecef0d2c60d3230d79c4) OADP-7565,OADP-7570,OADP-7573: Go 1.25.8 + x/* dependency bumps (#328)
   - [`aad3132759e1`](https://github.com/migtools/oadp-non-admin/commit/aad3132759e11cca157a63a7c33eef0da4a058f2) [oadp-1.5] Fix OADP-7562: handle wildcard in scoped excluded cluster resources (#341)
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `c3b7aa9c48d1` → `1c106642ae3b`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `c3b7aa9c48d1` → `73790ee10c77`
   - [`60eec651974c`](https://github.com/openshift/oadp-operator/commit/60eec651974c7dacd91ae4a7142ff6389d21ec76) Red Hat Konflux update oadp-bundle-oadp-1-5 (#1860)
   - [`9c77a684ae2d`](https://github.com/openshift/oadp-operator/commit/9c77a684ae2da38ecbba2afbf5e8bda454fb28ef) oadp-1.5: Update konflux refernces (#1892)
   - [`afb848a44672`](https://github.com/openshift/oadp-operator/commit/afb848a44672dfe3d8a37f634820bb213dcc2405) [oadp-1.5] Update go mod after velero rebase (#1900)
@@ -828,6 +838,11 @@ _Generated 2026-06-15 12:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`583af1785e61`](https://github.com/openshift/oadp-operator/commit/583af1785e61d1e983af80cba73103847158f7a2) 1.5
   - [`f9b1144e24c4`](https://github.com/openshift/oadp-operator/commit/f9b1144e24c4707577cdf112f9ee72744d243ccb) Update references in all places
   - [`1c106642ae3b`](https://github.com/openshift/oadp-operator/commit/1c106642ae3be0de976efcf5acfceb49a86e90bb) Merge pull request #2237 from Joeavaikath/update-hypershift-ref
+  - [`0a9a9e314e9e`](https://github.com/openshift/oadp-operator/commit/0a9a9e314e9e354217127a5d6dcae981b4984cb8) Add ConsoleCLIDownload for oadp-cli (#1997)
+  - [`0a54ec8623b4`](https://github.com/openshift/oadp-operator/commit/0a54ec8623b45645f273121fc03490877707fa02) OADP-7868: Skip CLI/VMDP download setup when Console CRD is absent
+  - [`368c878ed3ef`](https://github.com/openshift/oadp-operator/commit/368c878ed3ef7e2efaf515be7a6611ec5855f13d) Move check to main.go
+  - [`9bece3383b17`](https://github.com/openshift/oadp-operator/commit/9bece3383b1744ac60ba21ffeae65c65bf5b3d94) Pin CLI download fallback image and clarify WATCH_NAMESPACE skip
+  - [`73790ee10c77`](https://github.com/openshift/oadp-operator/commit/73790ee10c77d9591d786a24eea18fa8ea1fe831) Merge pull request #2239 from NicholasYancey/backport-cli-download-1.5
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `584cf1148a74` → `87a03c3d2c32`
   - [`38a52980cc0f`](https://github.com/openshift/velero/commit/38a52980cc0f25b5cba9058a40a51043d76dc481) Issue #8772 ensure pv removed (#8777)
   - [`0d27d5258ff7`](https://github.com/openshift/velero/commit/0d27d5258ff72606bf2b193e1f7fc338d7992bfc) issue8720: log doesn't show pv name (#8771)
