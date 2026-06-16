@@ -27,9 +27,10 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
   • Wave 5 — Final Dependents (0/3)
 
 :memo: Open rebase PRs:
-  • <https://github.com/migtools/oadp-non-admin/pull/348|oadp-non-admin #348> — Wave 4 (2026-06-15)
+  • oadp-non-admin #348 — Wave 4 (2026-06-15)
+    https://github.com/migtools/oadp-non-admin/pull/348
 
-<https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6|Full status>
+Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
 
 </details>
@@ -65,11 +66,14 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
   • Wave 5 — Final Dependents (0/1)
 
 :memo: Open rebase PRs:
-  • <https://github.com/migtools/kopia/pull/22|kopia #22> — Wave 1 (2026-04-20)
-  • <https://github.com/openshift/velero/pull/476|velero #476> — Wave 2 (2026-02-24)
-  • <https://github.com/openshift/oadp-operator/pull/2116|oadp-operator #2116> — Wave 3 (2026-03-11)
+  • kopia #22 — Wave 1 (2026-04-20)
+    https://github.com/migtools/kopia/pull/22
+  • velero #476 — Wave 2 (2026-02-24)
+    https://github.com/openshift/velero/pull/476
+  • oadp-operator #2116 — Wave 3 (2026-03-11)
+    https://github.com/openshift/oadp-operator/pull/2116
 
-<https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5|Full status>
+Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5
 ```
 
 </details>
@@ -100,7 +104,7 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
   • Wave 4 — Downstream Controllers (0/2)
   • Wave 5 — Final Dependents (0/1)
 
-<https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4|Full status>
+Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
 
 </details>
@@ -131,7 +135,7 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
   • Wave 4 — Downstream Controllers (0/2)
   • Wave 5 — Final Dependents (0/1)
 
-<https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.3|Full status>
+Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.3
 ```
 
 </details>
