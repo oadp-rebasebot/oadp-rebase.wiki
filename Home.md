@@ -4,31 +4,29 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-14/18 repos ready (77%) | 4 error(s)
+16/18 repos ready (88%) | 2 error(s)
 
-> Latest PR: [oadp-non-admin #348](https://github.com/migtools/oadp-non-admin/pull/348) Wave 4 · **today**
+> Latest PR: [kubevirt-datamover-plugin #21](https://github.com/migtools/kubevirt-datamover-plugin/pull/21) Wave 5 · **today**
 
-- :construction: [Wave 4 — Downstream Controllers (3/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-34)
-- :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
+- :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-13)
 
 **Open rebase PRs:**
 
-- [oadp-non-admin #348](https://github.com/migtools/oadp-non-admin/pull/348) — Wave 4 (2026-06-15)
+- [kubevirt-datamover-plugin #21](https://github.com/migtools/kubevirt-datamover-plugin/pull/21) — Wave 5 (2026-06-16)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-14/18 repos ready (77%) | 4 error(s)
+16/18 repos ready (88%) | 2 error(s)
 
 :construction: Waves needing attention:
-  • Wave 4 — Downstream Controllers (3/4)
-  • Wave 5 — Final Dependents (0/3)
+  • Wave 5 — Final Dependents (1/3)
 
 :memo: Open rebase PRs:
-  • oadp-non-admin #348 — Wave 4 (2026-06-15)
-    https://github.com/migtools/oadp-non-admin/pull/348
+  • kubevirt-datamover-plugin #21 — Wave 5 (2026-06-16)
+    https://github.com/migtools/kubevirt-datamover-plugin/pull/21
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
@@ -39,7 +37,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 2/12 repos ready (16%) | 19 error(s)
 
-> Latest PR: [kopia #22](https://github.com/migtools/kopia/pull/22) Wave 1 · **57 days ago**
+> Latest PR: [kopia #22](https://github.com/migtools/kopia/pull/22) Wave 1 · **58 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (1/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-17)
