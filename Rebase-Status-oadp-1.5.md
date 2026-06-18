@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-06-18 11:12 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **2/12 repos ready (16%)** | 19 errors
 
@@ -450,7 +450,7 @@ _Generated 2026-06-18 11:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-5) | — | ❌ | [1.25.0 (tc 1.25.8)](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/2 | [2026-06-18](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.5/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `d5a424bd6488` → `e86dabb4a488`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `d5a424bd6488` → `ba750a922c3d`
   - [`2c10bb87dc47`](https://github.com/openshift/oadp-operator/commit/2c10bb87dc474e763539e86201bbdcbfe0a728ac) [oadp-1.5] OADP-6500: allow nonadmin.enabled.false (#1912)
   - [`7c035f49f104`](https://github.com/openshift/oadp-operator/commit/7c035f49f10420d258d6439350e389a9137f33c9) Use proper ConfigMap for the repository maintenance job (#1917)
   - [`98bf4f93a16f`](https://github.com/openshift/oadp-operator/commit/98bf4f93a16f101d430e8cb31c474933a7b2c439) Fix DPT Azure Authentication with Velero BSL Secret Format (#1920)
@@ -520,6 +520,8 @@ _Generated 2026-06-18 11:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`1e40492e27c9`](https://github.com/openshift/oadp-operator/commit/1e40492e27c9a7d5963cc08c270f143581bd8965) Merge pull request #2240 from NicholasYancey/backport-cli-e2e-1.5
   - [`1682f29d6394`](https://github.com/openshift/oadp-operator/commit/1682f29d63949832ec7790f7e29937970cc63d58) inspiration #2007
   - [`e86dabb4a488`](https://github.com/openshift/oadp-operator/commit/e86dabb4a488397a1847beae16259d05701956f4) Merge pull request #2243 from weshayutin/nuke_must_gather15
+  - [`987418899edb`](https://github.com/openshift/oadp-operator/commit/987418899edbf21a62019d65fef23226e4ea9d0e) Add oadp-cli-binaries-rhel9 to image refs for oadp-1.5
+  - [`ba750a922c3d`](https://github.com/openshift/oadp-operator/commit/ba750a922c3dce0cc19043af43b129ec0b349e8e) Merge pull request #2247 from NicholasYancey/oadp-1.5-cli-binaries-image-ref
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `87a03c3d2c32`
   - [`a8ce0fe3a458`](https://github.com/openshift/velero/commit/a8ce0fe3a458378eb71c18e76552b805c142b901) Add BSL status check for backup/restore operations.
   - [`8aeb8a2e70ab`](https://github.com/openshift/velero/commit/8aeb8a2e70ab620c2efc3af73dd402bd24a13d8e) Merge pull request #9010 from blackpiglet/7785_1.16
@@ -615,7 +617,7 @@ _Generated 2026-06-18 11:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :x: no rebase config for migtools/oadp-non-admin on branch oadp-1.5
 
 **openshift-velero-plugin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `d5a424bd6488` → `e86dabb4a488`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `d5a424bd6488` → `ba750a922c3d`
   - [`2c10bb87dc47`](https://github.com/openshift/oadp-operator/commit/2c10bb87dc474e763539e86201bbdcbfe0a728ac) [oadp-1.5] OADP-6500: allow nonadmin.enabled.false (#1912)
   - [`7c035f49f104`](https://github.com/openshift/oadp-operator/commit/7c035f49f10420d258d6439350e389a9137f33c9) Use proper ConfigMap for the repository maintenance job (#1917)
   - [`98bf4f93a16f`](https://github.com/openshift/oadp-operator/commit/98bf4f93a16f101d430e8cb31c474933a7b2c439) Fix DPT Azure Authentication with Velero BSL Secret Format (#1920)
@@ -685,6 +687,8 @@ _Generated 2026-06-18 11:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`1e40492e27c9`](https://github.com/openshift/oadp-operator/commit/1e40492e27c9a7d5963cc08c270f143581bd8965) Merge pull request #2240 from NicholasYancey/backport-cli-e2e-1.5
   - [`1682f29d6394`](https://github.com/openshift/oadp-operator/commit/1682f29d63949832ec7790f7e29937970cc63d58) inspiration #2007
   - [`e86dabb4a488`](https://github.com/openshift/oadp-operator/commit/e86dabb4a488397a1847beae16259d05701956f4) Merge pull request #2243 from weshayutin/nuke_must_gather15
+  - [`987418899edb`](https://github.com/openshift/oadp-operator/commit/987418899edbf21a62019d65fef23226e4ea9d0e) Add oadp-cli-binaries-rhel9 to image refs for oadp-1.5
+  - [`ba750a922c3d`](https://github.com/openshift/oadp-operator/commit/ba750a922c3dce0cc19043af43b129ec0b349e8e) Merge pull request #2247 from NicholasYancey/oadp-1.5-cli-binaries-image-ref
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `87a03c3d2c32`
   - [`a8ce0fe3a458`](https://github.com/openshift/velero/commit/a8ce0fe3a458378eb71c18e76552b805c142b901) Add BSL status check for backup/restore operations.
   - [`8aeb8a2e70ab`](https://github.com/openshift/velero/commit/8aeb8a2e70ab620c2efc3af73dd402bd24a13d8e) Merge pull request #9010 from blackpiglet/7785_1.16
@@ -795,7 +799,7 @@ _Generated 2026-06-18 11:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`38330e033ca7`](https://github.com/migtools/oadp-non-admin/commit/38330e033ca7e958be133127c603657fb12ba3d2) Konflux: ART: Add LABEL(s) (#321)
   - [`01c719175103`](https://github.com/migtools/oadp-non-admin/commit/01c719175103cbe9a8fdecef0d2c60d3230d79c4) OADP-7565,OADP-7570,OADP-7573: Go 1.25.8 + x/* dependency bumps (#328)
   - [`aad3132759e1`](https://github.com/migtools/oadp-non-admin/commit/aad3132759e11cca157a63a7c33eef0da4a058f2) [oadp-1.5] Fix OADP-7562: handle wildcard in scoped excluded cluster resources (#341)
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `c3b7aa9c48d1` → `e86dabb4a488`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `c3b7aa9c48d1` → `ba750a922c3d`
   - [`60eec651974c`](https://github.com/openshift/oadp-operator/commit/60eec651974c7dacd91ae4a7142ff6389d21ec76) Red Hat Konflux update oadp-bundle-oadp-1-5 (#1860)
   - [`9c77a684ae2d`](https://github.com/openshift/oadp-operator/commit/9c77a684ae2da38ecbba2afbf5e8bda454fb28ef) oadp-1.5: Update konflux refernces (#1892)
   - [`afb848a44672`](https://github.com/openshift/oadp-operator/commit/afb848a44672dfe3d8a37f634820bb213dcc2405) [oadp-1.5] Update go mod after velero rebase (#1900)
@@ -870,6 +874,8 @@ _Generated 2026-06-18 11:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`1e40492e27c9`](https://github.com/openshift/oadp-operator/commit/1e40492e27c9a7d5963cc08c270f143581bd8965) Merge pull request #2240 from NicholasYancey/backport-cli-e2e-1.5
   - [`1682f29d6394`](https://github.com/openshift/oadp-operator/commit/1682f29d63949832ec7790f7e29937970cc63d58) inspiration #2007
   - [`e86dabb4a488`](https://github.com/openshift/oadp-operator/commit/e86dabb4a488397a1847beae16259d05701956f4) Merge pull request #2243 from weshayutin/nuke_must_gather15
+  - [`987418899edb`](https://github.com/openshift/oadp-operator/commit/987418899edbf21a62019d65fef23226e4ea9d0e) Add oadp-cli-binaries-rhel9 to image refs for oadp-1.5
+  - [`ba750a922c3d`](https://github.com/openshift/oadp-operator/commit/ba750a922c3dce0cc19043af43b129ec0b349e8e) Merge pull request #2247 from NicholasYancey/oadp-1.5-cli-binaries-image-ref
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `584cf1148a74` → `87a03c3d2c32`
   - [`38a52980cc0f`](https://github.com/openshift/velero/commit/38a52980cc0f25b5cba9058a40a51043d76dc481) Issue #8772 ensure pv removed (#8777)
   - [`0d27d5258ff7`](https://github.com/openshift/velero/commit/0d27d5258ff72606bf2b193e1f7fc338d7992bfc) issue8720: log doesn't show pv name (#8771)

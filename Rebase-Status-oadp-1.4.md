@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-06-18 11:13 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **1/13 repos ready (7%)** | 35 errors | 1 warnings
 
@@ -213,7 +213,7 @@ _Generated 2026-06-18 11:13 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4) | — | ❌ | [1.25.0 (tc 1.25.8)](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/1 | [2026-06-18](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `ab5b96fecb7d` → `1220762fdf43`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `ab5b96fecb7d` → `c10a22a15a36`
   - [`5bde5c683906`](https://github.com/openshift/oadp-operator/commit/5bde5c6839065659c4b7267a7a6deb8ed24f266a) [oadp-1.3] fix: Update operator CSV for version 1.3.0 (#1226)
   - [`e8ee8c54fcb9`](https://github.com/openshift/oadp-operator/commit/e8ee8c54fcb9820599d3849f05734acff54af115) [oadp-1.3] fix: Refactor and removal of duplications in E2E tests (#1230)
   - [`123992df009b`](https://github.com/openshift/oadp-operator/commit/123992df009bae062b979bcc1ece5e3bce91ce80) fix: README 1.3 CI links (#1248)
@@ -349,6 +349,7 @@ _Generated 2026-06-18 11:13 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`bcfc6e1d28cb`](https://github.com/openshift/oadp-operator/commit/bcfc6e1d28cb8d8e775da0f7e551dfdd1befe40c) fix unit tests
   - [`a7e6343c6a3a`](https://github.com/openshift/oadp-operator/commit/a7e6343c6a3a2d8e89686db1bc45b6ea957616b7) remove test artifacts for hypershift
   - [`1220762fdf43`](https://github.com/openshift/oadp-operator/commit/1220762fdf43c828fb5556cb2e5ffacea048bea3) Merge pull request #2235 from weshayutin/oadp14-hypershift
+  - [`c10a22a15a36`](https://github.com/openshift/oadp-operator/commit/c10a22a15a3696fd83d607cda185bf6818e8d61f) remove must-gather from operator repo (#2245)
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `58873ca30add` → `ea5de9549ff4`
   - [`da75585fd484`](https://github.com/openshift/velero/commit/da75585fd484c32e63b1fbb57f47c39e6314a767) Konflux: ART: Add LABEL(s)
   - [`260d38ab5897`](https://github.com/openshift/velero/commit/260d38ab5897d9aab6595d558001817ea0dfee81) Merge pull request #454 from rayfordj/konflux/1-4/add-labels
@@ -631,7 +632,7 @@ _Generated 2026-06-18 11:13 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-must-gather](https://github.com/openshift/oadp-must-gather/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-4) | — | ❌ | [1.25.0 (tc 1.25.8)](https://github.com/openshift/oadp-must-gather/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-must-gather) | 0/3 | [2026-06-18](https://quay.io/repository/konveyor/oadp-must-gather?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/oadp-must-gather/blob/oadp-1.4/konflux.Dockerfile) |
 
 **oadp-must-gather**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `9feb5ea03c9d` → `1220762fdf43`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `9feb5ea03c9d` → `c10a22a15a36`
   - [`5570de14e5b6`](https://github.com/openshift/oadp-operator/commit/5570de14e5b6ede0dc48b040ac2cb3fc2a1236a6) chore(deps): update oadp-must-gather-oadp-1-4 to 65c8bef (#1857)
   - [`a9200f6afc9b`](https://github.com/openshift/oadp-operator/commit/a9200f6afc9b83b7c4d3cd36d51bb21565e2ad73) chore(deps): update oadp-must-gather-oadp-1-4 to c6682d6 (#1865)
   - [`156888d436cb`](https://github.com/openshift/oadp-operator/commit/156888d436cb55cffd1e0ad5e572325ee2070e92) chore(deps): update oadp-openshift-velero-plugin-oadp-1-4 to c957c68 (#1869)
@@ -672,6 +673,7 @@ _Generated 2026-06-18 11:13 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`bcfc6e1d28cb`](https://github.com/openshift/oadp-operator/commit/bcfc6e1d28cb8d8e775da0f7e551dfdd1befe40c) fix unit tests
   - [`a7e6343c6a3a`](https://github.com/openshift/oadp-operator/commit/a7e6343c6a3a2d8e89686db1bc45b6ea957616b7) remove test artifacts for hypershift
   - [`1220762fdf43`](https://github.com/openshift/oadp-operator/commit/1220762fdf43c828fb5556cb2e5ffacea048bea3) Merge pull request #2235 from weshayutin/oadp14-hypershift
+  - [`c10a22a15a36`](https://github.com/openshift/oadp-operator/commit/c10a22a15a3696fd83d607cda185bf6818e8d61f) remove must-gather from operator repo (#2245)
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `9ac863aaa452` → `ea5de9549ff4`
   - [`c45cbbde49ba`](https://github.com/openshift/velero/commit/c45cbbde49bad00818b4f9ff25a3528360144ac4) Downstream only - fix lint error in downtream change (#344)
   - [`f6e6228725cc`](https://github.com/openshift/velero/commit/f6e6228725cc2e963d1554c14afa7057f098e984) Downstream only: Rework of Makefile and incusion of lint (#345)
