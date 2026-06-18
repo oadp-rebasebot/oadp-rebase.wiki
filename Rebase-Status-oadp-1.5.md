@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-06-18 20:40 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **2/12 repos ready (16%)** | 19 errors
 
@@ -8,7 +8,7 @@ _Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [kopia](https://github.com/migtools/kopia/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [$UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO](https://github.com/project-velero/kopia/tree/$UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO) | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kopia-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kopia-oadp-1-5) | [#22](https://github.com/migtools/kopia/pull/22) | [✅](https://github.com/oadp-rebasebot/kopia/tree/rebase-bot-oadp-1.5) | [1.25.0 (tc 1.25.8)](https://github.com/migtools/kopia/blob/oadp-1.5/go.mod) | — | ✅ | — | — |
+| [kopia](https://github.com/migtools/kopia/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [$UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO](https://github.com/project-velero/kopia/tree/$UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO) | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kopia-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kopia-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/kopia/tree/rebase-bot-oadp-1.5) | [1.25.0 (tc 1.25.8)](https://github.com/migtools/kopia/blob/oadp-1.5/go.mod) | — | ✅ | — | — |
 | [restic](https://github.com/openshift/restic/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | | — | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP |
 
 ## :construction: Wave 2 — Velero Integration (0/1)
@@ -47,7 +47,7 @@ _Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/main): `216dd62a1caf` → ``
 
 **oadp-operator**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `fbab83cfc995` → `87a03c3d2c32`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `fbab83cfc995` → `a1e36dc7c69e`
   - [`64a8085193ac`](https://github.com/openshift/velero/commit/64a8085193ac3f447c4d7b6247009852ecda057e) Fix DBR stuck when CSI snapshot no longer exists in cloud provider (#9581)
   - [`f4703227e216`](https://github.com/openshift/velero/commit/f4703227e216ac32df677a6b45d3644bd5f35fe0) Merge pull request #482 from shubham-pampattiwar/cherry-pick-fix-dbr-stuck-oadp-1.5
   - [`f46e9e920c91`](https://github.com/openshift/velero/commit/f46e9e920c91296bc0b60e2567474de7ec9e8bff) Fix CVEs: bump Go to 1.25.8 and update x/crypto, x/net
@@ -62,9 +62,11 @@ _Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`e8ffd8d87b42`](https://github.com/openshift/velero/commit/e8ffd8d87b428fdef1f28ab10146c3fdeca6759a) Merge pull request #499 from sseago/vss-1.5
   - [`ce5749d1d0b6`](https://github.com/openshift/velero/commit/ce5749d1d0b6d992593cdbb3d35bbe6f42b682cd) Fix CSI snapshot rate limiter context deadline errors
   - [`87a03c3d2c32`](https://github.com/openshift/velero/commit/87a03c3d2c321d55893c08afdb8b1925dd9c81f3) Merge pull request #510 from openshift-cherrypick-robot/cherry-pick-509-to-oadp-1.5
+  - [`fb616606db26`](https://github.com/openshift/velero/commit/fb616606db260ad97731eeb64f7dcb65144f6ebc) cve's for oadp-1.5.8
+  - [`a1e36dc7c69e`](https://github.com/openshift/velero/commit/a1e36dc7c69ee73a57794a122348b6fdc546a49f) Merge pull request #513 from weshayutin/oadp158cve
 
 **velero-plugin-for-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `87a03c3d2c32`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `a1e36dc7c69e`
   - [`a8ce0fe3a458`](https://github.com/openshift/velero/commit/a8ce0fe3a458378eb71c18e76552b805c142b901) Add BSL status check for backup/restore operations.
   - [`8aeb8a2e70ab`](https://github.com/openshift/velero/commit/8aeb8a2e70ab620c2efc3af73dd402bd24a13d8e) Merge pull request #9010 from blackpiglet/7785_1.16
   - [`3415f39a7690`](https://github.com/openshift/velero/commit/3415f39a76907b28373f30600645bceca1b1e728) Bump golang to v1.23.10 to fix CVEs for 1.16.2 release (#9058)
@@ -156,9 +158,11 @@ _Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`e8ffd8d87b42`](https://github.com/openshift/velero/commit/e8ffd8d87b428fdef1f28ab10146c3fdeca6759a) Merge pull request #499 from sseago/vss-1.5
   - [`ce5749d1d0b6`](https://github.com/openshift/velero/commit/ce5749d1d0b6d992593cdbb3d35bbe6f42b682cd) Fix CSI snapshot rate limiter context deadline errors
   - [`87a03c3d2c32`](https://github.com/openshift/velero/commit/87a03c3d2c321d55893c08afdb8b1925dd9c81f3) Merge pull request #510 from openshift-cherrypick-robot/cherry-pick-509-to-oadp-1.5
+  - [`fb616606db26`](https://github.com/openshift/velero/commit/fb616606db260ad97731eeb64f7dcb65144f6ebc) cve's for oadp-1.5.8
+  - [`a1e36dc7c69e`](https://github.com/openshift/velero/commit/a1e36dc7c69ee73a57794a122348b6fdc546a49f) Merge pull request #513 from weshayutin/oadp158cve
 
 **velero-plugin-for-legacy-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `87a03c3d2c32`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `a1e36dc7c69e`
   - [`a8ce0fe3a458`](https://github.com/openshift/velero/commit/a8ce0fe3a458378eb71c18e76552b805c142b901) Add BSL status check for backup/restore operations.
   - [`8aeb8a2e70ab`](https://github.com/openshift/velero/commit/8aeb8a2e70ab620c2efc3af73dd402bd24a13d8e) Merge pull request #9010 from blackpiglet/7785_1.16
   - [`3415f39a7690`](https://github.com/openshift/velero/commit/3415f39a76907b28373f30600645bceca1b1e728) Bump golang to v1.23.10 to fix CVEs for 1.16.2 release (#9058)
@@ -250,10 +254,12 @@ _Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`e8ffd8d87b42`](https://github.com/openshift/velero/commit/e8ffd8d87b428fdef1f28ab10146c3fdeca6759a) Merge pull request #499 from sseago/vss-1.5
   - [`ce5749d1d0b6`](https://github.com/openshift/velero/commit/ce5749d1d0b6d992593cdbb3d35bbe6f42b682cd) Fix CSI snapshot rate limiter context deadline errors
   - [`87a03c3d2c32`](https://github.com/openshift/velero/commit/87a03c3d2c321d55893c08afdb8b1925dd9c81f3) Merge pull request #510 from openshift-cherrypick-robot/cherry-pick-509-to-oadp-1.5
+  - [`fb616606db26`](https://github.com/openshift/velero/commit/fb616606db260ad97731eeb64f7dcb65144f6ebc) cve's for oadp-1.5.8
+  - [`a1e36dc7c69e`](https://github.com/openshift/velero/commit/a1e36dc7c69ee73a57794a122348b6fdc546a49f) Merge pull request #513 from weshayutin/oadp158cve
 - :x: no rebase config for openshift/velero-plugin-for-legacy-aws on branch oadp-1.5
 
 **velero-plugin-for-microsoft-azure**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `87a03c3d2c32`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `a1e36dc7c69e`
   - [`a8ce0fe3a458`](https://github.com/openshift/velero/commit/a8ce0fe3a458378eb71c18e76552b805c142b901) Add BSL status check for backup/restore operations.
   - [`8aeb8a2e70ab`](https://github.com/openshift/velero/commit/8aeb8a2e70ab620c2efc3af73dd402bd24a13d8e) Merge pull request #9010 from blackpiglet/7785_1.16
   - [`3415f39a7690`](https://github.com/openshift/velero/commit/3415f39a76907b28373f30600645bceca1b1e728) Bump golang to v1.23.10 to fix CVEs for 1.16.2 release (#9058)
@@ -345,10 +351,12 @@ _Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`e8ffd8d87b42`](https://github.com/openshift/velero/commit/e8ffd8d87b428fdef1f28ab10146c3fdeca6759a) Merge pull request #499 from sseago/vss-1.5
   - [`ce5749d1d0b6`](https://github.com/openshift/velero/commit/ce5749d1d0b6d992593cdbb3d35bbe6f42b682cd) Fix CSI snapshot rate limiter context deadline errors
   - [`87a03c3d2c32`](https://github.com/openshift/velero/commit/87a03c3d2c321d55893c08afdb8b1925dd9c81f3) Merge pull request #510 from openshift-cherrypick-robot/cherry-pick-509-to-oadp-1.5
+  - [`fb616606db26`](https://github.com/openshift/velero/commit/fb616606db260ad97731eeb64f7dcb65144f6ebc) cve's for oadp-1.5.8
+  - [`a1e36dc7c69e`](https://github.com/openshift/velero/commit/a1e36dc7c69ee73a57794a122348b6fdc546a49f) Merge pull request #513 from weshayutin/oadp158cve
 - :x: no rebase config for openshift/velero-plugin-for-microsoft-azure on branch oadp-1.5
 
 **velero-plugin-for-gcp**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `87a03c3d2c32`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `a1e36dc7c69e`
   - [`a8ce0fe3a458`](https://github.com/openshift/velero/commit/a8ce0fe3a458378eb71c18e76552b805c142b901) Add BSL status check for backup/restore operations.
   - [`8aeb8a2e70ab`](https://github.com/openshift/velero/commit/8aeb8a2e70ab620c2efc3af73dd402bd24a13d8e) Merge pull request #9010 from blackpiglet/7785_1.16
   - [`3415f39a7690`](https://github.com/openshift/velero/commit/3415f39a76907b28373f30600645bceca1b1e728) Bump golang to v1.23.10 to fix CVEs for 1.16.2 release (#9058)
@@ -440,6 +448,8 @@ _Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`e8ffd8d87b42`](https://github.com/openshift/velero/commit/e8ffd8d87b428fdef1f28ab10146c3fdeca6759a) Merge pull request #499 from sseago/vss-1.5
   - [`ce5749d1d0b6`](https://github.com/openshift/velero/commit/ce5749d1d0b6d992593cdbb3d35bbe6f42b682cd) Fix CSI snapshot rate limiter context deadline errors
   - [`87a03c3d2c32`](https://github.com/openshift/velero/commit/87a03c3d2c321d55893c08afdb8b1925dd9c81f3) Merge pull request #510 from openshift-cherrypick-robot/cherry-pick-509-to-oadp-1.5
+  - [`fb616606db26`](https://github.com/openshift/velero/commit/fb616606db260ad97731eeb64f7dcb65144f6ebc) cve's for oadp-1.5.8
+  - [`a1e36dc7c69e`](https://github.com/openshift/velero/commit/a1e36dc7c69ee73a57794a122348b6fdc546a49f) Merge pull request #513 from weshayutin/oadp158cve
 - :x: no rebase config for openshift/velero-plugin-for-gcp on branch oadp-1.5
 
 ## :construction: Wave 4 — Downstream Controllers (0/2)
@@ -522,7 +532,7 @@ _Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`e86dabb4a488`](https://github.com/openshift/oadp-operator/commit/e86dabb4a488397a1847beae16259d05701956f4) Merge pull request #2243 from weshayutin/nuke_must_gather15
   - [`987418899edb`](https://github.com/openshift/oadp-operator/commit/987418899edbf21a62019d65fef23226e4ea9d0e) Add oadp-cli-binaries-rhel9 to image refs for oadp-1.5
   - [`ba750a922c3d`](https://github.com/openshift/oadp-operator/commit/ba750a922c3dce0cc19043af43b129ec0b349e8e) Merge pull request #2247 from NicholasYancey/oadp-1.5-cli-binaries-image-ref
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `87a03c3d2c32`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `a1e36dc7c69e`
   - [`a8ce0fe3a458`](https://github.com/openshift/velero/commit/a8ce0fe3a458378eb71c18e76552b805c142b901) Add BSL status check for backup/restore operations.
   - [`8aeb8a2e70ab`](https://github.com/openshift/velero/commit/8aeb8a2e70ab620c2efc3af73dd402bd24a13d8e) Merge pull request #9010 from blackpiglet/7785_1.16
   - [`3415f39a7690`](https://github.com/openshift/velero/commit/3415f39a76907b28373f30600645bceca1b1e728) Bump golang to v1.23.10 to fix CVEs for 1.16.2 release (#9058)
@@ -614,6 +624,8 @@ _Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`e8ffd8d87b42`](https://github.com/openshift/velero/commit/e8ffd8d87b428fdef1f28ab10146c3fdeca6759a) Merge pull request #499 from sseago/vss-1.5
   - [`ce5749d1d0b6`](https://github.com/openshift/velero/commit/ce5749d1d0b6d992593cdbb3d35bbe6f42b682cd) Fix CSI snapshot rate limiter context deadline errors
   - [`87a03c3d2c32`](https://github.com/openshift/velero/commit/87a03c3d2c321d55893c08afdb8b1925dd9c81f3) Merge pull request #510 from openshift-cherrypick-robot/cherry-pick-509-to-oadp-1.5
+  - [`fb616606db26`](https://github.com/openshift/velero/commit/fb616606db260ad97731eeb64f7dcb65144f6ebc) cve's for oadp-1.5.8
+  - [`a1e36dc7c69e`](https://github.com/openshift/velero/commit/a1e36dc7c69ee73a57794a122348b6fdc546a49f) Merge pull request #513 from weshayutin/oadp158cve
 - :x: no rebase config for migtools/oadp-non-admin on branch oadp-1.5
 
 **openshift-velero-plugin**
@@ -689,7 +701,7 @@ _Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`e86dabb4a488`](https://github.com/openshift/oadp-operator/commit/e86dabb4a488397a1847beae16259d05701956f4) Merge pull request #2243 from weshayutin/nuke_must_gather15
   - [`987418899edb`](https://github.com/openshift/oadp-operator/commit/987418899edbf21a62019d65fef23226e4ea9d0e) Add oadp-cli-binaries-rhel9 to image refs for oadp-1.5
   - [`ba750a922c3d`](https://github.com/openshift/oadp-operator/commit/ba750a922c3dce0cc19043af43b129ec0b349e8e) Merge pull request #2247 from NicholasYancey/oadp-1.5-cli-binaries-image-ref
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `87a03c3d2c32`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `db545c8e2387` → `a1e36dc7c69e`
   - [`a8ce0fe3a458`](https://github.com/openshift/velero/commit/a8ce0fe3a458378eb71c18e76552b805c142b901) Add BSL status check for backup/restore operations.
   - [`8aeb8a2e70ab`](https://github.com/openshift/velero/commit/8aeb8a2e70ab620c2efc3af73dd402bd24a13d8e) Merge pull request #9010 from blackpiglet/7785_1.16
   - [`3415f39a7690`](https://github.com/openshift/velero/commit/3415f39a76907b28373f30600645bceca1b1e728) Bump golang to v1.23.10 to fix CVEs for 1.16.2 release (#9058)
@@ -781,6 +793,8 @@ _Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`e8ffd8d87b42`](https://github.com/openshift/velero/commit/e8ffd8d87b428fdef1f28ab10146c3fdeca6759a) Merge pull request #499 from sseago/vss-1.5
   - [`ce5749d1d0b6`](https://github.com/openshift/velero/commit/ce5749d1d0b6d992593cdbb3d35bbe6f42b682cd) Fix CSI snapshot rate limiter context deadline errors
   - [`87a03c3d2c32`](https://github.com/openshift/velero/commit/87a03c3d2c321d55893c08afdb8b1925dd9c81f3) Merge pull request #510 from openshift-cherrypick-robot/cherry-pick-509-to-oadp-1.5
+  - [`fb616606db26`](https://github.com/openshift/velero/commit/fb616606db260ad97731eeb64f7dcb65144f6ebc) cve's for oadp-1.5.8
+  - [`a1e36dc7c69e`](https://github.com/openshift/velero/commit/a1e36dc7c69ee73a57794a122348b6fdc546a49f) Merge pull request #513 from weshayutin/oadp158cve
 - :x: no rebase config for openshift/openshift-velero-plugin on branch oadp-1.5
 
 ## :construction: Wave 5 — Final Dependents (0/1)
@@ -876,7 +890,7 @@ _Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`e86dabb4a488`](https://github.com/openshift/oadp-operator/commit/e86dabb4a488397a1847beae16259d05701956f4) Merge pull request #2243 from weshayutin/nuke_must_gather15
   - [`987418899edb`](https://github.com/openshift/oadp-operator/commit/987418899edbf21a62019d65fef23226e4ea9d0e) Add oadp-cli-binaries-rhel9 to image refs for oadp-1.5
   - [`ba750a922c3d`](https://github.com/openshift/oadp-operator/commit/ba750a922c3dce0cc19043af43b129ec0b349e8e) Merge pull request #2247 from NicholasYancey/oadp-1.5-cli-binaries-image-ref
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `584cf1148a74` → `87a03c3d2c32`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `584cf1148a74` → `a1e36dc7c69e`
   - [`38a52980cc0f`](https://github.com/openshift/velero/commit/38a52980cc0f25b5cba9058a40a51043d76dc481) Issue #8772 ensure pv removed (#8777)
   - [`0d27d5258ff7`](https://github.com/openshift/velero/commit/0d27d5258ff72606bf2b193e1f7fc338d7992bfc) issue8720: log doesn't show pv name (#8771)
   - [`71863e017daf`](https://github.com/openshift/velero/commit/71863e017daf14fe268f1f689fcc2a3a1818785c) Bump kind cli to v0.27.0 (#8699)
@@ -1078,6 +1092,8 @@ _Generated 2026-06-18 17:38 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`e8ffd8d87b42`](https://github.com/openshift/velero/commit/e8ffd8d87b428fdef1f28ab10146c3fdeca6759a) Merge pull request #499 from sseago/vss-1.5
   - [`ce5749d1d0b6`](https://github.com/openshift/velero/commit/ce5749d1d0b6d992593cdbb3d35bbe6f42b682cd) Fix CSI snapshot rate limiter context deadline errors
   - [`87a03c3d2c32`](https://github.com/openshift/velero/commit/87a03c3d2c321d55893c08afdb8b1925dd9c81f3) Merge pull request #510 from openshift-cherrypick-robot/cherry-pick-509-to-oadp-1.5
+  - [`fb616606db26`](https://github.com/openshift/velero/commit/fb616606db260ad97731eeb64f7dcb65144f6ebc) cve's for oadp-1.5.8
+  - [`a1e36dc7c69e`](https://github.com/openshift/velero/commit/a1e36dc7c69ee73a57794a122348b6fdc546a49f) Merge pull request #513 from weshayutin/oadp158cve
 - :x: no rebase config for openshift/oadp-must-gather on branch oadp-1.5
 
 ---
