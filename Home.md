@@ -6,12 +6,14 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
 
 16/18 repos ready (88%) | 2 error(s)
 
-> Latest PR: [kubevirt-datamover-plugin #21](https://github.com/migtools/kubevirt-datamover-plugin/pull/21) Wave 5 · **2 days ago**
+> Latest PR: [oadp-cli #207](https://github.com/migtools/oadp-cli/pull/207) Wave 5 · **today**
 
 - :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-13)
 
 **Open rebase PRs:**
 
+- [oadp-must-gather #106](https://github.com/openshift/oadp-must-gather/pull/106) — Wave 5 (2026-06-18)
+- [oadp-cli #207](https://github.com/migtools/oadp-cli/pull/207) — Wave 5 (2026-06-18)
 - [kubevirt-datamover-plugin #21](https://github.com/migtools/kubevirt-datamover-plugin/pull/21) — Wave 5 (2026-06-16)
 
 <details>
@@ -25,6 +27,10 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
   • Wave 5 — Final Dependents (1/3)
 
 :memo: Open rebase PRs:
+  • oadp-must-gather #106 — Wave 5 (2026-06-18)
+    https://github.com/openshift/oadp-must-gather/pull/106
+  • oadp-cli #207 — Wave 5 (2026-06-18)
+    https://github.com/migtools/oadp-cli/pull/207
   • kubevirt-datamover-plugin #21 — Wave 5 (2026-06-16)
     https://github.com/migtools/kubevirt-datamover-plugin/pull/21
 
