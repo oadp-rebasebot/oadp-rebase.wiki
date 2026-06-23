@@ -6,7 +6,7 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
 
 14/18 repos ready (77%) | 4 error(s)
 
-> Latest PR: [oadp-non-admin #351](https://github.com/migtools/oadp-non-admin/pull/351) Wave 4 · **today**
+> Latest PR: [velero #516](https://github.com/openshift/velero/pull/516) Wave 2 · **today**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 4 — Downstream Controllers (3/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-34)
@@ -14,6 +14,7 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
 
 **Open rebase PRs:**
 
+- [velero #516](https://github.com/openshift/velero/pull/516) — Wave 2 (2026-06-23)
 - [oadp-non-admin #351](https://github.com/migtools/oadp-non-admin/pull/351) — Wave 4 (2026-06-22)
 - [oadp-must-gather #106](https://github.com/openshift/oadp-must-gather/pull/106) — Wave 5 (2026-06-18)
 - [oadp-cli #207](https://github.com/migtools/oadp-cli/pull/207) — Wave 5 (2026-06-18)
@@ -32,6 +33,8 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
   • Wave 5 — Final Dependents (1/3)
 
 :memo: Open rebase PRs:
+  • velero #516 — Wave 2 (2026-06-23)
+    https://github.com/openshift/velero/pull/516
   • oadp-non-admin #351 — Wave 4 (2026-06-22)
     https://github.com/migtools/oadp-non-admin/pull/351
   • oadp-must-gather #106 — Wave 5 (2026-06-18)
