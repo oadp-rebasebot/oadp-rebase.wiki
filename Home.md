@@ -4,10 +4,11 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-15/18 repos ready (83%) | 3 error(s)
+14/18 repos ready (77%) | 4 error(s)
 
 > Latest PR: [oadp-non-admin #351](https://github.com/migtools/oadp-non-admin/pull/351) Wave 4 · **today**
 
+- :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 4 — Downstream Controllers (3/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-34)
 - :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-13)
 
@@ -23,9 +24,10 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
 
 ```
 *OADP Rebase Status: oadp-1.6*
-15/18 repos ready (83%) | 3 error(s)
+14/18 repos ready (77%) | 4 error(s)
 
 :construction: Waves needing attention:
+  • Wave 2 — Velero Integration (0/1)
   • Wave 4 — Downstream Controllers (3/4)
   • Wave 5 — Final Dependents (1/3)
 
@@ -46,7 +48,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-2/12 repos ready (16%) | 19 error(s)
+2/12 repos ready (16%) | 19 error(s) | 1 warning(s)
 
 > Latest PR: [oadp-operator #2116](https://github.com/openshift/oadp-operator/pull/2116) Wave 3 · **104 days ago**
 
@@ -65,7 +67,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.5*
-2/12 repos ready (16%) | 19 error(s)
+2/12 repos ready (16%) | 19 error(s) | 1 warning(s)
 
 :construction: Waves needing attention:
   • Wave 2 — Velero Integration (0/1)
@@ -86,7 +88,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-1/13 repos ready (7%) | 35 error(s) | 1 warning(s)
+1/13 repos ready (7%) | 35 error(s) | 2 warning(s)
 
 > **TODO:** Rebase configs are yet to be added for oadp-1.4
 
@@ -101,7 +103,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-1/13 repos ready (7%) | 35 error(s) | 1 warning(s)
+1/13 repos ready (7%) | 35 error(s) | 2 warning(s)
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (0/2)
@@ -117,7 +119,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.3](Rebase-Status-oadp-1.3)
 
-1/13 repos ready (7%) | 35 error(s) | 4 warning(s)
+1/13 repos ready (7%) | 35 error(s) | 5 warning(s)
 
 > **TODO:** Rebase configs are yet to be added for oadp-1.3
 
@@ -132,7 +134,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.3*
-1/13 repos ready (7%) | 35 error(s) | 4 warning(s)
+1/13 repos ready (7%) | 35 error(s) | 5 warning(s)
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (0/2)
