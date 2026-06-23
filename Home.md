@@ -16,7 +16,6 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
 
 - [velero #516](https://github.com/openshift/velero/pull/516) — Wave 2 (2026-06-23)
 - [oadp-non-admin #351](https://github.com/migtools/oadp-non-admin/pull/351) — Wave 4 (2026-06-22)
-- [oadp-must-gather #106](https://github.com/openshift/oadp-must-gather/pull/106) — Wave 5 (2026-06-18)
 - [oadp-cli #207](https://github.com/migtools/oadp-cli/pull/207) — Wave 5 (2026-06-18)
 - [kubevirt-datamover-plugin #21](https://github.com/migtools/kubevirt-datamover-plugin/pull/21) — Wave 5 (2026-06-16)
 
@@ -37,8 +36,6 @@ _Updated automatically by [rebase-status-wiki workflow](https://github.com/oadp-
     https://github.com/openshift/velero/pull/516
   • oadp-non-admin #351 — Wave 4 (2026-06-22)
     https://github.com/migtools/oadp-non-admin/pull/351
-  • oadp-must-gather #106 — Wave 5 (2026-06-18)
-    https://github.com/openshift/oadp-must-gather/pull/106
   • oadp-cli #207 — Wave 5 (2026-06-18)
     https://github.com/migtools/oadp-cli/pull/207
   • kubevirt-datamover-plugin #21 — Wave 5 (2026-06-16)
