@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.3
 
-_Generated 2026-06-24 17:13 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-06-24 17:40 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **0/13 repos ready (0%)** | 37 errors | 5 warnings
 
@@ -370,6 +370,11 @@ _Generated 2026-06-24 17:13 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`6c52a12cd8ab`](https://github.com/openshift/velero/commit/6c52a12cd8ab0236aab5a110b1d69d5c9e31a018) UPSTREAM: <drop>: Fix goimports ordering for stdlib context import
   - [`d403eb3771ec`](https://github.com/openshift/velero/commit/d403eb3771ec04f7289fe0ad27088503b448a662) UPSTREAM: <drop>: Exclude restic submodule from goimports/gofmt verification
   - [`2d75065f4068`](https://github.com/openshift/velero/commit/2d75065f40682d67dcb18551e0101fc14ca586a8) Merge pull request #498 from kaovilai/oadp-13-fix-envtest
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.3): `ce9801f25513` → `f88cc5078ea5`
+  - [`22f19f38be7a`](https://github.com/openshift/restic/commit/22f19f38be7a3ffa0ff039ba5b89ca792bc8205d) OADP-7568+OADP-7571: bump Go 1.25.0, x/crypto, x/net, grpc
+  - [`84965fe8be4f`](https://github.com/openshift/restic/commit/84965fe8be4ff3ed8f981c2b46c2b69accf709d2) OADP-7568: Fix goimports ordering in tag_list_test.go
+  - [`cf2f1670c638`](https://github.com/openshift/restic/commit/cf2f1670c638006112167b5bf461543cbac8d825) OADP-7568: Fix go vet non-constant format string in cmd_rewrite.go
+  - [`f88cc5078ea5`](https://github.com/openshift/restic/commit/f88cc5078ea50645cdd9be1b6696251adc816915) Merge pull request #48 from kaovilai/oadp-13cves
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.3): `8389e60bd61b` → `2d75065f4068`
   - [`f1fed09c7480`](https://github.com/openshift/velero/commit/f1fed09c748080719d968daed11166ee4cf26bef) oadp-1.3: Prepare for ART Konflux builds
   - [`de5c55b86417`](https://github.com/openshift/velero/commit/de5c55b864173720ddf94fd58e1fc9eb4259dcfc) Merge pull request #451 from rayfordj/konflux/1.3/art
@@ -387,11 +392,6 @@ _Generated 2026-06-24 17:13 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`6c52a12cd8ab`](https://github.com/openshift/velero/commit/6c52a12cd8ab0236aab5a110b1d69d5c9e31a018) UPSTREAM: <drop>: Fix goimports ordering for stdlib context import
   - [`d403eb3771ec`](https://github.com/openshift/velero/commit/d403eb3771ec04f7289fe0ad27088503b448a662) UPSTREAM: <drop>: Exclude restic submodule from goimports/gofmt verification
   - [`2d75065f4068`](https://github.com/openshift/velero/commit/2d75065f40682d67dcb18551e0101fc14ca586a8) Merge pull request #498 from kaovilai/oadp-13-fix-envtest
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.3): `ce9801f25513` → `f88cc5078ea5`
-  - [`22f19f38be7a`](https://github.com/openshift/restic/commit/22f19f38be7a3ffa0ff039ba5b89ca792bc8205d) OADP-7568+OADP-7571: bump Go 1.25.0, x/crypto, x/net, grpc
-  - [`84965fe8be4f`](https://github.com/openshift/restic/commit/84965fe8be4ff3ed8f981c2b46c2b69accf709d2) OADP-7568: Fix goimports ordering in tag_list_test.go
-  - [`cf2f1670c638`](https://github.com/openshift/restic/commit/cf2f1670c638006112167b5bf461543cbac8d825) OADP-7568: Fix go vet non-constant format string in cmd_rewrite.go
-  - [`f88cc5078ea5`](https://github.com/openshift/restic/commit/f88cc5078ea50645cdd9be1b6696251adc816915) Merge pull request #48 from kaovilai/oadp-13cves
 - :x: no rebase config for openshift/oadp-must-gather on branch oadp-1.3
 - :x: branch rebase-bot-oadp-1.3 not found in oadp-rebasebot/oadp-must-gather (inferred, no config)
 
