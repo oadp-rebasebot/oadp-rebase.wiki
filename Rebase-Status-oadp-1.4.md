@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-06-24 15:50 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-06-24 17:13 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **0/13 repos ready (0%)** | 37 errors | 2 warnings
 
@@ -710,6 +710,9 @@ _Generated 2026-06-24 15:50 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `e07d5b7de567` → `8cb74ddf8617`
   - [`4f06d71a97b7`](https://github.com/migtools/kopia/commit/4f06d71a97b7fec994cc87171796acbe8aa8c667) fix(deps): OADP-7565,OADP-7569,OADP-7572: bump Go toolchain to 1.25.8 and update dependencies
   - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `1f70992d2ebe` → `8cb74ddf8617`
+  - [`4f06d71a97b7`](https://github.com/migtools/kopia/commit/4f06d71a97b7fec994cc87171796acbe8aa8c667) fix(deps): OADP-7565,OADP-7569,OADP-7572: bump Go toolchain to 1.25.8 and update dependencies
+  - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `58873ca30add` → `ea5de9549ff4`
   - [`da75585fd484`](https://github.com/openshift/velero/commit/da75585fd484c32e63b1fbb57f47c39e6314a767) Konflux: ART: Add LABEL(s)
   - [`260d38ab5897`](https://github.com/openshift/velero/commit/260d38ab5897d9aab6595d558001817ea0dfee81) Merge pull request #454 from rayfordj/konflux/1-4/add-labels
@@ -722,9 +725,6 @@ _Generated 2026-06-24 15:50 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`7d8f9d407bf2`](https://github.com/openshift/velero/commit/7d8f9d407bf224b35db1b5a7e8d140c78e285a3e) [oadp-1.4] Optimize VSC handle readiness polling for VSS backups (cp from upstream 1.18) (#502)
   - [`6d2dbbbb9615`](https://github.com/openshift/velero/commit/6d2dbbbb96151c71dfa5e4fbd1b48c2849b740ea) Fix CSI snapshot rate limiter context deadline errors
   - [`ea5de9549ff4`](https://github.com/openshift/velero/commit/ea5de9549ff4e8643c9ad206f3de204c7cf4fa14) Merge pull request #511 from openshift-cherrypick-robot/cherry-pick-510-to-oadp-1.4
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `1f70992d2ebe` → `8cb74ddf8617`
-  - [`4f06d71a97b7`](https://github.com/migtools/kopia/commit/4f06d71a97b7fec994cc87171796acbe8aa8c667) fix(deps): OADP-7565,OADP-7569,OADP-7572: bump Go toolchain to 1.25.8 and update dependencies
-  - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
 - :x: no rebase config for openshift/oadp-must-gather on branch oadp-1.4
 - :x: branch rebase-bot-oadp-1.4 not found in oadp-rebasebot/oadp-must-gather (inferred, no config)
 
