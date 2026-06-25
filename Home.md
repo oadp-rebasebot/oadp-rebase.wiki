@@ -53,7 +53,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 1/12 repos ready (8%) | 22 error(s)
 
-> Latest PR: [oadp-operator #2116](https://github.com/openshift/oadp-operator/pull/2116) Wave 3 · **105 days ago**
+> Latest PR: [oadp-operator #2116](https://github.com/openshift/oadp-operator/pull/2116) Wave 3 · **106 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
