@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-06-29 02:11 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-06-29 02:18 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **0/13 repos ready (0%)** | 37 errors | 2 warnings
 
@@ -733,11 +733,6 @@ _Generated 2026-06-29 02:11 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
   - [`f3b4bb08f65c`](https://github.com/migtools/kopia/commit/f3b4bb08f65c64490feebd4144343755c90a23b8) fix(deps): remediate HIGH/CRITICAL CVEs in Go dependencies
   - [`3b709ad463d9`](https://github.com/migtools/kopia/commit/3b709ad463d9d98645a6a6eae87bc3c791686797) Merge pull request #31 from migtools/oadp1410cve
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `1f70992d2ebe` → `3b709ad463d9`
-  - [`4f06d71a97b7`](https://github.com/migtools/kopia/commit/4f06d71a97b7fec994cc87171796acbe8aa8c667) fix(deps): OADP-7565,OADP-7569,OADP-7572: bump Go toolchain to 1.25.8 and update dependencies
-  - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
-  - [`f3b4bb08f65c`](https://github.com/migtools/kopia/commit/f3b4bb08f65c64490feebd4144343755c90a23b8) fix(deps): remediate HIGH/CRITICAL CVEs in Go dependencies
-  - [`3b709ad463d9`](https://github.com/migtools/kopia/commit/3b709ad463d9d98645a6a6eae87bc3c791686797) Merge pull request #31 from migtools/oadp1410cve
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.4): `7b382e57f35f` → `739af56b30cb`
   - [`1fa6eaaa88da`](https://github.com/openshift/restic/commit/1fa6eaaa88da02757c4e407d59e58ca9a46f51f2) fix 18 CVE's :/
   - [`739af56b30cb`](https://github.com/openshift/restic/commit/739af56b30cb46a4431d43f45439866b836ad92b) Merge pull request #53 from weshayutin/oadp14cve
@@ -755,6 +750,11 @@ _Generated 2026-06-29 02:11 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ea5de9549ff4`](https://github.com/openshift/velero/commit/ea5de9549ff4e8643c9ad206f3de204c7cf4fa14) Merge pull request #511 from openshift-cherrypick-robot/cherry-pick-510-to-oadp-1.4
   - [`ae239287647e`](https://github.com/openshift/velero/commit/ae239287647e94f402dee609fd4be01183d37fe8) Upgrade Go module dependencies to address the following CVEs:
   - [`3499c26e8a92`](https://github.com/openshift/velero/commit/3499c26e8a92ded58e2c626fcb9ec72b1e1a333f) Merge pull request #522 from weshayutin/oadp1410cve
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `1f70992d2ebe` → `3b709ad463d9`
+  - [`4f06d71a97b7`](https://github.com/migtools/kopia/commit/4f06d71a97b7fec994cc87171796acbe8aa8c667) fix(deps): OADP-7565,OADP-7569,OADP-7572: bump Go toolchain to 1.25.8 and update dependencies
+  - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
+  - [`f3b4bb08f65c`](https://github.com/migtools/kopia/commit/f3b4bb08f65c64490feebd4144343755c90a23b8) fix(deps): remediate HIGH/CRITICAL CVEs in Go dependencies
+  - [`3b709ad463d9`](https://github.com/migtools/kopia/commit/3b709ad463d9d98645a6a6eae87bc3c791686797) Merge pull request #31 from migtools/oadp1410cve
 - :x: no rebase config for openshift/oadp-must-gather on branch oadp-1.4
 - :x: branch rebase-bot-oadp-1.4 not found in oadp-rebasebot/oadp-must-gather (inferred, no config)
 
