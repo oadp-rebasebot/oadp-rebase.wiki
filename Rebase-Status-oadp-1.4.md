@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-06-30 23:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **0/12 repos ready (0%)** | 24 errors | 2 warnings
 
@@ -18,7 +18,7 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.0:?Missing VELERO_UPSTREAM_TAG from versions env}](https://github.com/velero-io/velero/tree/v1.14.0:?Missing VELERO_UPSTREAM_TAG from versions env}) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4) | — | ❌ | [1.25.8](https://github.com/openshift/velero/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 0/2 | [2026-06-30](https://quay.io/repository/konveyor/velero?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.4/konflux.Dockerfile) |
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.0:?Missing VELERO_UPSTREAM_TAG from versions env}](https://github.com/velero-io/velero/tree/v1.14.0:?Missing VELERO_UPSTREAM_TAG from versions env}) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4) | — | ❌ | [1.25.8](https://github.com/openshift/velero/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 0/2 | [2026-06-30](https://quay.io/repository/konveyor/velero-restore-helper?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.4/konflux.Dockerfile) |
 
 **velero**
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `e07d5b7de567` → `3b709ad463d9`
@@ -59,7 +59,7 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :warning: go.mod not found on branch
 
 **oadp-operator**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `9ac863aaa452` → `3499c26e8a92`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `9ac863aaa452` → `71b0dd2a5f11`
   - [`c45cbbde49ba`](https://github.com/openshift/velero/commit/c45cbbde49bad00818b4f9ff25a3528360144ac4) Downstream only - fix lint error in downtream change (#344)
   - [`f6e6228725cc`](https://github.com/openshift/velero/commit/f6e6228725cc2e963d1554c14afa7057f098e984) Downstream only: Rework of Makefile and incusion of lint (#345)
   - [`53575df4b708`](https://github.com/openshift/velero/commit/53575df4b70810ff30112de21683ec54d3e054b4) Always create DataUpload configmap in restore namespace (#358)
@@ -92,6 +92,8 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ea5de9549ff4`](https://github.com/openshift/velero/commit/ea5de9549ff4e8643c9ad206f3de204c7cf4fa14) Merge pull request #511 from openshift-cherrypick-robot/cherry-pick-510-to-oadp-1.4
   - [`ae239287647e`](https://github.com/openshift/velero/commit/ae239287647e94f402dee609fd4be01183d37fe8) Upgrade Go module dependencies to address the following CVEs:
   - [`3499c26e8a92`](https://github.com/openshift/velero/commit/3499c26e8a92ded58e2c626fcb9ec72b1e1a333f) Merge pull request #522 from weshayutin/oadp1410cve
+  - [`a8d6fe49fd74`](https://github.com/openshift/velero/commit/a8d6fe49fd74d87e3fc1129922067da888aa93e0) Add joeavaikath to OWNERS
+  - [`71b0dd2a5f11`](https://github.com/openshift/velero/commit/71b0dd2a5f11ebf46991b8d72d8d67c0b3870520) Merge pull request #531 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `e07d5b7de567` → `3b709ad463d9`
   - [`4f06d71a97b7`](https://github.com/migtools/kopia/commit/4f06d71a97b7fec994cc87171796acbe8aa8c667) fix(deps): OADP-7565,OADP-7569,OADP-7572: bump Go toolchain to 1.25.8 and update dependencies
   - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
@@ -100,7 +102,7 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :x: branch rebase-bot-oadp-1.4 not found in oadp-rebasebot/oadp-operator
 
 **velero-plugin-for-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `9ac863aaa452` → `3499c26e8a92`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `9ac863aaa452` → `71b0dd2a5f11`
   - [`c45cbbde49ba`](https://github.com/openshift/velero/commit/c45cbbde49bad00818b4f9ff25a3528360144ac4) Downstream only - fix lint error in downtream change (#344)
   - [`f6e6228725cc`](https://github.com/openshift/velero/commit/f6e6228725cc2e963d1554c14afa7057f098e984) Downstream only: Rework of Makefile and incusion of lint (#345)
   - [`53575df4b708`](https://github.com/openshift/velero/commit/53575df4b70810ff30112de21683ec54d3e054b4) Always create DataUpload configmap in restore namespace (#358)
@@ -133,13 +135,15 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ea5de9549ff4`](https://github.com/openshift/velero/commit/ea5de9549ff4e8643c9ad206f3de204c7cf4fa14) Merge pull request #511 from openshift-cherrypick-robot/cherry-pick-510-to-oadp-1.4
   - [`ae239287647e`](https://github.com/openshift/velero/commit/ae239287647e94f402dee609fd4be01183d37fe8) Upgrade Go module dependencies to address the following CVEs:
   - [`3499c26e8a92`](https://github.com/openshift/velero/commit/3499c26e8a92ded58e2c626fcb9ec72b1e1a333f) Merge pull request #522 from weshayutin/oadp1410cve
+  - [`a8d6fe49fd74`](https://github.com/openshift/velero/commit/a8d6fe49fd74d87e3fc1129922067da888aa93e0) Add joeavaikath to OWNERS
+  - [`71b0dd2a5f11`](https://github.com/openshift/velero/commit/71b0dd2a5f11ebf46991b8d72d8d67c0b3870520) Merge pull request #531 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
 - :x: branch rebase-bot-oadp-1.4 not found in oadp-rebasebot/velero-plugin-for-aws
 
 **velero-plugin-for-legacy-aws**
 - :x: branch rebase-bot-oadp-1.4 not found in oadp-rebasebot/velero-plugin-for-legacy-aws
 
 **velero-plugin-for-microsoft-azure**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `9ac863aaa452` → `3499c26e8a92`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `9ac863aaa452` → `71b0dd2a5f11`
   - [`c45cbbde49ba`](https://github.com/openshift/velero/commit/c45cbbde49bad00818b4f9ff25a3528360144ac4) Downstream only - fix lint error in downtream change (#344)
   - [`f6e6228725cc`](https://github.com/openshift/velero/commit/f6e6228725cc2e963d1554c14afa7057f098e984) Downstream only: Rework of Makefile and incusion of lint (#345)
   - [`53575df4b708`](https://github.com/openshift/velero/commit/53575df4b70810ff30112de21683ec54d3e054b4) Always create DataUpload configmap in restore namespace (#358)
@@ -172,10 +176,12 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ea5de9549ff4`](https://github.com/openshift/velero/commit/ea5de9549ff4e8643c9ad206f3de204c7cf4fa14) Merge pull request #511 from openshift-cherrypick-robot/cherry-pick-510-to-oadp-1.4
   - [`ae239287647e`](https://github.com/openshift/velero/commit/ae239287647e94f402dee609fd4be01183d37fe8) Upgrade Go module dependencies to address the following CVEs:
   - [`3499c26e8a92`](https://github.com/openshift/velero/commit/3499c26e8a92ded58e2c626fcb9ec72b1e1a333f) Merge pull request #522 from weshayutin/oadp1410cve
+  - [`a8d6fe49fd74`](https://github.com/openshift/velero/commit/a8d6fe49fd74d87e3fc1129922067da888aa93e0) Add joeavaikath to OWNERS
+  - [`71b0dd2a5f11`](https://github.com/openshift/velero/commit/71b0dd2a5f11ebf46991b8d72d8d67c0b3870520) Merge pull request #531 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
 - :x: branch rebase-bot-oadp-1.4 not found in oadp-rebasebot/velero-plugin-for-microsoft-azure
 
 **velero-plugin-for-gcp**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `9ac863aaa452` → `3499c26e8a92`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `9ac863aaa452` → `71b0dd2a5f11`
   - [`c45cbbde49ba`](https://github.com/openshift/velero/commit/c45cbbde49bad00818b4f9ff25a3528360144ac4) Downstream only - fix lint error in downtream change (#344)
   - [`f6e6228725cc`](https://github.com/openshift/velero/commit/f6e6228725cc2e963d1554c14afa7057f098e984) Downstream only: Rework of Makefile and incusion of lint (#345)
   - [`53575df4b708`](https://github.com/openshift/velero/commit/53575df4b70810ff30112de21683ec54d3e054b4) Always create DataUpload configmap in restore namespace (#358)
@@ -208,6 +214,8 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ea5de9549ff4`](https://github.com/openshift/velero/commit/ea5de9549ff4e8643c9ad206f3de204c7cf4fa14) Merge pull request #511 from openshift-cherrypick-robot/cherry-pick-510-to-oadp-1.4
   - [`ae239287647e`](https://github.com/openshift/velero/commit/ae239287647e94f402dee609fd4be01183d37fe8) Upgrade Go module dependencies to address the following CVEs:
   - [`3499c26e8a92`](https://github.com/openshift/velero/commit/3499c26e8a92ded58e2c626fcb9ec72b1e1a333f) Merge pull request #522 from weshayutin/oadp1410cve
+  - [`a8d6fe49fd74`](https://github.com/openshift/velero/commit/a8d6fe49fd74d87e3fc1129922067da888aa93e0) Add joeavaikath to OWNERS
+  - [`71b0dd2a5f11`](https://github.com/openshift/velero/commit/71b0dd2a5f11ebf46991b8d72d8d67c0b3870520) Merge pull request #531 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
 - :x: branch rebase-bot-oadp-1.4 not found in oadp-rebasebot/velero-plugin-for-gcp
 
 ## :construction: Wave 4 — Downstream Controllers (0/2)
@@ -218,7 +226,7 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4) | — | ❌ | [1.25.0 (tc 1.25.8)](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/1 | [2026-06-30](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `ab5b96fecb7d` → `c10a22a15a36`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `ab5b96fecb7d` → `86d0d3045e26`
   - [`5bde5c683906`](https://github.com/openshift/oadp-operator/commit/5bde5c6839065659c4b7267a7a6deb8ed24f266a) [oadp-1.3] fix: Update operator CSV for version 1.3.0 (#1226)
   - [`e8ee8c54fcb9`](https://github.com/openshift/oadp-operator/commit/e8ee8c54fcb9820599d3849f05734acff54af115) [oadp-1.3] fix: Refactor and removal of duplications in E2E tests (#1230)
   - [`123992df009b`](https://github.com/openshift/oadp-operator/commit/123992df009bae062b979bcc1ece5e3bce91ce80) fix: README 1.3 CI links (#1248)
@@ -355,7 +363,9 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`a7e6343c6a3a`](https://github.com/openshift/oadp-operator/commit/a7e6343c6a3a2d8e89686db1bc45b6ea957616b7) remove test artifacts for hypershift
   - [`1220762fdf43`](https://github.com/openshift/oadp-operator/commit/1220762fdf43c828fb5556cb2e5ffacea048bea3) Merge pull request #2235 from weshayutin/oadp14-hypershift
   - [`c10a22a15a36`](https://github.com/openshift/oadp-operator/commit/c10a22a15a3696fd83d607cda185bf6818e8d61f) remove must-gather from operator repo (#2245)
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `58873ca30add` → `3499c26e8a92`
+  - [`6e9b9a318b4b`](https://github.com/openshift/oadp-operator/commit/6e9b9a318b4bf29d5816474c0eba47740d3991ad) Add joeavaikath to OWNERS
+  - [`86d0d3045e26`](https://github.com/openshift/oadp-operator/commit/86d0d3045e26bd8ae9408f89c73bac501b957c68) Merge pull request #2269 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `58873ca30add` → `71b0dd2a5f11`
   - [`da75585fd484`](https://github.com/openshift/velero/commit/da75585fd484c32e63b1fbb57f47c39e6314a767) Konflux: ART: Add LABEL(s)
   - [`260d38ab5897`](https://github.com/openshift/velero/commit/260d38ab5897d9aab6595d558001817ea0dfee81) Merge pull request #454 from rayfordj/konflux/1-4/add-labels
   - [`bf911069e1fb`](https://github.com/openshift/velero/commit/bf911069e1fbc8dc0999d01a4327f7b327c622cb) Fix CVEs: bump Go to 1.25.8 and update x/crypto, x/net
@@ -369,6 +379,8 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ea5de9549ff4`](https://github.com/openshift/velero/commit/ea5de9549ff4e8643c9ad206f3de204c7cf4fa14) Merge pull request #511 from openshift-cherrypick-robot/cherry-pick-510-to-oadp-1.4
   - [`ae239287647e`](https://github.com/openshift/velero/commit/ae239287647e94f402dee609fd4be01183d37fe8) Upgrade Go module dependencies to address the following CVEs:
   - [`3499c26e8a92`](https://github.com/openshift/velero/commit/3499c26e8a92ded58e2c626fcb9ec72b1e1a333f) Merge pull request #522 from weshayutin/oadp1410cve
+  - [`a8d6fe49fd74`](https://github.com/openshift/velero/commit/a8d6fe49fd74d87e3fc1129922067da888aa93e0) Add joeavaikath to OWNERS
+  - [`71b0dd2a5f11`](https://github.com/openshift/velero/commit/71b0dd2a5f11ebf46991b8d72d8d67c0b3870520) Merge pull request #531 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `e07d5b7de567` → `3b709ad463d9`
   - [`4f06d71a97b7`](https://github.com/migtools/kopia/commit/4f06d71a97b7fec994cc87171796acbe8aa8c667) fix(deps): OADP-7565,OADP-7569,OADP-7572: bump Go toolchain to 1.25.8 and update dependencies
   - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
@@ -379,9 +391,7 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :warning: not in image-references; add entry to https://github.com/openshift/oadp-operator/blob/oadp-1.4/bundle/image-references
 
 **openshift-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `2a19a7bf1ac3` → `3499c26e8a92`
-  - [`6ef38365eae3`](https://github.com/openshift/velero/commit/6ef38365eae3d884ac3ea61e1170667827a65197) Merge pull request #7609 from blackpiglet/merge_csi
-  - [`89967c1cb659`](https://github.com/openshift/velero/commit/89967c1cb65953fad8b21a5f9d952e022e45b7dc) Add data download parallel files download configuration
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `2a19a7bf1ac3` → `71b0dd2a5f11`
   - [`500e5aeeca11`](https://github.com/openshift/velero/commit/500e5aeeca1151a4cd17175f0b1d2c0c384a4e65) Merge pull request #7653 from qiuming-best/data-mover-restore-parallel
   - [`9551b8e4c853`](https://github.com/openshift/velero/commit/9551b8e4c8536d8d88f5fa44e09b4fd87839a4c8) Modify the GCP auth method because of the action version update.
   - [`0a280e57863c`](https://github.com/openshift/velero/commit/0a280e57863c70495a2dfb65787615a68a0e7b03) Track and persist restore volume info
@@ -630,6 +640,8 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ea5de9549ff4`](https://github.com/openshift/velero/commit/ea5de9549ff4e8643c9ad206f3de204c7cf4fa14) Merge pull request #511 from openshift-cherrypick-robot/cherry-pick-510-to-oadp-1.4
   - [`ae239287647e`](https://github.com/openshift/velero/commit/ae239287647e94f402dee609fd4be01183d37fe8) Upgrade Go module dependencies to address the following CVEs:
   - [`3499c26e8a92`](https://github.com/openshift/velero/commit/3499c26e8a92ded58e2c626fcb9ec72b1e1a333f) Merge pull request #522 from weshayutin/oadp1410cve
+  - [`a8d6fe49fd74`](https://github.com/openshift/velero/commit/a8d6fe49fd74d87e3fc1129922067da888aa93e0) Add joeavaikath to OWNERS
+  - [`71b0dd2a5f11`](https://github.com/openshift/velero/commit/71b0dd2a5f11ebf46991b8d72d8d67c0b3870520) Merge pull request #531 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
 - :x: branch rebase-bot-oadp-1.4 not found in oadp-rebasebot/openshift-velero-plugin
 
 ## :construction: Wave 5 — Final Dependents (0/1)
@@ -639,7 +651,7 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-must-gather](https://github.com/openshift/oadp-must-gather/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-4) | — | ❌ | [1.25.0 (tc 1.25.8)](https://github.com/openshift/oadp-must-gather/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-must-gather) | 0/6 | [2026-06-30](https://quay.io/repository/konveyor/oadp-must-gather?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/oadp-must-gather/blob/oadp-1.4/konflux.Dockerfile) |
 
 **oadp-must-gather**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `9feb5ea03c9d` → `c10a22a15a36`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `9feb5ea03c9d` → `86d0d3045e26`
   - [`5570de14e5b6`](https://github.com/openshift/oadp-operator/commit/5570de14e5b6ede0dc48b040ac2cb3fc2a1236a6) chore(deps): update oadp-must-gather-oadp-1-4 to 65c8bef (#1857)
   - [`a9200f6afc9b`](https://github.com/openshift/oadp-operator/commit/a9200f6afc9b83b7c4d3cd36d51bb21565e2ad73) chore(deps): update oadp-must-gather-oadp-1-4 to c6682d6 (#1865)
   - [`156888d436cb`](https://github.com/openshift/oadp-operator/commit/156888d436cb55cffd1e0ad5e572325ee2070e92) chore(deps): update oadp-openshift-velero-plugin-oadp-1-4 to c957c68 (#1869)
@@ -681,7 +693,9 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`a7e6343c6a3a`](https://github.com/openshift/oadp-operator/commit/a7e6343c6a3a2d8e89686db1bc45b6ea957616b7) remove test artifacts for hypershift
   - [`1220762fdf43`](https://github.com/openshift/oadp-operator/commit/1220762fdf43c828fb5556cb2e5ffacea048bea3) Merge pull request #2235 from weshayutin/oadp14-hypershift
   - [`c10a22a15a36`](https://github.com/openshift/oadp-operator/commit/c10a22a15a3696fd83d607cda185bf6818e8d61f) remove must-gather from operator repo (#2245)
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `9ac863aaa452` → `3499c26e8a92`
+  - [`6e9b9a318b4b`](https://github.com/openshift/oadp-operator/commit/6e9b9a318b4bf29d5816474c0eba47740d3991ad) Add joeavaikath to OWNERS
+  - [`86d0d3045e26`](https://github.com/openshift/oadp-operator/commit/86d0d3045e26bd8ae9408f89c73bac501b957c68) Merge pull request #2269 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `9ac863aaa452` → `71b0dd2a5f11`
   - [`c45cbbde49ba`](https://github.com/openshift/velero/commit/c45cbbde49bad00818b4f9ff25a3528360144ac4) Downstream only - fix lint error in downtream change (#344)
   - [`f6e6228725cc`](https://github.com/openshift/velero/commit/f6e6228725cc2e963d1554c14afa7057f098e984) Downstream only: Rework of Makefile and incusion of lint (#345)
   - [`53575df4b708`](https://github.com/openshift/velero/commit/53575df4b70810ff30112de21683ec54d3e054b4) Always create DataUpload configmap in restore namespace (#358)
@@ -714,6 +728,8 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ea5de9549ff4`](https://github.com/openshift/velero/commit/ea5de9549ff4e8643c9ad206f3de204c7cf4fa14) Merge pull request #511 from openshift-cherrypick-robot/cherry-pick-510-to-oadp-1.4
   - [`ae239287647e`](https://github.com/openshift/velero/commit/ae239287647e94f402dee609fd4be01183d37fe8) Upgrade Go module dependencies to address the following CVEs:
   - [`3499c26e8a92`](https://github.com/openshift/velero/commit/3499c26e8a92ded58e2c626fcb9ec72b1e1a333f) Merge pull request #522 from weshayutin/oadp1410cve
+  - [`a8d6fe49fd74`](https://github.com/openshift/velero/commit/a8d6fe49fd74d87e3fc1129922067da888aa93e0) Add joeavaikath to OWNERS
+  - [`71b0dd2a5f11`](https://github.com/openshift/velero/commit/71b0dd2a5f11ebf46991b8d72d8d67c0b3870520) Merge pull request #531 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `e07d5b7de567` → `3b709ad463d9`
   - [`4f06d71a97b7`](https://github.com/migtools/kopia/commit/4f06d71a97b7fec994cc87171796acbe8aa8c667) fix(deps): OADP-7565,OADP-7569,OADP-7572: bump Go toolchain to 1.25.8 and update dependencies
   - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
@@ -722,7 +738,7 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.4): `7b382e57f35f` → `739af56b30cb`
   - [`1fa6eaaa88da`](https://github.com/openshift/restic/commit/1fa6eaaa88da02757c4e407d59e58ca9a46f51f2) fix 18 CVE's :/
   - [`739af56b30cb`](https://github.com/openshift/restic/commit/739af56b30cb46a4431d43f45439866b836ad92b) Merge pull request #53 from weshayutin/oadp14cve
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `58873ca30add` → `3499c26e8a92`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `58873ca30add` → `71b0dd2a5f11`
   - [`da75585fd484`](https://github.com/openshift/velero/commit/da75585fd484c32e63b1fbb57f47c39e6314a767) Konflux: ART: Add LABEL(s)
   - [`260d38ab5897`](https://github.com/openshift/velero/commit/260d38ab5897d9aab6595d558001817ea0dfee81) Merge pull request #454 from rayfordj/konflux/1-4/add-labels
   - [`bf911069e1fb`](https://github.com/openshift/velero/commit/bf911069e1fbc8dc0999d01a4327f7b327c622cb) Fix CVEs: bump Go to 1.25.8 and update x/crypto, x/net
@@ -736,6 +752,8 @@ _Generated 2026-06-30 19:15 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ea5de9549ff4`](https://github.com/openshift/velero/commit/ea5de9549ff4e8643c9ad206f3de204c7cf4fa14) Merge pull request #511 from openshift-cherrypick-robot/cherry-pick-510-to-oadp-1.4
   - [`ae239287647e`](https://github.com/openshift/velero/commit/ae239287647e94f402dee609fd4be01183d37fe8) Upgrade Go module dependencies to address the following CVEs:
   - [`3499c26e8a92`](https://github.com/openshift/velero/commit/3499c26e8a92ded58e2c626fcb9ec72b1e1a333f) Merge pull request #522 from weshayutin/oadp1410cve
+  - [`a8d6fe49fd74`](https://github.com/openshift/velero/commit/a8d6fe49fd74d87e3fc1129922067da888aa93e0) Add joeavaikath to OWNERS
+  - [`71b0dd2a5f11`](https://github.com/openshift/velero/commit/71b0dd2a5f11ebf46991b8d72d8d67c0b3870520) Merge pull request #531 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `1f70992d2ebe` → `3b709ad463d9`
   - [`4f06d71a97b7`](https://github.com/migtools/kopia/commit/4f06d71a97b7fec994cc87171796acbe8aa8c667) fix(deps): OADP-7565,OADP-7569,OADP-7572: bump Go toolchain to 1.25.8 and update dependencies
   - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
