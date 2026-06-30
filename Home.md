@@ -54,9 +54,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-2/12 repos ready (16%) | 21 error(s)
+2/12 repos ready (16%) | 12 error(s)
 
-> Latest PR: [oadp-operator #2116](https://github.com/openshift/oadp-operator/pull/2116) Wave 3 · **111 days ago**
+> Latest PR: [openshift-velero-plugin #413](https://github.com/openshift/openshift-velero-plugin/pull/413) Wave 4 · **today**
 
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
@@ -64,14 +64,23 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 **Open rebase PRs:**
 
+- [kopia #32](https://github.com/migtools/kopia/pull/32) — Wave 1 (2026-06-30)
+- [hypershift-oadp-plugin #283](https://github.com/openshift/hypershift-oadp-plugin/pull/283) — Wave 3 (2026-06-30)
 - [oadp-operator #2116](https://github.com/openshift/oadp-operator/pull/2116) — Wave 3 (2026-03-11)
+- [velero-plugin-for-aws #140](https://github.com/openshift/velero-plugin-for-aws/pull/140) — Wave 3 (2026-06-30)
+- [velero-plugin-for-legacy-aws #62](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/62) — Wave 3 (2026-06-30)
+- [velero-plugin-for-microsoft-azure #139](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/139) — Wave 3 (2026-06-30)
+- [velero-plugin-for-gcp #135](https://github.com/openshift/velero-plugin-for-gcp/pull/135) — Wave 3 (2026-06-30)
+- [oadp-non-admin #355](https://github.com/migtools/oadp-non-admin/pull/355) — Wave 4 (2026-06-30)
+- [openshift-velero-plugin #413](https://github.com/openshift/openshift-velero-plugin/pull/413) — Wave 4 (2026-06-30)
+- [oadp-must-gather #112](https://github.com/openshift/oadp-must-gather/pull/112) — Wave 5 (2026-06-30)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.5*
-2/12 repos ready (16%) | 21 error(s)
+2/12 repos ready (16%) | 12 error(s)
 
 :construction: Waves needing attention:
   • Wave 3 — Plugins and Operator (0/7)
@@ -79,8 +88,26 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 5 — Final Dependents (0/1)
 
 :memo: Open rebase PRs:
+  • kopia #32 — Wave 1 (2026-06-30)
+    https://github.com/migtools/kopia/pull/32
+  • hypershift-oadp-plugin #283 — Wave 3 (2026-06-30)
+    https://github.com/openshift/hypershift-oadp-plugin/pull/283
   • oadp-operator #2116 — Wave 3 (2026-03-11)
     https://github.com/openshift/oadp-operator/pull/2116
+  • velero-plugin-for-aws #140 — Wave 3 (2026-06-30)
+    https://github.com/openshift/velero-plugin-for-aws/pull/140
+  • velero-plugin-for-legacy-aws #62 — Wave 3 (2026-06-30)
+    https://github.com/openshift/velero-plugin-for-legacy-aws/pull/62
+  • velero-plugin-for-microsoft-azure #139 — Wave 3 (2026-06-30)
+    https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/139
+  • velero-plugin-for-gcp #135 — Wave 3 (2026-06-30)
+    https://github.com/openshift/velero-plugin-for-gcp/pull/135
+  • oadp-non-admin #355 — Wave 4 (2026-06-30)
+    https://github.com/migtools/oadp-non-admin/pull/355
+  • openshift-velero-plugin #413 — Wave 4 (2026-06-30)
+    https://github.com/openshift/openshift-velero-plugin/pull/413
+  • oadp-must-gather #112 — Wave 5 (2026-06-30)
+    https://github.com/openshift/oadp-must-gather/pull/112
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5
 ```
@@ -89,11 +116,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-0/13 repos ready (0%) | 37 error(s) | 2 warning(s)
+0/12 repos ready (0%) | 24 error(s) | 2 warning(s)
 
-> **TODO:** Rebase configs are yet to be added for oadp-1.4
-
-- :construction: [Wave 1 — Independent Dependencies (0/2)](Rebase-Status-oadp-1.4#construction-wave-1--independent-dependencies-02)
+- :construction: [Wave 1 — Independent Dependencies (0/1)](Rebase-Status-oadp-1.4#construction-wave-1--independent-dependencies-01)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.4#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-02)
@@ -104,10 +129,10 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-0/13 repos ready (0%) | 37 error(s) | 2 warning(s)
+0/12 repos ready (0%) | 24 error(s) | 2 warning(s)
 
 :construction: Waves needing attention:
-  • Wave 1 — Independent Dependencies (0/2)
+  • Wave 1 — Independent Dependencies (0/1)
   • Wave 2 — Velero Integration (0/1)
   • Wave 3 — Plugins and Operator (0/7)
   • Wave 4 — Downstream Controllers (0/2)
@@ -120,11 +145,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.3](Rebase-Status-oadp-1.3)
 
-0/13 repos ready (0%) | 38 error(s) | 5 warning(s)
+0/12 repos ready (0%) | 27 error(s) | 5 warning(s)
 
-> **TODO:** Rebase configs are yet to be added for oadp-1.3
-
-- :construction: [Wave 1 — Independent Dependencies (0/2)](Rebase-Status-oadp-1.3#construction-wave-1--independent-dependencies-02)
+- :construction: [Wave 1 — Independent Dependencies (0/1)](Rebase-Status-oadp-1.3#construction-wave-1--independent-dependencies-01)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.3#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.3#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.3#construction-wave-4--downstream-controllers-02)
@@ -135,10 +158,10 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.3*
-0/13 repos ready (0%) | 38 error(s) | 5 warning(s)
+0/12 repos ready (0%) | 27 error(s) | 5 warning(s)
 
 :construction: Waves needing attention:
-  • Wave 1 — Independent Dependencies (0/2)
+  • Wave 1 — Independent Dependencies (0/1)
   • Wave 2 — Velero Integration (0/1)
   • Wave 3 — Plugins and Operator (0/7)
   • Wave 4 — Downstream Controllers (0/2)
