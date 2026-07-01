@@ -1,8 +1,19 @@
 # OADP Rebase Status: oadp-1.3
 
-_Generated 2026-07-01 20:41 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-01 21:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **1/12 repos ready (8%)** | 22 errors | 5 warnings
+
+### :construction: Velero Tag Alignment
+
+2/3 repos at or after `v1.12.4` (`7d8417b2c587`)
+
+| Repo | Pinned Commit | Status |
+| --- | --- | :---: |
+| [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`2a19a7bf1ac3`](https://github.com/openshift/velero/commit/2a19a7bf1ac3) | :x: |
+| [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`926f317d8f75`](https://github.com/openshift/velero/commit/926f317d8f75) | :white_check_mark: |
+| [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`926f317d8f75`](https://github.com/openshift/velero/commit/926f317d8f75) | :white_check_mark: |
+
 
 ## :construction: Wave 1 — Independent Dependencies (0/1)
 
