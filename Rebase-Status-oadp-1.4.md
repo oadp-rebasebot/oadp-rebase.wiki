@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-07-01 09:34 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-01 10:46 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **0/12 repos ready (0%)** | 24 errors | 2 warnings
 
@@ -735,9 +735,6 @@ _Generated 2026-07-01 09:34 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
   - [`f3b4bb08f65c`](https://github.com/migtools/kopia/commit/f3b4bb08f65c64490feebd4144343755c90a23b8) fix(deps): remediate HIGH/CRITICAL CVEs in Go dependencies
   - [`3b709ad463d9`](https://github.com/migtools/kopia/commit/3b709ad463d9d98645a6a6eae87bc3c791686797) Merge pull request #31 from migtools/oadp1410cve
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.4): `7b382e57f35f` → `739af56b30cb`
-  - [`1fa6eaaa88da`](https://github.com/openshift/restic/commit/1fa6eaaa88da02757c4e407d59e58ca9a46f51f2) fix 18 CVE's :/
-  - [`739af56b30cb`](https://github.com/openshift/restic/commit/739af56b30cb46a4431d43f45439866b836ad92b) Merge pull request #53 from weshayutin/oadp14cve
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `58873ca30add` → `71b0dd2a5f11`
   - [`da75585fd484`](https://github.com/openshift/velero/commit/da75585fd484c32e63b1fbb57f47c39e6314a767) Konflux: ART: Add LABEL(s)
   - [`260d38ab5897`](https://github.com/openshift/velero/commit/260d38ab5897d9aab6595d558001817ea0dfee81) Merge pull request #454 from rayfordj/konflux/1-4/add-labels
@@ -759,6 +756,9 @@ _Generated 2026-07-01 09:34 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
   - [`f3b4bb08f65c`](https://github.com/migtools/kopia/commit/f3b4bb08f65c64490feebd4144343755c90a23b8) fix(deps): remediate HIGH/CRITICAL CVEs in Go dependencies
   - [`3b709ad463d9`](https://github.com/migtools/kopia/commit/3b709ad463d9d98645a6a6eae87bc3c791686797) Merge pull request #31 from migtools/oadp1410cve
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.4): `7b382e57f35f` → `739af56b30cb`
+  - [`1fa6eaaa88da`](https://github.com/openshift/restic/commit/1fa6eaaa88da02757c4e407d59e58ca9a46f51f2) fix 18 CVE's :/
+  - [`739af56b30cb`](https://github.com/openshift/restic/commit/739af56b30cb46a4431d43f45439866b836ad92b) Merge pull request #53 from weshayutin/oadp14cve
 - :x: branch rebase-bot-oadp-1.4 not found in oadp-rebasebot/oadp-must-gather
 
 ---
