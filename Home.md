@@ -77,7 +77,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 2/12 repos ready (16%) | 12 error(s)
 
-> Latest PR: [oadp-must-gather #112](https://github.com/openshift/oadp-must-gather/pull/112) Wave 5 · **today**
+> Latest PR: [oadp-must-gather #112](https://github.com/openshift/oadp-must-gather/pull/112) Wave 5 · **1 day ago**
 
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
@@ -128,7 +128,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-0/12 repos ready (0%) | 25 error(s) | 2 warning(s)
+0/12 repos ready (0%) | 24 error(s) | 2 warning(s)
+
+> Latest PR: [oadp-non-admin #357](https://github.com/migtools/oadp-non-admin/pull/357) Wave 4 · **today**
 
 - :construction: [Wave 1 — Independent Dependencies (0/1)](Rebase-Status-oadp-1.4#construction-wave-1--independent-dependencies-01)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.4#construction-wave-2--velero-integration-01)
@@ -136,12 +138,16 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-02)
 - :construction: [Wave 5 — Final Dependents (0/1)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-01)
 
+**Open rebase PRs:**
+
+- [oadp-non-admin #357](https://github.com/migtools/oadp-non-admin/pull/357) — Wave 4 (2026-07-01)
+
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.4*
-0/12 repos ready (0%) | 25 error(s) | 2 warning(s)
+0/12 repos ready (0%) | 24 error(s) | 2 warning(s)
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (0/1)
@@ -149,6 +155,10 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 3 — Plugins and Operator (0/7)
   • Wave 4 — Downstream Controllers (0/2)
   • Wave 5 — Final Dependents (0/1)
+
+:memo: Open rebase PRs:
+  • oadp-non-admin #357 — Wave 4 (2026-07-01)
+    https://github.com/migtools/oadp-non-admin/pull/357
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
