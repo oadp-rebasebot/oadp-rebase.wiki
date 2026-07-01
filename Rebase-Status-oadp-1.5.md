@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-07-01 20:17 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-01 20:41 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **2/12 repos ready (16%)** | 12 errors
 
@@ -975,6 +975,11 @@ _Generated 2026-07-01 20:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`e9c89e4985d0`](https://github.com/openshift/velero/commit/e9c89e4985d0c43fc60ec6e212de53aa7ab138b2) Merge pull request #476 from oadp-rebasebot/rebase-bot-oadp-1.5
   - [`15d0a5b1bf9e`](https://github.com/openshift/velero/commit/15d0a5b1bf9eb45e419c6616ed5fc46901df4c61) Add joeavaikath to OWNERS
   - [`d673230b813e`](https://github.com/openshift/velero/commit/d673230b813e753c7f7bab0aa0433ce9e3b5469f) Merge pull request #532 from Joeavaikath/owners-add-joeavaikath-oadp-1.5
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `20bfabbfc7a0` → `0a1d66529b34`
+  - [`ded07ca0a9d3`](https://github.com/migtools/kopia/commit/ded07ca0a9d3760b48606c4d1509751e935b412c) fix(deps): OADP-7565,OADP-7570,OADP-7573: bump Go toolchain to 1.25.8 and update dependencies
+  - [`2090090d07cc`](https://github.com/migtools/kopia/commit/2090090d07ccb0ab7f6e1b0970d07ce0685dd1b9) Merge pull request #13 from kaovilai/oadp-1.5-go1.25.8
+  - [`96d71b8ddccb`](https://github.com/migtools/kopia/commit/96d71b8ddccb2910b557312cd234ed8939327802) UPSTREAM: <carry>: Add OWNERS file
+  - [`0a1d66529b34`](https://github.com/migtools/kopia/commit/0a1d66529b341eed29d1ba3d81124d372ae836c1) Merge pull request #17 from migtools/add-owners-oadp-1.5
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `bb16c8444fc0` → `d673230b813e`
   - [`06673d9eae19`](https://github.com/openshift/velero/commit/06673d9eae191bf4b2f6de21ae2cda1659b0323a) Konflux: ART: Add LABEL(s)
   - [`fbab83cfc995`](https://github.com/openshift/velero/commit/fbab83cfc9956b7b6c30a6e3fa5c4557e8341602) Merge pull request #455 from rayfordj/konflux/1-5/add-labels
@@ -1010,11 +1015,6 @@ _Generated 2026-07-01 20:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`c2b60d50768f`](https://github.com/openshift/restic/commit/c2b60d50768f6d5907b319e5fd143d2fc69654d6) Merge pull request #46 from kaovilai/fix-google-api-compat-grpc
   - [`9ea76f6cf3cc`](https://github.com/openshift/restic/commit/9ea76f6cf3cc6a4186e249168e24900afd9c6f7e) update go-jose to v4.1.4 in go.mod and go.sum
   - [`ea97d86249a9`](https://github.com/openshift/restic/commit/ea97d86249a9793796361efa7d624991075aa8cc) Merge pull request #47 from kaovilai/joseloves-oadp-1.5
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `20bfabbfc7a0` → `0a1d66529b34`
-  - [`ded07ca0a9d3`](https://github.com/migtools/kopia/commit/ded07ca0a9d3760b48606c4d1509751e935b412c) fix(deps): OADP-7565,OADP-7570,OADP-7573: bump Go toolchain to 1.25.8 and update dependencies
-  - [`2090090d07cc`](https://github.com/migtools/kopia/commit/2090090d07ccb0ab7f6e1b0970d07ce0685dd1b9) Merge pull request #13 from kaovilai/oadp-1.5-go1.25.8
-  - [`96d71b8ddccb`](https://github.com/migtools/kopia/commit/96d71b8ddccb2910b557312cd234ed8939327802) UPSTREAM: <carry>: Add OWNERS file
-  - [`0a1d66529b34`](https://github.com/migtools/kopia/commit/0a1d66529b341eed29d1ba3d81124d372ae836c1) Merge pull request #17 from migtools/add-owners-oadp-1.5
 
 ---
 
