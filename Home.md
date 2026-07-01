@@ -111,7 +111,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.3](Rebase-Status-oadp-1.3)
 
-1/12 repos ready (8%) | 26 error(s) | 5 warning(s)
+1/12 repos ready (8%) | 25 error(s) | 6 warning(s)
 
 > Latest PR: [kopia #33](https://github.com/migtools/kopia/pull/33) Wave 1 · **today**
 
@@ -129,7 +129,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.3*
-1/12 repos ready (8%) | 26 error(s) | 5 warning(s)
+1/12 repos ready (8%) | 25 error(s) | 6 warning(s)
 
 :construction: Waves needing attention:
   • Wave 2 — Velero Integration (0/1)
