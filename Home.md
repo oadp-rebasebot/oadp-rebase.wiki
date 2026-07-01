@@ -157,9 +157,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.3](Rebase-Status-oadp-1.3)
 
-0/12 repos ready (0%) | 27 error(s) | 5 warning(s)
+0/12 repos ready (0%) | 24 error(s) | 5 warning(s)
 
-> Latest PR: [kopia #33](https://github.com/migtools/kopia/pull/33) Wave 1 · **today**
+> Latest PR: [oadp-must-gather #126](https://github.com/openshift/oadp-must-gather/pull/126) Wave 5 · **today**
 
 - :construction: [Wave 1 — Independent Dependencies (0/1)](Rebase-Status-oadp-1.3#construction-wave-1--independent-dependencies-01)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.3#construction-wave-2--velero-integration-01)
@@ -170,13 +170,16 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 **Open rebase PRs:**
 
 - [kopia #33](https://github.com/migtools/kopia/pull/33) — Wave 1 (2026-06-30)
+- [velero #534](https://github.com/openshift/velero/pull/534) — Wave 2 (2026-07-01)
+- [openshift-velero-plugin #425](https://github.com/openshift/openshift-velero-plugin/pull/425) — Wave 4 (2026-07-01)
+- [oadp-must-gather #126](https://github.com/openshift/oadp-must-gather/pull/126) — Wave 5 (2026-07-01)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.3*
-0/12 repos ready (0%) | 27 error(s) | 5 warning(s)
+0/12 repos ready (0%) | 24 error(s) | 5 warning(s)
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (0/1)
@@ -188,6 +191,12 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 :memo: Open rebase PRs:
   • kopia #33 — Wave 1 (2026-06-30)
     https://github.com/migtools/kopia/pull/33
+  • velero #534 — Wave 2 (2026-07-01)
+    https://github.com/openshift/velero/pull/534
+  • openshift-velero-plugin #425 — Wave 4 (2026-07-01)
+    https://github.com/openshift/openshift-velero-plugin/pull/425
+  • oadp-must-gather #126 — Wave 5 (2026-07-01)
+    https://github.com/openshift/oadp-must-gather/pull/126
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.3
 ```
