@@ -101,19 +101,20 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-0/12 repos ready (0%) | 23 error(s) | 2 warning(s)
+1/12 repos ready (8%) | 19 error(s) | 2 warning(s)
 
-> Latest PR: [velero #536](https://github.com/openshift/velero/pull/536) Wave 2 · **today**
+> Latest PR: [velero-plugin-for-gcp #147](https://github.com/openshift/velero-plugin-for-gcp/pull/147) Wave 3 · **today**
 
 - :construction: [Wave 1 — Independent Dependencies (0/1)](Rebase-Status-oadp-1.4#construction-wave-1--independent-dependencies-01)
-- :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.4#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-02)
 - :construction: [Wave 5 — Final Dependents (0/1)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-01)
 
 **Open rebase PRs:**
 
-- [velero #536](https://github.com/openshift/velero/pull/536) — Wave 2 (2026-07-01)
+- [velero-plugin-for-aws #149](https://github.com/openshift/velero-plugin-for-aws/pull/149) — Wave 3 (2026-07-01)
+- [velero-plugin-for-microsoft-azure #151](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/151) — Wave 3 (2026-07-01)
+- [velero-plugin-for-gcp #147](https://github.com/openshift/velero-plugin-for-gcp/pull/147) — Wave 3 (2026-07-01)
 - [oadp-non-admin #357](https://github.com/migtools/oadp-non-admin/pull/357) — Wave 4 (2026-07-01)
 
 <details>
@@ -121,18 +122,21 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-0/12 repos ready (0%) | 23 error(s) | 2 warning(s)
+1/12 repos ready (8%) | 19 error(s) | 2 warning(s)
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (0/1)
-  • Wave 2 — Velero Integration (0/1)
   • Wave 3 — Plugins and Operator (0/7)
   • Wave 4 — Downstream Controllers (0/2)
   • Wave 5 — Final Dependents (0/1)
 
 :memo: Open rebase PRs:
-  • velero #536 — Wave 2 (2026-07-01)
-    https://github.com/openshift/velero/pull/536
+  • velero-plugin-for-aws #149 — Wave 3 (2026-07-01)
+    https://github.com/openshift/velero-plugin-for-aws/pull/149
+  • velero-plugin-for-microsoft-azure #151 — Wave 3 (2026-07-01)
+    https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/151
+  • velero-plugin-for-gcp #147 — Wave 3 (2026-07-01)
+    https://github.com/openshift/velero-plugin-for-gcp/pull/147
   • oadp-non-admin #357 — Wave 4 (2026-07-01)
     https://github.com/migtools/oadp-non-admin/pull/357
 
