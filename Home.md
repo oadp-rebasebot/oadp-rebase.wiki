@@ -4,38 +4,18 @@
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-15/18 repos ready (83%) | 3 error(s)
+18/18 repos ready (100%)
 
 :white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
 
-> Latest PR: [oadp-cli #220](https://github.com/migtools/oadp-cli/pull/220) Wave 5 · **today**
-
-- :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
-
-**Open rebase PRs:**
-
-- [oadp-must-gather #131](https://github.com/openshift/oadp-must-gather/pull/131) — Wave 5 (2026-07-02)
-- [oadp-cli #220](https://github.com/migtools/oadp-cli/pull/220) — Wave 5 (2026-07-02)
-- [kubevirt-datamover-plugin #28](https://github.com/migtools/kubevirt-datamover-plugin/pull/28) — Wave 5 (2026-07-02)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-15/18 repos ready (83%) | 3 error(s)
+18/18 repos ready (100%)
 :white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
-
-:construction: Waves needing attention:
-  • Wave 5 — Final Dependents (0/3)
-
-:memo: Open rebase PRs:
-  • oadp-must-gather #131 — Wave 5 (2026-07-02)
-    https://github.com/openshift/oadp-must-gather/pull/131
-  • oadp-cli #220 — Wave 5 (2026-07-02)
-    https://github.com/migtools/oadp-cli/pull/220
-  • kubevirt-datamover-plugin #28 — Wave 5 (2026-07-02)
-    https://github.com/migtools/kubevirt-datamover-plugin/pull/28
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
