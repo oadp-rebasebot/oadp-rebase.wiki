@@ -4,7 +4,7 @@
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-4/18 repos ready (22%) | 14 error(s)
+4/18 repos ready (22%) | 14 error(s) | 1 warning(s)
 
 :white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
 
@@ -34,7 +34,7 @@
 
 ```
 *OADP Rebase Status: oadp-1.6*
-4/18 repos ready (22%) | 14 error(s)
+4/18 repos ready (22%) | 14 error(s) | 1 warning(s)
 :white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
 
 :construction: Waves needing attention:
