@@ -4,34 +4,38 @@
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-14/18 repos ready (77%) | 4 error(s)
+15/18 repos ready (83%) | 3 error(s)
 
 :white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
 
-> Latest PR: [hypershift-oadp-plugin #291](https://github.com/openshift/hypershift-oadp-plugin/pull/291) Wave 3 · **today**
+> Latest PR: [oadp-cli #220](https://github.com/migtools/oadp-cli/pull/220) Wave 5 · **today**
 
-- :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
 
 **Open rebase PRs:**
 
-- [hypershift-oadp-plugin #291](https://github.com/openshift/hypershift-oadp-plugin/pull/291) — Wave 3 (2026-07-02)
+- [oadp-must-gather #131](https://github.com/openshift/oadp-must-gather/pull/131) — Wave 5 (2026-07-02)
+- [oadp-cli #220](https://github.com/migtools/oadp-cli/pull/220) — Wave 5 (2026-07-02)
+- [kubevirt-datamover-plugin #28](https://github.com/migtools/kubevirt-datamover-plugin/pull/28) — Wave 5 (2026-07-02)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-14/18 repos ready (77%) | 4 error(s)
+15/18 repos ready (83%) | 3 error(s)
 :white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
 
 :construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (6/7)
   • Wave 5 — Final Dependents (0/3)
 
 :memo: Open rebase PRs:
-  • hypershift-oadp-plugin #291 — Wave 3 (2026-07-02)
-    https://github.com/openshift/hypershift-oadp-plugin/pull/291
+  • oadp-must-gather #131 — Wave 5 (2026-07-02)
+    https://github.com/openshift/oadp-must-gather/pull/131
+  • oadp-cli #220 — Wave 5 (2026-07-02)
+    https://github.com/migtools/oadp-cli/pull/220
+  • kubevirt-datamover-plugin #28 — Wave 5 (2026-07-02)
+    https://github.com/migtools/kubevirt-datamover-plugin/pull/28
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
@@ -40,13 +44,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-3/12 repos ready (25%) | 11 error(s)
+4/12 repos ready (33%) | 10 error(s)
 
 :construction: Velero `v1.16.2` — 5/9 repos aligned ([details](Rebase-Status-oadp-1.5#velero-tag-alignment))
 
 > Latest PR: [openshift-velero-plugin #428](https://github.com/openshift/openshift-velero-plugin/pull/428) Wave 4 · **today**
 
-- :construction: [Wave 3 — Plugins and Operator (1/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-17)
+- :construction: [Wave 3 — Plugins and Operator (2/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-27)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
 - :construction: [Wave 5 — Final Dependents (0/1)](Rebase-Status-oadp-1.5#construction-wave-5--final-dependents-01)
 
@@ -54,7 +58,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 - [kopia #32](https://github.com/migtools/kopia/pull/32) — Wave 1 (2026-06-30)
 - [hypershift-oadp-plugin #283](https://github.com/openshift/hypershift-oadp-plugin/pull/283) — Wave 3 (2026-06-30)
-- [velero-plugin-for-aws #151](https://github.com/openshift/velero-plugin-for-aws/pull/151) — Wave 3 (2026-07-02)
 - [velero-plugin-for-legacy-aws #64](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/64) — Wave 3 (2026-07-02)
 - [velero-plugin-for-microsoft-azure #139](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/139) — Wave 3 (2026-06-30)
 - [velero-plugin-for-gcp #135](https://github.com/openshift/velero-plugin-for-gcp/pull/135) — Wave 3 (2026-06-30)
@@ -67,11 +70,11 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.5*
-3/12 repos ready (25%) | 11 error(s)
+4/12 repos ready (33%) | 10 error(s)
 :construction: Velero v1.16.2 — 5/9 repos aligned
 
 :construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (1/7)
+  • Wave 3 — Plugins and Operator (2/7)
   • Wave 4 — Downstream Controllers (0/2)
   • Wave 5 — Final Dependents (0/1)
 
@@ -80,8 +83,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/migtools/kopia/pull/32
   • hypershift-oadp-plugin #283 — Wave 3 (2026-06-30)
     https://github.com/openshift/hypershift-oadp-plugin/pull/283
-  • velero-plugin-for-aws #151 — Wave 3 (2026-07-02)
-    https://github.com/openshift/velero-plugin-for-aws/pull/151
   • velero-plugin-for-legacy-aws #64 — Wave 3 (2026-07-02)
     https://github.com/openshift/velero-plugin-for-legacy-aws/pull/64
   • velero-plugin-for-microsoft-azure #139 — Wave 3 (2026-06-30)
