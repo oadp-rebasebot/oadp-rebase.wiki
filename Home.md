@@ -4,19 +4,18 @@
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-13/18 repos ready (72%) | 5 error(s)
+12/18 repos ready (66%) | 6 error(s)
 
 :white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
 
 > Latest PR: [kubevirt-datamover-plugin #27](https://github.com/migtools/kubevirt-datamover-plugin/pull/27) Wave 5 · **today**
 
-- :construction: [Wave 3 — Plugins and Operator (5/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-57)
+- :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
 - :construction: [Wave 4 — Downstream Controllers (2/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-24)
-- :construction: [Wave 5 — Final Dependents (2/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-23)
+- :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
 
 **Open rebase PRs:**
 
-- [oadp-operator #2279](https://github.com/openshift/oadp-operator/pull/2279) — Wave 3 (2026-07-02)
 - [kubevirt-datamover-controller #94](https://github.com/migtools/kubevirt-datamover-controller/pull/94) — Wave 4 (2026-07-02)
 - [kubevirt-datamover-plugin #27](https://github.com/migtools/kubevirt-datamover-plugin/pull/27) — Wave 5 (2026-07-02)
 
@@ -25,17 +24,15 @@
 
 ```
 *OADP Rebase Status: oadp-1.6*
-13/18 repos ready (72%) | 5 error(s)
+12/18 repos ready (66%) | 6 error(s)
 :white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
 
 :construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (5/7)
+  • Wave 3 — Plugins and Operator (6/7)
   • Wave 4 — Downstream Controllers (2/4)
-  • Wave 5 — Final Dependents (2/3)
+  • Wave 5 — Final Dependents (0/3)
 
 :memo: Open rebase PRs:
-  • oadp-operator #2279 — Wave 3 (2026-07-02)
-    https://github.com/openshift/oadp-operator/pull/2279
   • kubevirt-datamover-controller #94 — Wave 4 (2026-07-02)
     https://github.com/migtools/kubevirt-datamover-controller/pull/94
   • kubevirt-datamover-plugin #27 — Wave 5 (2026-07-02)
@@ -113,9 +110,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-3/12 repos ready (25%) | 15 error(s) | 2 warning(s)
+3/12 repos ready (25%) | 14 error(s) | 2 warning(s)
 
-:construction: Velero `v1.14.0` — 6/7 repos aligned ([details](Rebase-Status-oadp-1.4#velero-tag-alignment))
+:white_check_mark: Velero `v1.14.0` — all 7 repos aligned
 
 > Latest PR: [oadp-operator #2277](https://github.com/openshift/oadp-operator/pull/2277) Wave 3 · **today**
 
@@ -135,8 +132,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-3/12 repos ready (25%) | 15 error(s) | 2 warning(s)
-:construction: Velero v1.14.0 — 6/7 repos aligned
+3/12 repos ready (25%) | 14 error(s) | 2 warning(s)
+:white_check_mark: Velero v1.14.0 — all 7 repos aligned
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (0/1)
