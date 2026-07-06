@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.3
 
-_Generated 2026-07-06 18:44 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-06 19:22 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **1/12 repos ready (8%)** | 22 errors | 5 warnings
 
@@ -29,7 +29,7 @@ _Generated 2026-07-06 18:44 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.12.4](https://github.com/velero-io/velero/tree/v1.12.4) | [![oadp-1.3](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-3)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-3) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.3) | [1.25.0](https://github.com/openshift/velero/blob/oadp-1.3/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 1/1 | ✅ | [2026-07-06](https://quay.io/repository/konveyor/velero-restore-helper?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.3/konflux.Dockerfile) |
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.12.4](https://github.com/velero-io/velero/tree/v1.12.4) | [![oadp-1.3](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-3)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-3) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.3) | [1.25.0](https://github.com/openshift/velero/blob/oadp-1.3/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 1/1 | ✅ | [2026-07-06](https://quay.io/repository/konveyor/velero?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.3/konflux.Dockerfile) |
 
 **velero**
 
@@ -394,13 +394,6 @@ _Generated 2026-07-06 18:44 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`28a1252482ee`](https://github.com/openshift/velero/commit/28a1252482eeebad6a6b997044c77ff4045f9949) UPSTREAM: <drop>: Updating go modules
   - [`85b02692002b`](https://github.com/openshift/velero/commit/85b02692002b8fa1d9a2d193d73c0e6726422141) UPSTREAM: <drop>: update restic @ 0c3ab0dae (branch oadp-1.3)
   - [`3c36f973b6df`](https://github.com/openshift/velero/commit/3c36f973b6df9dfa406bb826d6090d97be9243e0) Merge pull request #534 from oadp-rebasebot/rebase-bot-oadp-1.3
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.3): `ce9801f25513` → `0c3ab0dae450`
-  - [`22f19f38be7a`](https://github.com/openshift/restic/commit/22f19f38be7a3ffa0ff039ba5b89ca792bc8205d) OADP-7568+OADP-7571: bump Go 1.25.0, x/crypto, x/net, grpc
-  - [`84965fe8be4f`](https://github.com/openshift/restic/commit/84965fe8be4ff3ed8f981c2b46c2b69accf709d2) OADP-7568: Fix goimports ordering in tag_list_test.go
-  - [`cf2f1670c638`](https://github.com/openshift/restic/commit/cf2f1670c638006112167b5bf461543cbac8d825) OADP-7568: Fix go vet non-constant format string in cmd_rewrite.go
-  - [`f88cc5078ea5`](https://github.com/openshift/restic/commit/f88cc5078ea50645cdd9be1b6696251adc816915) Merge pull request #48 from kaovilai/oadp-13cves
-  - [`54b69174c010`](https://github.com/openshift/restic/commit/54b69174c010b9f18cfc3b2a3cfa1ed1499c4471) Fix CVEs in go-jose/v4, x/crypto, x/net, and x/sys
-  - [`0c3ab0dae450`](https://github.com/openshift/restic/commit/0c3ab0dae4505c4d52558347004d99ee1eecbadc) Merge pull request #54 from weshayutin/oadp1310cve
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.3): `9ea7d9e265c8` → `e8a1ecd858b7`
   - [`d8b5c97197e9`](https://github.com/migtools/kopia/commit/d8b5c97197e98b7523111d746259cc3204ce1b9c) Fix multiple HIGH/CRITICAL CVEs in Go dependencies
   - [`4ff76885a53b`](https://github.com/migtools/kopia/commit/4ff76885a53bab915ed6deb33663bdda42a58c12) update otel cves
@@ -431,6 +424,13 @@ _Generated 2026-07-06 18:44 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`28a1252482ee`](https://github.com/openshift/velero/commit/28a1252482eeebad6a6b997044c77ff4045f9949) UPSTREAM: <drop>: Updating go modules
   - [`85b02692002b`](https://github.com/openshift/velero/commit/85b02692002b8fa1d9a2d193d73c0e6726422141) UPSTREAM: <drop>: update restic @ 0c3ab0dae (branch oadp-1.3)
   - [`3c36f973b6df`](https://github.com/openshift/velero/commit/3c36f973b6df9dfa406bb826d6090d97be9243e0) Merge pull request #534 from oadp-rebasebot/rebase-bot-oadp-1.3
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.3): `ce9801f25513` → `0c3ab0dae450`
+  - [`22f19f38be7a`](https://github.com/openshift/restic/commit/22f19f38be7a3ffa0ff039ba5b89ca792bc8205d) OADP-7568+OADP-7571: bump Go 1.25.0, x/crypto, x/net, grpc
+  - [`84965fe8be4f`](https://github.com/openshift/restic/commit/84965fe8be4ff3ed8f981c2b46c2b69accf709d2) OADP-7568: Fix goimports ordering in tag_list_test.go
+  - [`cf2f1670c638`](https://github.com/openshift/restic/commit/cf2f1670c638006112167b5bf461543cbac8d825) OADP-7568: Fix go vet non-constant format string in cmd_rewrite.go
+  - [`f88cc5078ea5`](https://github.com/openshift/restic/commit/f88cc5078ea50645cdd9be1b6696251adc816915) Merge pull request #48 from kaovilai/oadp-13cves
+  - [`54b69174c010`](https://github.com/openshift/restic/commit/54b69174c010b9f18cfc3b2a3cfa1ed1499c4471) Fix CVEs in go-jose/v4, x/crypto, x/net, and x/sys
+  - [`0c3ab0dae450`](https://github.com/openshift/restic/commit/0c3ab0dae4505c4d52558347004d99ee1eecbadc) Merge pull request #54 from weshayutin/oadp1310cve
 
 ---
 
