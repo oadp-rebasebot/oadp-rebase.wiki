@@ -28,7 +28,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :construction: Velero `v1.16.2` — 5/9 repos aligned ([details](Rebase-Status-oadp-1.5#velero-tag-alignment))
 
-> Latest PR: [openshift-velero-plugin #428](https://github.com/openshift/openshift-velero-plugin/pull/428) Wave 4 · **3 days ago**
+> Latest PR: [oadp-must-gather #132](https://github.com/openshift/oadp-must-gather/pull/132) Wave 5 · **today**
 
 - :construction: [Wave 3 — Plugins and Operator (3/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-37)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
@@ -42,6 +42,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 - [velero-plugin-for-gcp #135](https://github.com/openshift/velero-plugin-for-gcp/pull/135) — Wave 3 (2026-06-30)
 - [oadp-non-admin #355](https://github.com/migtools/oadp-non-admin/pull/355) — Wave 4 (2026-06-30)
 - [openshift-velero-plugin #428](https://github.com/openshift/openshift-velero-plugin/pull/428) — Wave 4 (2026-07-02)
+- [oadp-must-gather #132](https://github.com/openshift/oadp-must-gather/pull/132) — Wave 5 (2026-07-06)
 
 <details>
 <summary>Copy</summary>
@@ -69,6 +70,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/migtools/oadp-non-admin/pull/355
   • openshift-velero-plugin #428 — Wave 4 (2026-07-02)
     https://github.com/openshift/openshift-velero-plugin/pull/428
+  • oadp-must-gather #132 — Wave 5 (2026-07-06)
+    https://github.com/openshift/oadp-must-gather/pull/132
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5
 ```
