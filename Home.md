@@ -28,7 +28,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :construction: Velero `v1.16.2` — 5/9 repos aligned ([details](Rebase-Status-oadp-1.5#velero-tag-alignment))
 
-> Latest PR: [openshift-velero-plugin #428](https://github.com/openshift/openshift-velero-plugin/pull/428) Wave 4 · **2 days ago**
+> Latest PR: [openshift-velero-plugin #428](https://github.com/openshift/openshift-velero-plugin/pull/428) Wave 4 · **3 days ago**
 
 - :construction: [Wave 3 — Plugins and Operator (3/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-37)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
@@ -81,7 +81,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: Velero `v1.14.0` — all 7 repos aligned
 
-> Latest PR: [oadp-operator #2277](https://github.com/openshift/oadp-operator/pull/2277) Wave 3 · **2 days ago**
+> Latest PR: [oadp-operator #2277](https://github.com/openshift/oadp-operator/pull/2277) Wave 3 · **3 days ago**
 
 - :construction: [Wave 1 — Independent Dependencies (0/1)](Rebase-Status-oadp-1.4#construction-wave-1--independent-dependencies-01)
 - :construction: [Wave 3 — Plugins and Operator (2/7)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-27)
@@ -127,7 +127,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :construction: Velero `v1.12.4` — 2/3 repos aligned ([details](Rebase-Status-oadp-1.3#velero-tag-alignment))
 
-> Latest PR: [oadp-operator #2275](https://github.com/openshift/oadp-operator/pull/2275) Wave 3 · **3 days ago**
+> Latest PR: [oadp-operator #2275](https://github.com/openshift/oadp-operator/pull/2275) Wave 3 · **4 days ago**
 
 - :construction: [Wave 1 — Independent Dependencies (0/1)](Rebase-Status-oadp-1.3#construction-wave-1--independent-dependencies-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.3#construction-wave-3--plugins-and-operator-07)
