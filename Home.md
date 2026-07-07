@@ -35,7 +35,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
 
-> Latest PR: [oadp-must-gather #132](https://github.com/openshift/oadp-must-gather/pull/132) Wave 5 · **today**
+> Latest PR: [oadp-must-gather #132](https://github.com/openshift/oadp-must-gather/pull/132) Wave 5 · **1 day ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (3/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-37)
@@ -98,7 +98,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-operator #2277](https://github.com/openshift/oadp-operator/pull/2277) Wave 3 · **4 days ago**
+> Latest PR: [oadp-operator #2277](https://github.com/openshift/oadp-operator/pull/2277) Wave 3 · **5 days ago**
 
 - :construction: [Wave 3 — Plugins and Operator (2/7)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-27)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-02)
@@ -143,7 +143,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :construction: Velero `v1.12.4` — 2/3 repos aligned ([details](Rebase-Status-oadp-1.3#velero-tag-alignment))
 
-:shield: 4 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.3#shield-open-cve-fix-prs-4)
+:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.3#shield-open-cve-fix-prs-2)
 
 > Latest PR: [oadp-operator #2275](https://github.com/openshift/oadp-operator/pull/2275) Wave 3 · **5 days ago**
 
@@ -164,13 +164,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 *OADP Rebase Status: oadp-1.3*
 1/12 repos ready (8%) | 22 error(s) | 5 warning(s)
 :construction: Velero v1.12.4 — 2/3 repos aligned
-:shield: 4 open CVE fix PR(s)
+:shield: 2 open CVE fix PR(s)
   • openshift/velero-plugin-for-aws #129 — oadp-1.3: OADP-7568,OADP-7571: Fix CVEs: bump Go to 1.25.8, update dependencies
     https://github.com/openshift/velero-plugin-for-aws/pull/129
-  • openshift/velero-plugin-for-aws #119 — DNM: update golang to 1.25.3 for future CVE
-    https://github.com/openshift/velero-plugin-for-aws/pull/119
-  • openshift/velero-plugin-for-microsoft-azure #116 — DNM: update golang to 1.25.3 for future CVE
-    https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/116
   • openshift/openshift-velero-plugin #394 — oadp-1.3: OADP-7568,OADP-7571: Fix CVEs: bump Go to 1.25.8, update dependencies
     https://github.com/openshift/openshift-velero-plugin/pull/394
 
