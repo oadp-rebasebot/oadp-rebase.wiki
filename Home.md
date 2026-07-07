@@ -145,7 +145,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.3#shield-open-cve-fix-prs-2)
 
-> Latest PR: [oadp-operator #2275](https://github.com/openshift/oadp-operator/pull/2275) Wave 3 · **5 days ago**
+> Latest PR: [oadp-must-gather #133](https://github.com/openshift/oadp-must-gather/pull/133) Wave 5 · **today**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.3#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.3#construction-wave-3--plugins-and-operator-07)
@@ -154,8 +154,10 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 **Open rebase PRs:**
 
+- [velero #539](https://github.com/openshift/velero/pull/539) — Wave 2 (2026-07-07)
 - [oadp-operator #2275](https://github.com/openshift/oadp-operator/pull/2275) — Wave 3 (2026-07-01)
 - [openshift-velero-plugin #425](https://github.com/openshift/openshift-velero-plugin/pull/425) — Wave 4 (2026-07-01)
+- [oadp-must-gather #133](https://github.com/openshift/oadp-must-gather/pull/133) — Wave 5 (2026-07-07)
 
 <details>
 <summary>Copy</summary>
@@ -177,10 +179,14 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 5 — Final Dependents (0/1)
 
 :memo: Open rebase PRs:
+  • velero #539 — Wave 2 (2026-07-07)
+    https://github.com/openshift/velero/pull/539
   • oadp-operator #2275 — Wave 3 (2026-07-01)
     https://github.com/openshift/oadp-operator/pull/2275
   • openshift-velero-plugin #425 — Wave 4 (2026-07-01)
     https://github.com/openshift/openshift-velero-plugin/pull/425
+  • oadp-must-gather #133 — Wave 5 (2026-07-07)
+    https://github.com/openshift/oadp-must-gather/pull/133
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.3
 ```
