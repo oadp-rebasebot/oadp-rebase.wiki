@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-07-08 20:16 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-08 20:18 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/11 repos ready (27%)** | 11 errors | 2 warnings
 
@@ -31,15 +31,15 @@ All 7 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 
 **kopia**
 - :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/storage/azblob`: `v1.1.0` → `v1.3.2`
-- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/azidentity`: `v1.3.1` → `v1.5.2`
-- :chart_with_downwards_trend: `github.com/prometheus/common`: `v0.44.0` → `v0.52.3`
-- :chart_with_downwards_trend: `github.com/alecthomas/kingpin/v2`: `v2.3.2` → `v2.4.0`
-- :chart_with_downwards_trend: `github.com/prometheus/client_golang`: `v1.16.0` → `v1.19.0`
 - :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/azcore`: `v1.7.1` → `v1.11.1`
+- :chart_with_downwards_trend: `github.com/alecthomas/kingpin/v2`: `v2.3.2` → `v2.4.0`
 - :chart_with_downwards_trend: `github.com/google/fswalker`: `v0.3.2` → `v0.3.3`
+- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/azidentity`: `v1.3.1` → `v1.5.2`
 - :chart_with_downwards_trend: `github.com/gorilla/mux`: `v1.8.0` → `v1.8.1`
 - :chart_with_downwards_trend: `github.com/hanwen/go-fuse/v2`: `v2.4.0` → `v2.5.1`
+- :chart_with_downwards_trend: `github.com/prometheus/client_golang`: `v1.16.0` → `v1.19.0`
 - :chart_with_downwards_trend: `go.uber.org/zap`: `v1.25.0` → `v1.27.0`
+- :chart_with_downwards_trend: `github.com/prometheus/common`: `v0.44.0` → `v0.52.3`
 - :warning: 10 direct deps downgraded vs upstream
 
 ## :white_check_mark: Wave 2 — Velero Integration (1/1)
