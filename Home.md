@@ -145,7 +145,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.3](Rebase-Status-oadp-1.3)
 
-6/9 repos ready (66%) | 4 error(s)
+7/9 repos ready (77%) | 3 error(s)
 
 :white_check_mark: Velero `v1.12.4` — all 7 repos aligned
 
@@ -153,12 +153,11 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 > Latest PR: [oadp-must-gather #133](https://github.com/openshift/oadp-must-gather/pull/133) Wave 5 · **1 day ago**
 
-- :construction: [Wave 3 — Plugins and Operator (3/5)](Rebase-Status-oadp-1.3#construction-wave-3--plugins-and-operator-35)
+- :construction: [Wave 3 — Plugins and Operator (4/5)](Rebase-Status-oadp-1.3#construction-wave-3--plugins-and-operator-45)
 - :construction: [Wave 5 — Final Dependents (0/1)](Rebase-Status-oadp-1.3#construction-wave-5--final-dependents-01)
 
 **Open rebase PRs:**
 
-- [oadp-operator #2275](https://github.com/openshift/oadp-operator/pull/2275) — Wave 3 (2026-07-01)
 - [oadp-must-gather #133](https://github.com/openshift/oadp-must-gather/pull/133) — Wave 5 (2026-07-07)
 
 <details>
@@ -166,17 +165,15 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.3*
-6/9 repos ready (66%) | 4 error(s)
+7/9 repos ready (77%) | 3 error(s)
 :white_check_mark: Velero v1.12.4 — all 7 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (3/5)
+  • Wave 3 — Plugins and Operator (4/5)
   • Wave 5 — Final Dependents (0/1)
 
 :memo: Open rebase PRs:
-  • oadp-operator #2275 — Wave 3 (2026-07-01)
-    https://github.com/openshift/oadp-operator/pull/2275
   • oadp-must-gather #133 — Wave 5 (2026-07-07)
     https://github.com/openshift/oadp-must-gather/pull/133
 
