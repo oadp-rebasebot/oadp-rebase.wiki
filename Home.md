@@ -91,21 +91,20 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-5/11 repos ready (45%) | 8 error(s) | 2 warning(s)
+3/11 repos ready (27%) | 11 error(s) | 2 warning(s)
 
 :white_check_mark: Velero `v1.14.0` — all 7 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [velero #540](https://github.com/openshift/velero/pull/540) Wave 2 · **today**
+> Latest PR: [oadp-cli #227](https://github.com/migtools/oadp-cli/pull/227) Wave 5 · **today**
 
-- :construction: [Wave 3 — Plugins and Operator (3/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-36)
+- :construction: [Wave 3 — Plugins and Operator (1/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-16)
 - :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-01)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-02)
 
 **Open rebase PRs:**
 
-- [velero #540](https://github.com/openshift/velero/pull/540) — Wave 2 (2026-07-07)
 - [kubevirt-velero-plugin #72](https://github.com/migtools/kubevirt-velero-plugin/pull/72) — Wave 3 (2026-07-07)
 - [oadp-operator #2277](https://github.com/openshift/oadp-operator/pull/2277) — Wave 3 (2026-07-02)
 - [velero-plugin-for-legacy-aws #66](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/66) — Wave 3 (2026-07-07)
@@ -118,18 +117,16 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-5/11 repos ready (45%) | 8 error(s) | 2 warning(s)
+3/11 repos ready (27%) | 11 error(s) | 2 warning(s)
 :white_check_mark: Velero v1.14.0 — all 7 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (3/6)
+  • Wave 3 — Plugins and Operator (1/6)
   • Wave 4 — Downstream Controllers (0/1)
   • Wave 5 — Final Dependents (0/2)
 
 :memo: Open rebase PRs:
-  • velero #540 — Wave 2 (2026-07-07)
-    https://github.com/openshift/velero/pull/540
   • kubevirt-velero-plugin #72 — Wave 3 (2026-07-07)
     https://github.com/migtools/kubevirt-velero-plugin/pull/72
   • oadp-operator #2277 — Wave 3 (2026-07-02)
