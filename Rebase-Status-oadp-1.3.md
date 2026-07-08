@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.3
 
-_Generated 2026-07-08 15:31 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-08 16:03 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **6/9 repos ready (66%)** | 4 errors
 
@@ -117,15 +117,6 @@ All 7 repos pinned at or after `v1.12.4` (`7d8417b2c587`)
   - [`64ce6e306bdc`](https://github.com/openshift/oadp-operator/commit/64ce6e306bdc536dc6076fe2238f75863f2cd2b8) Fix non-constant format string errors in controllers
   - [`169075d11426`](https://github.com/openshift/oadp-operator/commit/169075d114263f19e1f914912638953ef6496de6) Fix non-constant format string errors in e2e tests
   - [`5c795608d93a`](https://github.com/openshift/oadp-operator/commit/5c795608d93ac03d741ef0c7dbc389dac57e9cc8) Merge pull request #2274 from Joeavaikath/fix-non-constant-format-strings
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.3): `21733ac177a2` → `e3ed032b0b82`
-  - [`28a1252482ee`](https://github.com/openshift/velero/commit/28a1252482eeebad6a6b997044c77ff4045f9949) UPSTREAM: <drop>: Updating go modules
-  - [`85b02692002b`](https://github.com/openshift/velero/commit/85b02692002b8fa1d9a2d193d73c0e6726422141) UPSTREAM: <drop>: update restic @ 0c3ab0dae (branch oadp-1.3)
-  - [`3c36f973b6df`](https://github.com/openshift/velero/commit/3c36f973b6df9dfa406bb826d6090d97be9243e0) Merge pull request #534 from oadp-rebasebot/rebase-bot-oadp-1.3
-  - [`0828261ce1d4`](https://github.com/openshift/velero/commit/0828261ce1d44e48f7988e714ff5ef81ad72c9f4) UPSTREAM: <carry>: Fix ApplyRetentionPolicy mock return type
-  - [`c77a5530ddc9`](https://github.com/openshift/velero/commit/c77a5530ddc93a51682e52543ea82f193efebd71) UPSTREAM: <carry>: Update kopia dependency to migtools/kopia 1.3
-  - [`8f01b731a523`](https://github.com/openshift/velero/commit/8f01b731a5239aaf14b1efd92ba5900e740fbacc) Merge pull request #538 from kaovilai/kopiaCompatBump
-  - [`280b0b7db5a9`](https://github.com/openshift/velero/commit/280b0b7db5a9dc32a8c08bbe3f3e804db280c48b) UPSTREAM: <drop>: Updating go modules
-  - [`e3ed032b0b82`](https://github.com/openshift/velero/commit/e3ed032b0b82b95f36dd635c9da097ef915915d1) Merge pull request #539 from oadp-rebasebot/rebase-bot-oadp-1.3
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.3): `21733ac177a2` → `e3ed032b0b82`
   - [`28a1252482ee`](https://github.com/openshift/velero/commit/28a1252482eeebad6a6b997044c77ff4045f9949) UPSTREAM: <drop>: Updating go modules
   - [`85b02692002b`](https://github.com/openshift/velero/commit/85b02692002b8fa1d9a2d193d73c0e6726422141) UPSTREAM: <drop>: update restic @ 0c3ab0dae (branch oadp-1.3)
@@ -300,6 +291,15 @@ All 7 repos pinned at or after `v1.12.4` (`7d8417b2c587`)
   - [`aea45a970ffc`](https://github.com/migtools/kopia/commit/aea45a970ffccad0297163bbfd535ed806932d64) update otel cves
   - [`16dffe28016f`](https://github.com/migtools/kopia/commit/16dffe28016f9fb43e3e13a58562f348bec2f784) UPSTREAM: <drop>: Updating go modules
   - [`83febd3dd228`](https://github.com/migtools/kopia/commit/83febd3dd228f65432ddcced4327d43c11483811) Merge pull request #33 from oadp-rebasebot/rebase-bot-oadp-1.3
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.3): `21733ac177a2` → `e3ed032b0b82`
+  - [`28a1252482ee`](https://github.com/openshift/velero/commit/28a1252482eeebad6a6b997044c77ff4045f9949) UPSTREAM: <drop>: Updating go modules
+  - [`85b02692002b`](https://github.com/openshift/velero/commit/85b02692002b8fa1d9a2d193d73c0e6726422141) UPSTREAM: <drop>: update restic @ 0c3ab0dae (branch oadp-1.3)
+  - [`3c36f973b6df`](https://github.com/openshift/velero/commit/3c36f973b6df9dfa406bb826d6090d97be9243e0) Merge pull request #534 from oadp-rebasebot/rebase-bot-oadp-1.3
+  - [`0828261ce1d4`](https://github.com/openshift/velero/commit/0828261ce1d44e48f7988e714ff5ef81ad72c9f4) UPSTREAM: <carry>: Fix ApplyRetentionPolicy mock return type
+  - [`c77a5530ddc9`](https://github.com/openshift/velero/commit/c77a5530ddc93a51682e52543ea82f193efebd71) UPSTREAM: <carry>: Update kopia dependency to migtools/kopia 1.3
+  - [`8f01b731a523`](https://github.com/openshift/velero/commit/8f01b731a5239aaf14b1efd92ba5900e740fbacc) Merge pull request #538 from kaovilai/kopiaCompatBump
+  - [`280b0b7db5a9`](https://github.com/openshift/velero/commit/280b0b7db5a9dc32a8c08bbe3f3e804db280c48b) UPSTREAM: <drop>: Updating go modules
+  - [`e3ed032b0b82`](https://github.com/openshift/velero/commit/e3ed032b0b82b95f36dd635c9da097ef915915d1) Merge pull request #539 from oadp-rebasebot/rebase-bot-oadp-1.3
 
 ---
 
