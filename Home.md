@@ -151,14 +151,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-must-gather #133](https://github.com/openshift/oadp-must-gather/pull/133) Wave 5 · **1 day ago**
-
 - :construction: [Wave 3 — Plugins and Operator (4/5)](Rebase-Status-oadp-1.3#construction-wave-3--plugins-and-operator-45)
 - :construction: [Wave 5 — Final Dependents (0/1)](Rebase-Status-oadp-1.3#construction-wave-5--final-dependents-01)
-
-**Open rebase PRs:**
-
-- [oadp-must-gather #133](https://github.com/openshift/oadp-must-gather/pull/133) — Wave 5 (2026-07-07)
 
 <details>
 <summary>Copy</summary>
@@ -172,10 +166,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 :construction: Waves needing attention:
   • Wave 3 — Plugins and Operator (4/5)
   • Wave 5 — Final Dependents (0/1)
-
-:memo: Open rebase PRs:
-  • oadp-must-gather #133 — Wave 5 (2026-07-07)
-    https://github.com/openshift/oadp-must-gather/pull/133
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.3
 ```
