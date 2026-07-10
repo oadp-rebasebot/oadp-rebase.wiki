@@ -35,7 +35,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-cli #228](https://github.com/migtools/oadp-cli/pull/228) Wave 5 · **2 days ago**
+> Latest PR: [oadp-cli #228](https://github.com/migtools/oadp-cli/pull/228) Wave 5 · **3 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
@@ -90,9 +90,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-4/11 repos ready (36%) | 10 error(s) | 3 warning(s)
+4/11 repos ready (36%) | 10 error(s) | 1 warning(s)
 
-:white_check_mark: Velero `v1.14.0` — all 6 repos aligned
+:white_check_mark: Velero `v1.14.0` — all 7 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
@@ -114,8 +114,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-4/11 repos ready (36%) | 10 error(s) | 3 warning(s)
-:white_check_mark: Velero v1.14.0 — all 6 repos aligned
+4/11 repos ready (36%) | 10 error(s) | 1 warning(s)
+:white_check_mark: Velero v1.14.0 — all 7 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
