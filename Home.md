@@ -90,7 +90,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-4/11 repos ready (36%) | 10 error(s) | 2 warning(s)
+4/11 repos ready (36%) | 10 error(s) | 1 warning(s)
 
 :white_check_mark: Velero `v1.14.0` — all 7 repos aligned
 
@@ -114,7 +114,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-4/11 repos ready (36%) | 10 error(s) | 2 warning(s)
+4/11 repos ready (36%) | 10 error(s) | 1 warning(s)
 :white_check_mark: Velero v1.14.0 — all 7 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -141,25 +141,29 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.3](Rebase-Status-oadp-1.3)
 
-8/9 repos ready (88%) | 2 error(s)
+6/9 repos ready (66%) | 4 error(s)
 
 :white_check_mark: Velero `v1.12.4` — all 7 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
+- :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.3#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (4/5)](Rebase-Status-oadp-1.3#construction-wave-3--plugins-and-operator-45)
+- :construction: [Wave 5 — Final Dependents (0/1)](Rebase-Status-oadp-1.3#construction-wave-5--final-dependents-01)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.3*
-8/9 repos ready (88%) | 2 error(s)
+6/9 repos ready (66%) | 4 error(s)
 :white_check_mark: Velero v1.12.4 — all 7 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
+  • Wave 2 — Velero Integration (0/1)
   • Wave 3 — Plugins and Operator (4/5)
+  • Wave 5 — Final Dependents (0/1)
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.3
 ```
