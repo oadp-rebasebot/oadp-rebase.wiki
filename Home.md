@@ -90,9 +90,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-4/11 repos ready (36%) | 10 error(s) | 1 warning(s)
+4/11 repos ready (36%) | 10 error(s) | 3 warning(s)
 
-:white_check_mark: Velero `v1.14.0` — all 7 repos aligned
+:white_check_mark: Velero `v1.14.0` — all 6 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
@@ -114,8 +114,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-4/11 repos ready (36%) | 10 error(s) | 1 warning(s)
-:white_check_mark: Velero v1.14.0 — all 7 repos aligned
+4/11 repos ready (36%) | 10 error(s) | 3 warning(s)
+:white_check_mark: Velero v1.14.0 — all 6 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
