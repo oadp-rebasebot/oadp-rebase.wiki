@@ -90,15 +90,15 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-4/11 repos ready (36%) | 10 error(s) | 2 warning(s)
+5/11 repos ready (45%) | 10 error(s) | 3 warning(s)
 
-:white_check_mark: Velero `v1.14.0` — all 7 repos aligned
+:white_check_mark: Velero `v1.14.0` — all 6 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
 > Latest PR: [velero-plugin-for-gcp #152](https://github.com/openshift/velero-plugin-for-gcp/pull/152) Wave 3 · **1 day ago**
 
-- :construction: [Wave 3 — Plugins and Operator (1/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-16)
+- :construction: [Wave 3 — Plugins and Operator (2/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-26)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-02)
 
 **Open rebase PRs:**
@@ -114,12 +114,12 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-4/11 repos ready (36%) | 10 error(s) | 2 warning(s)
-:white_check_mark: Velero v1.14.0 — all 7 repos aligned
+5/11 repos ready (45%) | 10 error(s) | 3 warning(s)
+:white_check_mark: Velero v1.14.0 — all 6 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (1/6)
+  • Wave 3 — Plugins and Operator (2/6)
   • Wave 5 — Final Dependents (0/2)
 
 :memo: Open rebase PRs:
