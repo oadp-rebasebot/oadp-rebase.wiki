@@ -183,9 +183,16 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
+> Latest PR: [velero #546](https://github.com/openshift/velero/pull/546) Wave 2 · **today**
+
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.3#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (4/5)](Rebase-Status-oadp-1.3#construction-wave-3--plugins-and-operator-45)
 - :construction: [Wave 5 — Final Dependents (0/1)](Rebase-Status-oadp-1.3#construction-wave-5--final-dependents-01)
+
+**Open rebase PRs:**
+
+- [velero #546](https://github.com/openshift/velero/pull/546) — Wave 2 (2026-07-13)
+- [oadp-must-gather #144](https://github.com/openshift/oadp-must-gather/pull/144) — Wave 5 (2026-07-13)
 
 <details>
 <summary>Copy</summary>
@@ -200,6 +207,12 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 2 — Velero Integration (0/1)
   • Wave 3 — Plugins and Operator (4/5)
   • Wave 5 — Final Dependents (0/1)
+
+:memo: Open rebase PRs:
+  • velero #546 — Wave 2 (2026-07-13)
+    https://github.com/openshift/velero/pull/546
+  • oadp-must-gather #144 — Wave 5 (2026-07-13)
+    https://github.com/openshift/oadp-must-gather/pull/144
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.3
 ```
