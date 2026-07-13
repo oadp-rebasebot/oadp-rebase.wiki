@@ -4,9 +4,9 @@
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-18/18 repos ready (100%)
+18/18 repos ready (100%) | 2 warning(s)
 
-:white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
+:white_check_mark: Velero `v1.18.2-rc.2` — all 13 repos aligned
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-1)
 
@@ -16,8 +16,8 @@
 
 ```
 *OADP Rebase Status: oadp-1.6*
-18/18 repos ready (100%)
-:white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
+18/18 repos ready (100%) | 2 warning(s)
+:white_check_mark: Velero v1.18.2-rc.2 — all 13 repos aligned
 :shield: 1 open CVE fix PR(s)
   • openshift/restic #56 — Fix 1 Go dependency CVE(s) on oadp-1.6
     https://github.com/openshift/restic/pull/56
@@ -90,7 +90,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-4/11 repos ready (36%) | 10 error(s) | 2 warning(s)
+4/11 repos ready (36%) | 12 error(s) | 1 warning(s)
 
 :white_check_mark: Velero `v1.14.0` — all 7 repos aligned
 
@@ -114,7 +114,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-4/11 repos ready (36%) | 10 error(s) | 2 warning(s)
+4/11 repos ready (36%) | 12 error(s) | 1 warning(s)
 :white_check_mark: Velero v1.14.0 — all 7 repos aligned
 :white_check_mark: No open CVE fix PRs
 
