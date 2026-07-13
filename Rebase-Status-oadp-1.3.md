@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.3
 
-_Generated 2026-07-13 20:50 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-13 21:18 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **2/9 repos ready (22%)** | 9 errors
 
@@ -33,7 +33,7 @@ All 7 repos pinned at or after `v1.12.4` (`7d8417b2c587`)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.12.4](https://github.com/velero-io/velero/tree/v1.12.4) | [![oadp-1.3](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-3)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-3) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.3) | [1.25.8](https://github.com/openshift/velero/blob/oadp-1.3/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 2/2 | ✅ | [2026-07-13](https://quay.io/repository/konveyor/velero-restore-helper?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.3/konflux.Dockerfile) |
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.12.4](https://github.com/velero-io/velero/tree/v1.12.4) | [![oadp-1.3](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-3)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-3) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.3) | [1.25.8](https://github.com/openshift/velero/blob/oadp-1.3/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 2/2 | ✅ | [2026-07-13](https://quay.io/repository/konveyor/velero?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.3/konflux.Dockerfile) |
 
 **velero**
 
@@ -121,15 +121,15 @@ All 7 repos pinned at or after `v1.12.4` (`7d8417b2c587`)
   - [`483a9811efca`](https://github.com/openshift/velero/commit/483a9811efca9e0b579906607be0f181893e4e7c) UPSTREAM: <drop>: Add missing blob.Storage methods to mock
   - [`25dffd97c50e`](https://github.com/openshift/velero/commit/25dffd97c50e60df1477ac19afe523bcecdc3368) Merge pull request #547 from Joeavaikath/fix-gofmt-kopialib-alignment
   - [`49b763b1d6f3`](https://github.com/openshift/velero/commit/49b763b1d6f3f70026065cf59def0b2887db21f9) Merge pull request #546 from oadp-rebasebot/rebase-bot-oadp-1.3
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.3): `0c3ab0dae450` → `3eabd9d36fcd`
-  - [`fb19b4c36d56`](https://github.com/openshift/restic/commit/fb19b4c36d5651f32162bd3abf33313172c8f047) Fix CVE-2025-65637
-  - [`3eabd9d36fcd`](https://github.com/openshift/restic/commit/3eabd9d36fcd1c7585cb25637559e1f75c76c26c) Merge pull request #59 from oadp-rebasebot/cve-fix/oadp-1.3/20260710-1
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.3): `e3ed032b0b82` → `49b763b1d6f3`
   - [`1a6e78a8ad05`](https://github.com/openshift/velero/commit/1a6e78a8ad0594d254d484446509be250987ef37) UPSTREAM: <drop>: update restic @ 3eabd9d36 (branch oadp-1.3)
   - [`6f036dabd098`](https://github.com/openshift/velero/commit/6f036dabd0984b8b5114036322173072042d1bd6) UPSTREAM: <drop>: Fix gofmt alignment in kopialib backend
   - [`483a9811efca`](https://github.com/openshift/velero/commit/483a9811efca9e0b579906607be0f181893e4e7c) UPSTREAM: <drop>: Add missing blob.Storage methods to mock
   - [`25dffd97c50e`](https://github.com/openshift/velero/commit/25dffd97c50e60df1477ac19afe523bcecdc3368) Merge pull request #547 from Joeavaikath/fix-gofmt-kopialib-alignment
   - [`49b763b1d6f3`](https://github.com/openshift/velero/commit/49b763b1d6f3f70026065cf59def0b2887db21f9) Merge pull request #546 from oadp-rebasebot/rebase-bot-oadp-1.3
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.3): `0c3ab0dae450` → `3eabd9d36fcd`
+  - [`fb19b4c36d56`](https://github.com/openshift/restic/commit/fb19b4c36d5651f32162bd3abf33313172c8f047) Fix CVE-2025-65637
+  - [`3eabd9d36fcd`](https://github.com/openshift/restic/commit/3eabd9d36fcd1c7585cb25637559e1f75c76c26c) Merge pull request #59 from oadp-rebasebot/cve-fix/oadp-1.3/20260710-1
 
 ---
 
