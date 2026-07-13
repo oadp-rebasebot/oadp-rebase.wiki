@@ -29,7 +29,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-1/13 repos ready (7%) | 14 error(s) | 2 warning(s)
+1/13 repos ready (7%) | 14 error(s)
 
 :construction: Velero `v1.16.2` — 6/10 repos aligned ([details](Rebase-Status-oadp-1.5#velero-tag-alignment))
 
@@ -57,7 +57,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.5*
-1/13 repos ready (7%) | 14 error(s) | 2 warning(s)
+1/13 repos ready (7%) | 14 error(s)
 :construction: Velero v1.16.2 — 6/10 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -90,7 +90,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-4/11 repos ready (36%) | 10 error(s) | 1 warning(s)
+4/11 repos ready (36%) | 10 error(s) | 2 warning(s)
 
 :white_check_mark: Velero `v1.14.0` — all 7 repos aligned
 
@@ -114,7 +114,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-4/11 repos ready (36%) | 10 error(s) | 1 warning(s)
+4/11 repos ready (36%) | 10 error(s) | 2 warning(s)
 :white_check_mark: Velero v1.14.0 — all 7 repos aligned
 :white_check_mark: No open CVE fix PRs
 
