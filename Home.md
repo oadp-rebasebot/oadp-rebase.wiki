@@ -183,7 +183,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-must-gather #144](https://github.com/openshift/oadp-must-gather/pull/144) Wave 5 · **today**
+> Latest PR: [velero-plugin-for-gcp #155](https://github.com/openshift/velero-plugin-for-gcp/pull/155) Wave 3 · **today**
 
 - :construction: [Wave 3 — Plugins and Operator (0/5)](Rebase-Status-oadp-1.3#construction-wave-3--plugins-and-operator-05)
 - :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.3#construction-wave-4--downstream-controllers-01)
@@ -191,7 +191,11 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 **Open rebase PRs:**
 
-- [oadp-must-gather #144](https://github.com/openshift/oadp-must-gather/pull/144) — Wave 5 (2026-07-13)
+- [kubevirt-velero-plugin #76](https://github.com/migtools/kubevirt-velero-plugin/pull/76) — Wave 3 (2026-07-13)
+- [oadp-operator #2298](https://github.com/openshift/oadp-operator/pull/2298) — Wave 3 (2026-07-13)
+- [velero-plugin-for-aws #156](https://github.com/openshift/velero-plugin-for-aws/pull/156) — Wave 3 (2026-07-13)
+- [velero-plugin-for-microsoft-azure #156](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/156) — Wave 3 (2026-07-13)
+- [velero-plugin-for-gcp #155](https://github.com/openshift/velero-plugin-for-gcp/pull/155) — Wave 3 (2026-07-13)
 
 <details>
 <summary>Copy</summary>
@@ -208,8 +212,16 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 5 — Final Dependents (0/1)
 
 :memo: Open rebase PRs:
-  • oadp-must-gather #144 — Wave 5 (2026-07-13)
-    https://github.com/openshift/oadp-must-gather/pull/144
+  • kubevirt-velero-plugin #76 — Wave 3 (2026-07-13)
+    https://github.com/migtools/kubevirt-velero-plugin/pull/76
+  • oadp-operator #2298 — Wave 3 (2026-07-13)
+    https://github.com/openshift/oadp-operator/pull/2298
+  • velero-plugin-for-aws #156 — Wave 3 (2026-07-13)
+    https://github.com/openshift/velero-plugin-for-aws/pull/156
+  • velero-plugin-for-microsoft-azure #156 — Wave 3 (2026-07-13)
+    https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/156
+  • velero-plugin-for-gcp #155 — Wave 3 (2026-07-13)
+    https://github.com/openshift/velero-plugin-for-gcp/pull/155
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.3
 ```
