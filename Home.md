@@ -45,7 +45,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :construction: Velero `v1.16.2` — 6/10 repos aligned ([details](Rebase-Status-oadp-1.5#velero-tag-alignment))
 
-:shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-3)
+:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-2)
 
 > Latest PR: [oadp-operator #2295](https://github.com/openshift/oadp-operator/pull/2295) Wave 3 · **today**
 
@@ -57,7 +57,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 **Open rebase PRs:**
 
 - [velero #544](https://github.com/openshift/velero/pull/544) — Wave 2 (2026-07-13)
-- [hypershift-oadp-plugin #294](https://github.com/openshift/hypershift-oadp-plugin/pull/294) — Wave 3 (2026-07-13)
+- [hypershift-oadp-plugin #283](https://github.com/openshift/hypershift-oadp-plugin/pull/283) — Wave 3 (2026-06-30)
 - [oadp-operator #2295](https://github.com/openshift/oadp-operator/pull/2295) — Wave 3 (2026-07-13)
 - [velero-plugin-for-microsoft-azure #139](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/139) — Wave 3 (2026-06-30)
 - [velero-plugin-for-gcp #135](https://github.com/openshift/velero-plugin-for-gcp/pull/135) — Wave 3 (2026-06-30)
@@ -73,11 +73,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 *OADP Rebase Status: oadp-1.5*
 1/13 repos ready (7%) | 14 error(s)
 :construction: Velero v1.16.2 — 6/10 repos aligned
-:shield: 3 open CVE fix PR(s)
+:shield: 2 open CVE fix PR(s)
   • openshift/velero #544 — Fix CVE-2026-34986
     https://github.com/openshift/velero/pull/544
-  • openshift/hypershift-oadp-plugin #294 — Fix 4 CVEs (CVE-2026-25681, CVE-2026-27136, CVE-2026-33814, ...)
-    https://github.com/openshift/hypershift-oadp-plugin/pull/294
   • openshift/oadp-operator #2295 — Fix CVE-2026-34986
     https://github.com/openshift/oadp-operator/pull/2295
 
@@ -90,8 +88,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 :memo: Open rebase PRs:
   • velero #544 — Wave 2 (2026-07-13)
     https://github.com/openshift/velero/pull/544
-  • hypershift-oadp-plugin #294 — Wave 3 (2026-07-13)
-    https://github.com/openshift/hypershift-oadp-plugin/pull/294
+  • hypershift-oadp-plugin #283 — Wave 3 (2026-06-30)
+    https://github.com/openshift/hypershift-oadp-plugin/pull/283
   • oadp-operator #2295 — Wave 3 (2026-07-13)
     https://github.com/openshift/oadp-operator/pull/2295
   • velero-plugin-for-microsoft-azure #139 — Wave 3 (2026-06-30)
