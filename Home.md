@@ -112,7 +112,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-4/11 repos ready (36%) | 10 error(s) | 1 warning(s)
+4/11 repos ready (36%) | 9 error(s) | 1 warning(s)
 
 :white_check_mark: Velero `v1.14.0` — all 7 repos aligned
 
@@ -138,7 +138,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-4/11 repos ready (36%) | 10 error(s) | 1 warning(s)
+4/11 repos ready (36%) | 9 error(s) | 1 warning(s)
 :white_check_mark: Velero v1.14.0 — all 7 repos aligned
 :shield: 4 open CVE fix PR(s)
   • migtools/kopia #40 — Fix CVE-2026-34986
