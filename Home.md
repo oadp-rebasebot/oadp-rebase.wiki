@@ -4,35 +4,27 @@
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-18/18 repos ready (100%)
+16/18 repos ready (88%) | 2 error(s)
 
 :white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
 
-:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-2)
+:white_check_mark: No open CVE fix PRs
 
-> Latest PR: [openshift-velero-plugin #438](https://github.com/openshift/openshift-velero-plugin/pull/438) Wave 4 · **today**
-
-
-**Open rebase PRs:**
-
-- [openshift-velero-plugin #438](https://github.com/openshift/openshift-velero-plugin/pull/438) — Wave 4 (2026-07-13)
+- :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
+- :construction: [Wave 5 — Final Dependents (2/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-23)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-18/18 repos ready (100%)
+16/18 repos ready (88%) | 2 error(s)
 :white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
-:shield: 2 open CVE fix PR(s)
-  • openshift/restic #62 — Fix CVE-2025-65637
-    https://github.com/openshift/restic/pull/62
-  • openshift/openshift-velero-plugin #438 — Fix 4 CVEs (CVE-2025-52881, CVE-2025-66506, CVE-2026-49478, ...)
-    https://github.com/openshift/openshift-velero-plugin/pull/438
+:white_check_mark: No open CVE fix PRs
 
-:memo: Open rebase PRs:
-  • openshift-velero-plugin #438 — Wave 4 (2026-07-13)
-    https://github.com/openshift/openshift-velero-plugin/pull/438
+:construction: Waves needing attention:
+  • Wave 2 — Velero Integration (0/1)
+  • Wave 5 — Final Dependents (2/3)
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
