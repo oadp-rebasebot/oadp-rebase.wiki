@@ -10,8 +10,15 @@
 
 :white_check_mark: No open CVE fix PRs
 
+> Latest PR: [velero #551](https://github.com/openshift/velero/pull/551) Wave 2 · **today**
+
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 5 — Final Dependents (2/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-23)
+
+**Open rebase PRs:**
+
+- [velero #551](https://github.com/openshift/velero/pull/551) — Wave 2 (2026-07-14)
+- [oadp-must-gather #146](https://github.com/openshift/oadp-must-gather/pull/146) — Wave 5 (2026-07-14)
 
 <details>
 <summary>Copy</summary>
@@ -25,6 +32,12 @@
 :construction: Waves needing attention:
   • Wave 2 — Velero Integration (0/1)
   • Wave 5 — Final Dependents (2/3)
+
+:memo: Open rebase PRs:
+  • velero #551 — Wave 2 (2026-07-14)
+    https://github.com/openshift/velero/pull/551
+  • oadp-must-gather #146 — Wave 5 (2026-07-14)
+    https://github.com/openshift/oadp-must-gather/pull/146
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
