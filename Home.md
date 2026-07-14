@@ -47,7 +47,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-2)
 
-> Latest PR: [oadp-operator #2295](https://github.com/openshift/oadp-operator/pull/2295) Wave 3 · **today**
+> Latest PR: [oadp-operator #2295](https://github.com/openshift/oadp-operator/pull/2295) Wave 3 · **1 day ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
@@ -118,7 +118,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 4 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-4)
 
-> Latest PR: [oadp-must-gather #143](https://github.com/openshift/oadp-must-gather/pull/143) Wave 5 · **today**
+> Latest PR: [oadp-must-gather #143](https://github.com/openshift/oadp-must-gather/pull/143) Wave 5 · **1 day ago**
 
 - :construction: [Wave 3 — Plugins and Operator (1/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-16)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-02)
