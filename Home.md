@@ -192,7 +192,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.3#shield-open-cve-fix-prs-2)
 
-> Latest PR: [openshift-velero-plugin #441](https://github.com/openshift/openshift-velero-plugin/pull/441) Wave 4 · **today**
+> Latest PR: [oadp-must-gather #147](https://github.com/openshift/oadp-must-gather/pull/147) Wave 5 · **today**
 
 - :construction: [Wave 3 — Plugins and Operator (4/6)](Rebase-Status-oadp-1.3#construction-wave-3--plugins-and-operator-46)
 - :construction: [Wave 5 — Final Dependents (0/1)](Rebase-Status-oadp-1.3#construction-wave-5--final-dependents-01)
@@ -201,6 +201,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 - [velero-plugin-for-csi #94](https://github.com/openshift/velero-plugin-for-csi/pull/94) — Wave 3 (2026-07-07)
 - [openshift-velero-plugin #441](https://github.com/openshift/openshift-velero-plugin/pull/441) — Wave 4 (2026-07-14)
+- [oadp-must-gather #147](https://github.com/openshift/oadp-must-gather/pull/147) — Wave 5 (2026-07-14)
 
 <details>
 <summary>Copy</summary>
@@ -224,6 +225,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/openshift/velero-plugin-for-csi/pull/94
   • openshift-velero-plugin #441 — Wave 4 (2026-07-14)
     https://github.com/openshift/openshift-velero-plugin/pull/441
+  • oadp-must-gather #147 — Wave 5 (2026-07-14)
+    https://github.com/openshift/oadp-must-gather/pull/147
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.3
 ```
