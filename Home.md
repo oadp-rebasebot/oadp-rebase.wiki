@@ -71,9 +71,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 - [velero-plugin-for-microsoft-azure #139](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/139) — Wave 3 (2026-06-30)
 - [velero-plugin-for-gcp #135](https://github.com/openshift/velero-plugin-for-gcp/pull/135) — Wave 3 (2026-06-30)
 - [oadp-non-admin #355](https://github.com/migtools/oadp-non-admin/pull/355) — Wave 4 (2026-06-30)
-- [openshift-velero-plugin #428](https://github.com/openshift/openshift-velero-plugin/pull/428) — Wave 4 (2026-07-02)
 - [oadp-must-gather #132](https://github.com/openshift/oadp-must-gather/pull/132) — Wave 5 (2026-07-06)
-- [oadp-cli #228](https://github.com/migtools/oadp-cli/pull/228) — Wave 5 (2026-07-07)
 
 <details>
 <summary>Copy</summary>
@@ -107,12 +105,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/openshift/velero-plugin-for-gcp/pull/135
   • oadp-non-admin #355 — Wave 4 (2026-06-30)
     https://github.com/migtools/oadp-non-admin/pull/355
-  • openshift-velero-plugin #428 — Wave 4 (2026-07-02)
-    https://github.com/openshift/openshift-velero-plugin/pull/428
   • oadp-must-gather #132 — Wave 5 (2026-07-06)
     https://github.com/openshift/oadp-must-gather/pull/132
-  • oadp-cli #228 — Wave 5 (2026-07-07)
-    https://github.com/migtools/oadp-cli/pull/228
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5
 ```
