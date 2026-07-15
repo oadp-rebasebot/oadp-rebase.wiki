@@ -56,7 +56,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-2)
 
-> Latest PR: [oadp-operator #2295](https://github.com/openshift/oadp-operator/pull/2295) Wave 3 · **1 day ago**
+> Latest PR: [oadp-operator #2301](https://github.com/openshift/oadp-operator/pull/2301) Wave 3 · **today**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
@@ -67,7 +67,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 - [velero #544](https://github.com/openshift/velero/pull/544) — Wave 2 (2026-07-13)
 - [hypershift-oadp-plugin #283](https://github.com/openshift/hypershift-oadp-plugin/pull/283) — Wave 3 (2026-06-30)
-- [oadp-operator #2295](https://github.com/openshift/oadp-operator/pull/2295) — Wave 3 (2026-07-13)
+- [oadp-operator #2301](https://github.com/openshift/oadp-operator/pull/2301) — Wave 3 (2026-07-15)
 - [velero-plugin-for-microsoft-azure #139](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/139) — Wave 3 (2026-06-30)
 - [velero-plugin-for-gcp #135](https://github.com/openshift/velero-plugin-for-gcp/pull/135) — Wave 3 (2026-06-30)
 - [oadp-non-admin #355](https://github.com/migtools/oadp-non-admin/pull/355) — Wave 4 (2026-06-30)
@@ -99,8 +99,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/openshift/velero/pull/544
   • hypershift-oadp-plugin #283 — Wave 3 (2026-06-30)
     https://github.com/openshift/hypershift-oadp-plugin/pull/283
-  • oadp-operator #2295 — Wave 3 (2026-07-13)
-    https://github.com/openshift/oadp-operator/pull/2295
+  • oadp-operator #2301 — Wave 3 (2026-07-15)
+    https://github.com/openshift/oadp-operator/pull/2301
   • velero-plugin-for-microsoft-azure #139 — Wave 3 (2026-06-30)
     https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/139
   • velero-plugin-for-gcp #135 — Wave 3 (2026-06-30)
