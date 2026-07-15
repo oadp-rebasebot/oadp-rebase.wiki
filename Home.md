@@ -50,7 +50,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-1/13 repos ready (7%) | 14 error(s) | :mailbox_with_mail: 0 opened, 0 merged
+1/13 repos ready (7%) | 13 error(s) | :mailbox_with_mail: 0 opened, 0 merged
 
 :construction: Velero `v1.16.2` — 6/10 repos aligned ([details](Rebase-Status-oadp-1.5#velero-tag-alignment))
 
@@ -78,7 +78,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.5*
-1/13 repos ready (7%) | 14 error(s) | :mailbox_with_mail: 0 opened, 0 merged
+1/13 repos ready (7%) | 13 error(s) | :mailbox_with_mail: 0 opened, 0 merged
 :construction: Velero v1.16.2 — 6/10 repos aligned
 :shield: 2 open CVE fix PR(s)
   • openshift/velero #544 — Fix CVE-2026-34986
@@ -115,7 +115,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-3/11 repos ready (27%) | 10 error(s) | :mailbox_with_mail: 0 opened, 0 merged
+3/11 repos ready (27%) | 9 error(s) | :mailbox_with_mail: 0 opened, 0 merged
 
 :white_check_mark: Velero `v1.14.0` — all 7 repos aligned
 
@@ -142,7 +142,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-3/11 repos ready (27%) | 10 error(s) | :mailbox_with_mail: 0 opened, 0 merged
+3/11 repos ready (27%) | 9 error(s) | :mailbox_with_mail: 0 opened, 0 merged
 :white_check_mark: Velero v1.14.0 — all 7 repos aligned
 :shield: 4 open CVE fix PR(s)
   • migtools/kopia #40 — Fix CVE-2026-34986
@@ -182,7 +182,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.3](Rebase-Status-oadp-1.3)
 
-9/10 repos ready (90%) | 2 error(s) | :mailbox_with_mail: 0 opened, 0 merged
+9/10 repos ready (90%) | 1 error(s) | :mailbox_with_mail: 0 opened, 0 merged
 
 :white_check_mark: Velero `v1.12.4` — all 8 repos aligned
 
@@ -195,7 +195,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.3*
-9/10 repos ready (90%) | 2 error(s) | :mailbox_with_mail: 0 opened, 0 merged
+9/10 repos ready (90%) | 1 error(s) | :mailbox_with_mail: 0 opened, 0 merged
 :white_check_mark: Velero v1.12.4 — all 8 repos aligned
 :white_check_mark: No open CVE fix PRs
 
