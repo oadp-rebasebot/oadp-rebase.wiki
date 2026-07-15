@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.3
 
-_Generated 2026-07-15 14:36 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-15 15:30 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **9/10 repos ready (90%)** | 2 errors
 
@@ -20,11 +20,7 @@ All 8 repos pinned at or after `v1.12.4` (`7d8417b2c587`)
 | [openshift/velero-plugin-for-microsoft-azure](https://github.com/openshift/velero-plugin-for-microsoft-azure) | [`49b763b1d6f3`](https://github.com/openshift/velero/commit/49b763b1d6f3) | :white_check_mark: |
 
 
-### :shield: Open CVE Fix PRs (1)
-
-| Repo | PR | Opened |
-| --- | --- | --- |
-| [openshift/velero-plugin-for-csi](https://github.com/openshift/velero-plugin-for-csi) | [#90 DNM: update golang to 1.25.3 for future CVE](https://github.com/openshift/velero-plugin-for-csi/pull/90) | 2026-02-18 |
+### :white_check_mark: No open CVE fix PRs
 
 
 ## :white_check_mark: Wave 1 — Independent Dependencies (1/1)
