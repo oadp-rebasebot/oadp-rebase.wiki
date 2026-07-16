@@ -4,18 +4,19 @@
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 1 merged prs
+5/18 repos ready (27%) | 14 error(s) | 31 warning(s)
 
-:white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
+:white_check_mark: Velero `v1.18.2-rc.2` — all 13 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
 > Latest PR: [velero #551](https://github.com/openshift/velero/pull/551) Wave 2 · **2 days ago**
 
+- :construction: [Wave 1 — Independent Dependencies (0/3)](Rebase-Status-oadp-1.6#construction-wave-1--independent-dependencies-03)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
-- :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
-- :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
-- :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
+- :construction: [Wave 3 — Plugins and Operator (3/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-37)
+- :construction: [Wave 4 — Downstream Controllers (1/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-14)
+- :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-13)
 
 **Open rebase PRs:**
 
@@ -26,15 +27,16 @@
 
 ```
 *OADP Rebase Status: oadp-1.6*
-3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 1 merged prs
-:white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
+5/18 repos ready (27%) | 14 error(s) | 31 warning(s)
+:white_check_mark: Velero v1.18.2-rc.2 — all 13 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
+  • Wave 1 — Independent Dependencies (0/3)
   • Wave 2 — Velero Integration (0/1)
-  • Wave 3 — Plugins and Operator (0/7)
-  • Wave 4 — Downstream Controllers (0/4)
-  • Wave 5 — Final Dependents (0/3)
+  • Wave 3 — Plugins and Operator (3/7)
+  • Wave 4 — Downstream Controllers (1/4)
+  • Wave 5 — Final Dependents (1/3)
 
 :memo: Open rebase PRs:
   • velero #551 — Wave 2 (2026-07-14)
@@ -47,55 +49,35 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 3 merged prs
+0/13 repos ready (0%) | 14 error(s) | 23 warning(s)
 
-:construction: Velero `v1.16.2` — 6/10 repos aligned ([details](Rebase-Status-oadp-1.5#velero-tag-alignment))
+:construction: Velero `v1.16.2` — 5/9 repos aligned ([details](Rebase-Status-oadp-1.5#velero-tag-alignment))
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
 
-> Latest PR: [oadp-operator #2295](https://github.com/openshift/oadp-operator/pull/2295) Wave 3 · **3 days ago**
-
+- :construction: [Wave 1 — Independent Dependencies (0/1)](Rebase-Status-oadp-1.5#construction-wave-1--independent-dependencies-01)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.5#construction-wave-5--final-dependents-02)
-
-**Open rebase PRs:**
-
-- [hypershift-oadp-plugin #283](https://github.com/openshift/hypershift-oadp-plugin/pull/283) — Wave 3 (2026-06-30)
-- [oadp-operator #2295](https://github.com/openshift/oadp-operator/pull/2295) — Wave 3 (2026-07-13)
-- [velero-plugin-for-microsoft-azure #139](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/139) — Wave 3 (2026-06-30)
-- [velero-plugin-for-gcp #135](https://github.com/openshift/velero-plugin-for-gcp/pull/135) — Wave 3 (2026-06-30)
-- [oadp-non-admin #355](https://github.com/migtools/oadp-non-admin/pull/355) — Wave 4 (2026-06-30)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.5*
-1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 3 merged prs
-:construction: Velero v1.16.2 — 6/10 repos aligned
+0/13 repos ready (0%) | 14 error(s) | 23 warning(s)
+:construction: Velero v1.16.2 — 5/9 repos aligned
 :shield: 1 open CVE fix PR(s)
   • openshift/oadp-operator #2295 — Fix CVE-2026-34986
     https://github.com/openshift/oadp-operator/pull/2295
 
 :construction: Waves needing attention:
+  • Wave 1 — Independent Dependencies (0/1)
   • Wave 2 — Velero Integration (0/1)
   • Wave 3 — Plugins and Operator (0/7)
   • Wave 4 — Downstream Controllers (0/2)
   • Wave 5 — Final Dependents (0/2)
-
-:memo: Open rebase PRs:
-  • hypershift-oadp-plugin #283 — Wave 3 (2026-06-30)
-    https://github.com/openshift/hypershift-oadp-plugin/pull/283
-  • oadp-operator #2295 — Wave 3 (2026-07-13)
-    https://github.com/openshift/oadp-operator/pull/2295
-  • velero-plugin-for-microsoft-azure #139 — Wave 3 (2026-06-30)
-    https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/139
-  • velero-plugin-for-gcp #135 — Wave 3 (2026-06-30)
-    https://github.com/openshift/velero-plugin-for-gcp/pull/135
-  • oadp-non-admin #355 — Wave 4 (2026-06-30)
-    https://github.com/migtools/oadp-non-admin/pull/355
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5
 ```
@@ -104,67 +86,43 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-5/11 repos ready (45%) | 6 error(s) | :mailbox_with_mail: bot triggered 1 times, 4 opened prs, 3 merged prs
+1/11 repos ready (9%) | 11 error(s) | 16 warning(s)
 
-:white_check_mark: Velero `v1.14.0` — all 7 repos aligned
+:white_check_mark: Velero `v1.14.0` — all 5 repos aligned
 
-:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-2)
+:white_check_mark: No open CVE fix PRs
 
-> Latest PR: [kubevirt-velero-plugin #77](https://github.com/migtools/kubevirt-velero-plugin/pull/77) Wave 3 · **today**
+> Latest PR: [velero-plugin-for-legacy-aws #67](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/67) Wave 3 · **today**
 
+- :construction: [Wave 1 — Independent Dependencies (0/1)](Rebase-Status-oadp-1.4#construction-wave-1--independent-dependencies-01)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.4#construction-wave-2--velero-integration-01)
-- :construction: [Wave 3 — Plugins and Operator (3/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-36)
-- :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-02)
+- :construction: [Wave 3 — Plugins and Operator (0/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-06)
+- :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-01)
+- :construction: [Wave 5 — Final Dependents (1/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-12)
 
 **Open rebase PRs:**
 
-- [kopia #40](https://github.com/migtools/kopia/pull/40) — Wave 1 (2026-07-13)
-- [velero #553](https://github.com/openshift/velero/pull/553) — Wave 2 (2026-07-15)
-- [kubevirt-velero-plugin #77](https://github.com/migtools/kubevirt-velero-plugin/pull/77) — Wave 3 (2026-07-16)
-- [oadp-operator #2302](https://github.com/openshift/oadp-operator/pull/2302) — Wave 3 (2026-07-15)
-- [velero-plugin-for-aws #155](https://github.com/openshift/velero-plugin-for-aws/pull/155) — Wave 3 (2026-07-08)
 - [velero-plugin-for-legacy-aws #67](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/67) — Wave 3 (2026-07-16)
-- [velero-plugin-for-gcp #152](https://github.com/openshift/velero-plugin-for-gcp/pull/152) — Wave 3 (2026-07-08)
-- [oadp-must-gather #134](https://github.com/openshift/oadp-must-gather/pull/134) — Wave 5 (2026-07-07)
-- [oadp-cli #227](https://github.com/migtools/oadp-cli/pull/227) — Wave 5 (2026-07-07)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.4*
-5/11 repos ready (45%) | 6 error(s) | :mailbox_with_mail: bot triggered 1 times, 4 opened prs, 3 merged prs
-:white_check_mark: Velero v1.14.0 — all 7 repos aligned
-:shield: 2 open CVE fix PR(s)
-  • migtools/kopia #40 — Fix CVE-2026-34986
-    https://github.com/migtools/kopia/pull/40
-  • openshift/velero #543 — Fix CVE-2026-34986
-    https://github.com/openshift/velero/pull/543
+1/11 repos ready (9%) | 11 error(s) | 16 warning(s)
+:white_check_mark: Velero v1.14.0 — all 5 repos aligned
+:white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
+  • Wave 1 — Independent Dependencies (0/1)
   • Wave 2 — Velero Integration (0/1)
-  • Wave 3 — Plugins and Operator (3/6)
-  • Wave 5 — Final Dependents (0/2)
+  • Wave 3 — Plugins and Operator (0/6)
+  • Wave 4 — Downstream Controllers (0/1)
+  • Wave 5 — Final Dependents (1/2)
 
 :memo: Open rebase PRs:
-  • kopia #40 — Wave 1 (2026-07-13)
-    https://github.com/migtools/kopia/pull/40
-  • velero #553 — Wave 2 (2026-07-15)
-    https://github.com/openshift/velero/pull/553
-  • kubevirt-velero-plugin #77 — Wave 3 (2026-07-16)
-    https://github.com/migtools/kubevirt-velero-plugin/pull/77
-  • oadp-operator #2302 — Wave 3 (2026-07-15)
-    https://github.com/openshift/oadp-operator/pull/2302
-  • velero-plugin-for-aws #155 — Wave 3 (2026-07-08)
-    https://github.com/openshift/velero-plugin-for-aws/pull/155
   • velero-plugin-for-legacy-aws #67 — Wave 3 (2026-07-16)
     https://github.com/openshift/velero-plugin-for-legacy-aws/pull/67
-  • velero-plugin-for-gcp #152 — Wave 3 (2026-07-08)
-    https://github.com/openshift/velero-plugin-for-gcp/pull/152
-  • oadp-must-gather #134 — Wave 5 (2026-07-07)
-    https://github.com/openshift/oadp-must-gather/pull/134
-  • oadp-cli #227 — Wave 5 (2026-07-07)
-    https://github.com/migtools/oadp-cli/pull/227
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
@@ -173,12 +131,15 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.3](Rebase-Status-oadp-1.3)
 
-9/10 repos ready (90%) | 1 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+1/10 repos ready (10%) | 9 error(s) | 17 warning(s)
 
-:white_check_mark: Velero `v1.12.4` — all 8 repos aligned
+:white_check_mark: Velero `v1.12.4` — all 7 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
+- :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.3#construction-wave-2--velero-integration-01)
+- :construction: [Wave 3 — Plugins and Operator (0/6)](Rebase-Status-oadp-1.3#construction-wave-3--plugins-and-operator-06)
+- :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.3#construction-wave-4--downstream-controllers-01)
 - :construction: [Wave 5 — Final Dependents (0/1)](Rebase-Status-oadp-1.3#construction-wave-5--final-dependents-01)
 
 <details>
@@ -186,11 +147,14 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.3*
-9/10 repos ready (90%) | 1 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
-:white_check_mark: Velero v1.12.4 — all 8 repos aligned
+1/10 repos ready (10%) | 9 error(s) | 17 warning(s)
+:white_check_mark: Velero v1.12.4 — all 7 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
+  • Wave 2 — Velero Integration (0/1)
+  • Wave 3 — Plugins and Operator (0/6)
+  • Wave 4 — Downstream Controllers (0/1)
   • Wave 5 — Final Dependents (0/1)
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.3
