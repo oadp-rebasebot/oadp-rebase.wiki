@@ -4,11 +4,11 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-6/19 repos ready (31%) | 16 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 1 times, 0 opened prs, 0 merged prs
+6/19 repos ready (31%) | 16 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 1 times, 1 opened prs, 0 merged prs
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-1)
 
-> Latest PR: [oadp-cli #234](https://github.com/migtools/oadp-cli/pull/234) Wave 5 · **today**
+> Latest PR: [velero #554](https://github.com/openshift/velero/pull/554) Wave 2 · **today**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
@@ -19,6 +19,7 @@
 **Open rebase PRs:**
 
 - [oadp-vmdp #33](https://github.com/migtools/oadp-vmdp/pull/33) — Wave 1 (2026-07-14)
+- [velero #554](https://github.com/openshift/velero/pull/554) — Wave 2 (2026-07-17)
 - [kubevirt-velero-plugin #63](https://github.com/migtools/kubevirt-velero-plugin/pull/63) — Wave 3 (2026-05-18)
 - [velero-plugin-for-aws #121](https://github.com/openshift/velero-plugin-for-aws/pull/121) — Wave 3 (2026-02-20)
 - [velero-plugin-for-legacy-aws #68](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/68) — Wave 3 (2026-07-16)
@@ -32,7 +33,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-6/19 repos ready (31%) | 16 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 1 times, 0 opened prs, 0 merged prs
+6/19 repos ready (31%) | 16 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 1 times, 1 opened prs, 0 merged prs
 :shield: 1 open CVE fix PR(s)
   • migtools/filebrowser #21 — fix cves for net, crypto
     https://github.com/migtools/filebrowser/pull/21
@@ -47,6 +48,8 @@
 :memo: Open rebase PRs:
   • oadp-vmdp #33 — Wave 1 (2026-07-14)
     https://github.com/migtools/oadp-vmdp/pull/33
+  • velero #554 — Wave 2 (2026-07-17)
+    https://github.com/openshift/velero/pull/554
   • kubevirt-velero-plugin #63 — Wave 3 (2026-05-18)
     https://github.com/migtools/kubevirt-velero-plugin/pull/63
   • velero-plugin-for-aws #121 — Wave 3 (2026-02-20)
