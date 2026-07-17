@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-07-17 21:17 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-17 22:17 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **6/19 repos ready (31%)** | 16 errors | 3 warnings
 
@@ -22,39 +22,39 @@ _Generated 2026-07-17 21:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-dev](https://github.com/migtools/kopia/tree/oadp-dev) | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev) | [#33](https://github.com/migtools/oadp-vmdp/pull/33) | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-dev) | [1.25.0 (tc 1.25.8)](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | 33 | [2026-07-17](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/konflux.Dockerfile) |
 
 **oadp-vmdp**
-- :chart_with_downwards_trend: `github.com/studio-b12/gowebdav`: `v0.11.0` → `v0.12.0`
-- :chart_with_downwards_trend: `github.com/zalando/go-keyring`: `v0.2.6` → `v0.2.8`
-- :chart_with_downwards_trend: `go.opentelemetry.io/otel/sdk`: `v1.42.0` → `v1.44.0`
-- :chart_with_downwards_trend: `golang.org/x/mod`: `v0.33.0` → `v0.36.0`
-- :chart_with_downwards_trend: `golang.org/x/term`: `v0.41.0` → `v0.43.0`
-- :chart_with_downwards_trend: `github.com/coreos/go-systemd/v22`: `v22.6.0` → `v22.7.0`
-- :chart_with_downwards_trend: `golang.org/x/exp`: `v0.0.0-20230522175609-2e198f4a06a1` → `v0.0.0-20260410095643-746e56fc9e2f`
-- :chart_with_downwards_trend: `github.com/klauspost/reedsolomon`: `v1.12.6` → `v1.14.0`
-- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.49.0` → `v0.52.0`
-- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/storage/azblob`: `v1.6.3` → `v1.7.0`
-- :chart_with_downwards_trend: `golang.org/x/net`: `v0.52.0` → `v0.55.0`
-- :chart_with_downwards_trend: `golang.org/x/oauth2`: `v0.35.0` → `v0.36.0`
-- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.42.0` → `v0.46.0`
-- :chart_with_downwards_trend: `github.com/fatih/color`: `v1.18.0` → `v1.19.0`
-- :chart_with_downwards_trend: `github.com/kopia/htmluibuild`: `v0.0.1-0.20251125011029-7f1c3f84f29d` → `v0.0.1-0.20260608231842-7bf9fcc0831d`
-- :chart_with_downwards_trend: `cloud.google.com/go/storage`: `v1.57.2` → `v1.62.3`
-- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/azcore`: `v1.20.0` → `v1.22.0`
-- :chart_with_downwards_trend: `github.com/dustinkirkland/golang-petname`: `v0.0.0-20191129215211-8e5a1ed0cff0` → `v0.0.0-20260215035315-f0c533e9ce9b`
-- :chart_with_downwards_trend: `github.com/minio/minio-go/v7`: `v7.0.97` → `v7.2.0`
-- :chart_with_downwards_trend: `github.com/mxk/go-vss`: `v1.2.0` → `v1.2.1`
-- :chart_with_downwards_trend: `google.golang.org/api`: `v0.256.0` → `v0.283.0`
-- :chart_with_downwards_trend: `github.com/klauspost/compress`: `v1.18.2` → `v1.18.6`
-- :chart_with_downwards_trend: `github.com/mattn/go-colorable`: `v0.1.14` → `v0.1.15`
-- :chart_with_downwards_trend: `github.com/mocktools/go-smtp-mock/v2`: `v2.5.1` → `v2.5.4`
-- :chart_with_downwards_trend: `github.com/prometheus/common`: `v0.67.4` → `v0.68.1`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.35.0` → `v0.37.0`
-- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.79.3` → `v1.81.1`
-- :chart_with_downwards_trend: `github.com/hanwen/go-fuse/v2`: `v2.9.0` → `v2.10.1`
-- :chart_with_downwards_trend: `go.opentelemetry.io/otel/trace`: `v1.42.0` → `v1.44.0`
-- :chart_with_downwards_trend: `golang.org/x/sync`: `v0.20.0` → `v0.21.0`
 - :chart_with_downwards_trend: `go.opentelemetry.io/otel`: `v1.42.0` → `v1.44.0`
+- :chart_with_downwards_trend: `github.com/kopia/htmluibuild`: `v0.0.1-0.20251125011029-7f1c3f84f29d` → `v0.0.1-0.20260608231842-7bf9fcc0831d`
+- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.79.3` → `v1.81.1`
+- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.49.0` → `v0.52.0`
+- :chart_with_downwards_trend: `github.com/klauspost/reedsolomon`: `v1.12.6` → `v1.14.0`
 - :chart_with_downwards_trend: `go.uber.org/zap`: `v1.27.1` → `v1.28.0`
+- :chart_with_downwards_trend: `golang.org/x/sync`: `v0.20.0` → `v0.21.0`
+- :chart_with_downwards_trend: `github.com/prometheus/common`: `v0.67.4` → `v0.68.1`
+- :chart_with_downwards_trend: `go.opentelemetry.io/otel/trace`: `v1.42.0` → `v1.44.0`
+- :chart_with_downwards_trend: `github.com/coreos/go-systemd/v22`: `v22.6.0` → `v22.7.0`
+- :chart_with_downwards_trend: `github.com/mattn/go-colorable`: `v0.1.14` → `v0.1.15`
+- :chart_with_downwards_trend: `github.com/studio-b12/gowebdav`: `v0.11.0` → `v0.12.0`
+- :chart_with_downwards_trend: `github.com/fatih/color`: `v1.18.0` → `v1.19.0`
+- :chart_with_downwards_trend: `golang.org/x/mod`: `v0.33.0` → `v0.36.0`
+- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.42.0` → `v0.46.0`
+- :chart_with_downwards_trend: `cloud.google.com/go/storage`: `v1.57.2` → `v1.62.3`
+- :chart_with_downwards_trend: `golang.org/x/exp`: `v0.0.0-20230522175609-2e198f4a06a1` → `v0.0.0-20260410095643-746e56fc9e2f`
+- :chart_with_downwards_trend: `golang.org/x/oauth2`: `v0.35.0` → `v0.36.0`
 - :chart_with_downwards_trend: `go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc`: `v1.42.0` → `v1.44.0`
+- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/azcore`: `v1.20.0` → `v1.22.0`
+- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/storage/azblob`: `v1.6.3` → `v1.7.0`
+- :chart_with_downwards_trend: `github.com/hanwen/go-fuse/v2`: `v2.9.0` → `v2.10.1`
+- :chart_with_downwards_trend: `github.com/zalando/go-keyring`: `v0.2.6` → `v0.2.8`
+- :chart_with_downwards_trend: `google.golang.org/api`: `v0.256.0` → `v0.283.0`
+- :chart_with_downwards_trend: `github.com/dustinkirkland/golang-petname`: `v0.0.0-20191129215211-8e5a1ed0cff0` → `v0.0.0-20260215035315-f0c533e9ce9b`
+- :chart_with_downwards_trend: `github.com/mxk/go-vss`: `v1.2.0` → `v1.2.1`
+- :chart_with_downwards_trend: `go.opentelemetry.io/otel/sdk`: `v1.42.0` → `v1.44.0`
+- :chart_with_downwards_trend: `github.com/mocktools/go-smtp-mock/v2`: `v2.5.1` → `v2.5.4`
+- :chart_with_downwards_trend: `golang.org/x/net`: `v0.52.0` → `v0.55.0`
+- :chart_with_downwards_trend: `github.com/klauspost/compress`: `v1.18.2` → `v1.18.6`
+- :chart_with_downwards_trend: `github.com/minio/minio-go/v7`: `v7.0.97` → `v7.2.0`
+- :chart_with_downwards_trend: `golang.org/x/term`: `v0.41.0` → `v0.43.0`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.35.0` → `v0.37.0`
 - :x: 33 direct deps downgraded vs upstream
 
 ## :construction: Wave 2 — Velero Integration (0/1)
@@ -796,13 +796,13 @@ _Generated 2026-07-17 21:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`f9e84daa958e`](https://github.com/openshift/velero/commit/f9e84daa958e59126d045af5e60ee603e3bf9505) UPSTREAM: <drop>: Updating go modules
   - [`bfa070ad5c55`](https://github.com/openshift/velero/commit/bfa070ad5c55580dcf48e763ad4af5f7918d8bec) UPSTREAM: <drop>: update restic @ 179f18d3d (branch oadp-dev)
   - [`e2178e7e7c29`](https://github.com/openshift/velero/commit/e2178e7e7c297f01cdac26a0f8d59ecbb7ccab38) Merge pull request #494 from oadp-rebasebot/rebase-bot-oadp-dev
-- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2`: `v1.24.1` → `v1.41.12`
-- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/service/s3`: `v1.48.0` → `v1.101.0`
 - :chart_with_downwards_trend: `github.com/aws/smithy-go`: `v1.19.0` → `v1.27.1`
 - :chart_with_downwards_trend: `github.com/sirupsen/logrus`: `v1.9.3` → `v1.9.4`
-- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/config`: `v1.26.3` → `v1.32.17`
+- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2`: `v1.24.1` → `v1.41.12`
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/feature/s3/manager`: `v1.15.11` → `v1.22.18`
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/service/ec2`: `v1.143.0` → `v1.305.2`
+- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/config`: `v1.26.3` → `v1.32.17`
+- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/service/s3`: `v1.48.0` → `v1.101.0`
 - :x: 7 direct deps downgraded vs upstream
 
 **velero-plugin-for-legacy-aws**
@@ -1318,7 +1318,7 @@ _Generated 2026-07-17 21:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-non-admin/blob/oadp-dev/go.mod) | ❌ | 1/2 | — | [2026-07-17](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-dev/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-dev) | [1.25.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/1 | — | [2026-07-17](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-dev/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-dev) | [#111](https://github.com/migtools/kubevirt-datamover-controller/pull/111) | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-dev) | [1.25.0 (tc 1.25.8)](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-07-17](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | — |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | [1.25.0 (tc 1.25.8)](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-07-17](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | [1.25.0 (tc 1.25.8)](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-07-17](https://quay.io/repository/konveyor/oadp-vmfr-access-sshd?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
 
 **oadp-non-admin**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `03bb3b1ce62b` → `f1a19dbe9f2b`
