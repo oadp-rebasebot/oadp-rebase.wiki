@@ -4,11 +4,11 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-6/19 repos ready (31%) | 16 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 1 times, 1 opened prs, 0 merged prs
+6/19 repos ready (31%) | 16 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 2 times, 2 opened prs, 0 merged prs
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-1)
 
-> Latest PR: [velero #554](https://github.com/openshift/velero/pull/554) Wave 2 · **today**
+> Latest PR: [kubevirt-datamover-plugin #33](https://github.com/migtools/kubevirt-datamover-plugin/pull/33) Wave 5 · **today**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
@@ -27,13 +27,14 @@
 - [kubevirt-datamover-controller #111](https://github.com/migtools/kubevirt-datamover-controller/pull/111) — Wave 4 (2026-07-16)
 - [oadp-must-gather #81](https://github.com/openshift/oadp-must-gather/pull/81) — Wave 5 (2026-03-10)
 - [oadp-cli #234](https://github.com/migtools/oadp-cli/pull/234) — Wave 5 (2026-07-16)
+- [kubevirt-datamover-plugin #33](https://github.com/migtools/kubevirt-datamover-plugin/pull/33) — Wave 5 (2026-07-17)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-dev*
-6/19 repos ready (31%) | 16 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 1 times, 1 opened prs, 0 merged prs
+6/19 repos ready (31%) | 16 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 2 times, 2 opened prs, 0 merged prs
 :shield: 1 open CVE fix PR(s)
   • migtools/filebrowser #21 — fix cves for net, crypto
     https://github.com/migtools/filebrowser/pull/21
@@ -64,6 +65,8 @@
     https://github.com/openshift/oadp-must-gather/pull/81
   • oadp-cli #234 — Wave 5 (2026-07-16)
     https://github.com/migtools/oadp-cli/pull/234
+  • kubevirt-datamover-plugin #33 — Wave 5 (2026-07-17)
+    https://github.com/migtools/kubevirt-datamover-plugin/pull/33
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-dev
 ```
