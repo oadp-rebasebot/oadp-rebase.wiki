@@ -1,5 +1,33 @@
 # Auto Rebase Log
 
+## 2026-07-17T03:30:27Z
+
+**Run:** [#46](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/29551406943)
+**Triggered by:** Joeavaikath (workflow_dispatch)
+**Branches:** `oadp-dev`
+**Dry run:** false
+**Overall result:** failure
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kopia-oadp-dev` | oadp-dev | wave1-always | ✅ Success | — |
+| `filebrowser-oadp-dev` | oadp-dev | wave1-always | ✅ Success | — |
+| `udistribution-main` | oadp-dev | wave1-always | ✅ Success | — |
+| `oadp-vmdp-oadp-dev` | oadp-dev | wave1-always | ✅ Success | [link](https://github.com/migtools/oadp-vmdp/pull/33) |
+| `velero-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/openshift/velero/pull/554) |
+| `oadp-operator-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/openshift/oadp-operator/pull/2114) |
+| `velero-plugin-for-aws-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-aws/pull/121) |
+| `velero-plugin-for-legacy-aws-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/68) |
+| `velero-plugin-for-gcp-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-gcp/pull/149) |
+| `oadp-non-admin-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=1) | — |
+| `openshift-velero-plugin-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=1) | — |
+| `kubevirt-datamover-controller-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/migtools/kubevirt-datamover-controller/pull/111) |
+| `oadp-vm-file-restore-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=1) | — |
+| `oadp-cli-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/migtools/oadp-cli/pull/234) |
+| `kubevirt-datamover-plugin-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/migtools/kubevirt-datamover-plugin/pull/33) |
+
+---
+
 ## 2026-07-17T01:26:45Z
 
 **Run:** [#45](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/29546441732)
