@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-6/19 repos ready (31%) | 16 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+6/19 repos ready (31%) | 16 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 1 times, 0 opened prs, 0 merged prs
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-1)
 
@@ -32,7 +32,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-6/19 repos ready (31%) | 16 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+6/19 repos ready (31%) | 16 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 1 times, 0 opened prs, 0 merged prs
 :shield: 1 open CVE fix PR(s)
   • migtools/filebrowser #21 — fix cves for net, crypto
     https://github.com/migtools/filebrowser/pull/21
