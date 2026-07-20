@@ -8,7 +8,7 @@
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-1)
 
-> Latest PR: [kubevirt-datamover-plugin #33](https://github.com/migtools/kubevirt-datamover-plugin/pull/33) Wave 5 · **2 days ago**
+> Latest PR: [kubevirt-datamover-plugin #33](https://github.com/migtools/kubevirt-datamover-plugin/pull/33) Wave 5 · **3 days ago**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
