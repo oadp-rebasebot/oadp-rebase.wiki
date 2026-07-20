@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-7/19 repos ready (36%) | 15 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 3 times, 4 opened prs, 0 merged prs
+5/19 repos ready (26%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 3 times, 4 opened prs, 0 merged prs
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-1)
 
@@ -12,7 +12,7 @@
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
-- :construction: [Wave 3 — Plugins and Operator (3/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-37)
+- :construction: [Wave 3 — Plugins and Operator (1/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-17)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-dev#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-dev#construction-wave-5--final-dependents-13)
 
@@ -37,7 +37,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-7/19 repos ready (36%) | 15 error(s) | 3 warning(s) | :mailbox_with_mail: bot triggered 3 times, 4 opened prs, 0 merged prs
+5/19 repos ready (26%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 3 times, 4 opened prs, 0 merged prs
 :shield: 1 open CVE fix PR(s)
   • migtools/filebrowser #21 — fix cves for net, crypto
     https://github.com/migtools/filebrowser/pull/21
@@ -45,7 +45,7 @@
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (3/4)
   • Wave 2 — Velero Integration (0/1)
-  • Wave 3 — Plugins and Operator (3/7)
+  • Wave 3 — Plugins and Operator (1/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (1/3)
 
@@ -90,7 +90,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [velero #551](https://github.com/openshift/velero/pull/551) Wave 2 · **5 days ago**
+> Latest PR: [velero #551](https://github.com/openshift/velero/pull/551) Wave 2 · **6 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
