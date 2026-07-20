@@ -6,7 +6,7 @@
 
 5/19 repos ready (26%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 3 times, 4 opened prs, 0 merged prs
 
-:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-1)
+:white_check_mark: No open CVE fix PRs
 
 > Latest PR: [oadp-non-admin #366](https://github.com/migtools/oadp-non-admin/pull/366) Wave 4 · **today**
 
@@ -38,9 +38,7 @@
 ```
 *OADP Rebase Status: oadp-dev*
 5/19 repos ready (26%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 3 times, 4 opened prs, 0 merged prs
-:shield: 1 open CVE fix PR(s)
-  • migtools/filebrowser #21 — fix cves for net, crypto
-    https://github.com/migtools/filebrowser/pull/21
+:white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (3/4)
