@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-07-22 16:32 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-22 17:31 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
@@ -173,7 +173,7 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `0258f59b50f1` → `fea107c9bea8`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `0258f59b50f1` → `112264312bd0`
   - [`0d40e5011804`](https://github.com/migtools/kubevirt-datamover-controller/commit/0d40e501180423863b0fe9400af79690734d996b) Remove PR automation workflow
   - [`3e3e089f100b`](https://github.com/migtools/kubevirt-datamover-controller/commit/3e3e089f100be3ac73b870e20a392823d9082dae) Phase 0+1: DataDownload prerequisites and shared helper extraction
   - [`bdba8852061f`](https://github.com/migtools/kubevirt-datamover-controller/commit/bdba8852061f99f57fbf02736a42e9b438668035) fix: use ubi9 full image for qemu-img availability
@@ -197,6 +197,8 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`ffec0dc70cfd`](https://github.com/migtools/kubevirt-datamover-controller/commit/ffec0dc70cfdc6a569548f3c2bdf186491645917) [oadp-1.6] Migrate from deprecated s3/manager to s3/transfermanager
   - [`cf540da831e4`](https://github.com/migtools/kubevirt-datamover-controller/commit/cf540da831e47e887384ebfd75f7cd1c8473d2fd) Merge pull request #128 from shubham-pampattiwar/cherry-pick-126-to-oadp-1.6
   - [`fea107c9bea8`](https://github.com/migtools/kubevirt-datamover-controller/commit/fea107c9bea8a9f3d587c9d215f7f04cd3946f17) Merge pull request #100 from openshift-cherrypick-robot/cherry-pick-92-to-oadp-1.6
+  - [`f8b25fdd2e64`](https://github.com/migtools/kubevirt-datamover-controller/commit/f8b25fdd2e64fcc30989cbf611f415bbbda097ed) fix: read VMBackup failure detail from Reason, not Message
+  - [`112264312bd0`](https://github.com/migtools/kubevirt-datamover-controller/commit/112264312bd0269f94c33801c8cc27231f8f1872) Merge pull request #132 from openshift-cherrypick-robot/cherry-pick-110-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `6eaceb8ae162`
   - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
