@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-8/19 repos ready (42%) | 14 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 4 times, 6 opened prs, 3 merged prs
+9/19 repos ready (47%) | 12 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 4 times, 6 opened prs, 4 merged prs
 
 :white_check_mark: No open CVE fix PRs
 
@@ -12,7 +12,7 @@
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
-- :construction: [Wave 3 — Plugins and Operator (2/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-27)
+- :construction: [Wave 3 — Plugins and Operator (3/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-37)
 - :construction: [Wave 4 — Downstream Controllers (2/4)](Rebase-Status-oadp-dev#construction-wave-4--downstream-controllers-24)
 - :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-dev#construction-wave-5--final-dependents-13)
 
@@ -21,7 +21,6 @@
 - [oadp-vmdp #33](https://github.com/migtools/oadp-vmdp/pull/33) — Wave 1 (2026-07-14)
 - [velero #554](https://github.com/openshift/velero/pull/554) — Wave 2 (2026-07-17)
 - [hypershift-oadp-plugin #298](https://github.com/openshift/hypershift-oadp-plugin/pull/298) — Wave 3 (2026-07-21)
-- [velero-plugin-for-aws #121](https://github.com/openshift/velero-plugin-for-aws/pull/121) — Wave 3 (2026-02-20)
 - [velero-plugin-for-legacy-aws #68](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/68) — Wave 3 (2026-07-16)
 - [velero-plugin-for-gcp #149](https://github.com/openshift/velero-plugin-for-gcp/pull/149) — Wave 3 (2026-07-03)
 - [oadp-non-admin #367](https://github.com/migtools/oadp-non-admin/pull/367) — Wave 4 (2026-07-21)
@@ -35,13 +34,13 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-8/19 repos ready (42%) | 14 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 4 times, 6 opened prs, 3 merged prs
+9/19 repos ready (47%) | 12 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 4 times, 6 opened prs, 4 merged prs
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (3/4)
   • Wave 2 — Velero Integration (0/1)
-  • Wave 3 — Plugins and Operator (2/7)
+  • Wave 3 — Plugins and Operator (3/7)
   • Wave 4 — Downstream Controllers (2/4)
   • Wave 5 — Final Dependents (1/3)
 
@@ -52,8 +51,6 @@
     https://github.com/openshift/velero/pull/554
   • hypershift-oadp-plugin #298 — Wave 3 (2026-07-21)
     https://github.com/openshift/hypershift-oadp-plugin/pull/298
-  • velero-plugin-for-aws #121 — Wave 3 (2026-02-20)
-    https://github.com/openshift/velero-plugin-for-aws/pull/121
   • velero-plugin-for-legacy-aws #68 — Wave 3 (2026-07-16)
     https://github.com/openshift/velero-plugin-for-legacy-aws/pull/68
   • velero-plugin-for-gcp #149 — Wave 3 (2026-07-03)
