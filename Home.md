@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-9/19 repos ready (47%) | 12 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 4 times, 6 opened prs, 4 merged prs
+4/19 repos ready (21%) | 16 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 4 times, 6 opened prs, 5 merged prs
 
 :white_check_mark: No open CVE fix PRs
 
@@ -12,14 +12,13 @@
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
-- :construction: [Wave 3 — Plugins and Operator (3/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-37)
-- :construction: [Wave 4 — Downstream Controllers (2/4)](Rebase-Status-oadp-dev#construction-wave-4--downstream-controllers-24)
+- :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-07)
+- :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-dev#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-dev#construction-wave-5--final-dependents-13)
 
 **Open rebase PRs:**
 
 - [oadp-vmdp #33](https://github.com/migtools/oadp-vmdp/pull/33) — Wave 1 (2026-07-14)
-- [velero #554](https://github.com/openshift/velero/pull/554) — Wave 2 (2026-07-17)
 - [hypershift-oadp-plugin #298](https://github.com/openshift/hypershift-oadp-plugin/pull/298) — Wave 3 (2026-07-21)
 - [oadp-operator #2114](https://github.com/openshift/oadp-operator/pull/2114) — Wave 3 (2026-03-10)
 - [velero-plugin-for-legacy-aws #68](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/68) — Wave 3 (2026-07-16)
@@ -35,21 +34,19 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-9/19 repos ready (47%) | 12 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 4 times, 6 opened prs, 4 merged prs
+4/19 repos ready (21%) | 16 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 4 times, 6 opened prs, 5 merged prs
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (3/4)
   • Wave 2 — Velero Integration (0/1)
-  • Wave 3 — Plugins and Operator (3/7)
-  • Wave 4 — Downstream Controllers (2/4)
+  • Wave 3 — Plugins and Operator (0/7)
+  • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (1/3)
 
 :memo: Open rebase PRs:
   • oadp-vmdp #33 — Wave 1 (2026-07-14)
     https://github.com/migtools/oadp-vmdp/pull/33
-  • velero #554 — Wave 2 (2026-07-17)
-    https://github.com/openshift/velero/pull/554
   • hypershift-oadp-plugin #298 — Wave 3 (2026-07-21)
     https://github.com/openshift/hypershift-oadp-plugin/pull/298
   • oadp-operator #2114 — Wave 3 (2026-03-10)
