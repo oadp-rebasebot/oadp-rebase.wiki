@@ -21,6 +21,7 @@
 - [oadp-vmdp #33](https://github.com/migtools/oadp-vmdp/pull/33) — Wave 1 (2026-07-14)
 - [velero #554](https://github.com/openshift/velero/pull/554) — Wave 2 (2026-07-17)
 - [hypershift-oadp-plugin #298](https://github.com/openshift/hypershift-oadp-plugin/pull/298) — Wave 3 (2026-07-21)
+- [oadp-operator #2114](https://github.com/openshift/oadp-operator/pull/2114) — Wave 3 (2026-03-10)
 - [velero-plugin-for-legacy-aws #68](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/68) — Wave 3 (2026-07-16)
 - [velero-plugin-for-gcp #149](https://github.com/openshift/velero-plugin-for-gcp/pull/149) — Wave 3 (2026-07-03)
 - [oadp-non-admin #367](https://github.com/migtools/oadp-non-admin/pull/367) — Wave 4 (2026-07-21)
@@ -51,6 +52,8 @@
     https://github.com/openshift/velero/pull/554
   • hypershift-oadp-plugin #298 — Wave 3 (2026-07-21)
     https://github.com/openshift/hypershift-oadp-plugin/pull/298
+  • oadp-operator #2114 — Wave 3 (2026-03-10)
+    https://github.com/openshift/oadp-operator/pull/2114
   • velero-plugin-for-legacy-aws #68 — Wave 3 (2026-07-16)
     https://github.com/openshift/velero-plugin-for-legacy-aws/pull/68
   • velero-plugin-for-gcp #149 — Wave 3 (2026-07-03)
