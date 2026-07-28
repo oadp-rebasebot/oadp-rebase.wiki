@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-3/19 repos ready (15%) | 18 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 5 times, 10 opened prs, 5 merged prs
+3/19 repos ready (15%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 5 times, 10 opened prs, 6 merged prs
 
 :white_check_mark: No open CVE fix PRs
 
@@ -25,7 +25,6 @@
 - [velero-plugin-for-legacy-aws #68](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/68) — Wave 3 (2026-07-16)
 - [velero-plugin-for-microsoft-azure #157](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/157) — Wave 3 (2026-07-28)
 - [velero-plugin-for-gcp #149](https://github.com/openshift/velero-plugin-for-gcp/pull/149) — Wave 3 (2026-07-03)
-- [oadp-non-admin #367](https://github.com/migtools/oadp-non-admin/pull/367) — Wave 4 (2026-07-21)
 - [openshift-velero-plugin #454](https://github.com/openshift/openshift-velero-plugin/pull/454) — Wave 4 (2026-07-28)
 - [kubevirt-datamover-controller #147](https://github.com/migtools/kubevirt-datamover-controller/pull/147) — Wave 4 (2026-07-28)
 - [oadp-vm-file-restore #95](https://github.com/migtools/oadp-vm-file-restore/pull/95) — Wave 4 (2026-07-21)
@@ -38,7 +37,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-3/19 repos ready (15%) | 18 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 5 times, 10 opened prs, 5 merged prs
+3/19 repos ready (15%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 5 times, 10 opened prs, 6 merged prs
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
@@ -63,8 +62,6 @@
     https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/157
   • velero-plugin-for-gcp #149 — Wave 3 (2026-07-03)
     https://github.com/openshift/velero-plugin-for-gcp/pull/149
-  • oadp-non-admin #367 — Wave 4 (2026-07-21)
-    https://github.com/migtools/oadp-non-admin/pull/367
   • openshift-velero-plugin #454 — Wave 4 (2026-07-28)
     https://github.com/openshift/openshift-velero-plugin/pull/454
   • kubevirt-datamover-controller #147 — Wave 4 (2026-07-28)
