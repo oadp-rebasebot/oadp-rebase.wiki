@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-3/19 repos ready (15%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 4 times, 6 opened prs, 5 merged prs
+3/19 repos ready (15%) | 18 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 4 times, 6 opened prs, 5 merged prs
 
 :white_check_mark: No open CVE fix PRs
 
@@ -34,7 +34,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-3/19 repos ready (15%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 4 times, 6 opened prs, 5 merged prs
+3/19 repos ready (15%) | 18 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 4 times, 6 opened prs, 5 merged prs
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
