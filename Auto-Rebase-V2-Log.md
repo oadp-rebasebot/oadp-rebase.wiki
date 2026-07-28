@@ -1,5 +1,25 @@
 # Auto Rebase Log
 
+## 2026-07-28T16:35:09Z
+
+**Run:** [#51](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/30377633680)
+**Triggered by:** Joeavaikath (workflow_dispatch)
+**Branches:** `oadp-1.4`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kopia-oadp-1.4` | oadp-1.4 | wave1-always | ✅ Success | — |
+| `velero-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | [link](https://github.com/openshift/velero/pull/553) |
+| `oadp-operator-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | [link](https://github.com/openshift/oadp-operator/pull/2302) |
+| `velero-plugin-for-aws-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-aws/pull/155) |
+| `velero-plugin-for-gcp-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-gcp/pull/152) |
+| `oadp-must-gather-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | [link](https://github.com/openshift/oadp-must-gather/pull/134) |
+| `oadp-cli-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | — |
+
+---
+
 ## 2026-07-28T15:57:26Z
 
 **Run:** [#50](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/30375138567)
