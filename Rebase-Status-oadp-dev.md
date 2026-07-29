@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-07-29 16:31 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-29 17:05 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **6/19 repos ready (31%)** | 14 errors | 1 warnings
 
@@ -18,46 +18,46 @@ _Generated 2026-07-29 16:31 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-dev](https://github.com/migtools/kopia/tree/oadp-dev) | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev) | [#33](https://github.com/migtools/oadp-vmdp/pull/33) | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-dev) | [1.25.0 (tc 1.25.8)](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | 33 | [2026-07-29](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/konflux.Dockerfile) |
 
 **filebrowser**
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
 - :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :x: 4 direct deps downgraded vs upstream
 
 **oadp-vmdp**
-- :chart_with_downwards_trend: `cloud.google.com/go/storage`: `v1.57.2` → `v1.62.3`
-- :chart_with_downwards_trend: `github.com/mocktools/go-smtp-mock/v2`: `v2.5.1` → `v2.5.4`
-- :chart_with_downwards_trend: `go.uber.org/zap`: `v1.27.1` → `v1.28.0`
-- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/storage/azblob`: `v1.6.3` → `v1.7.0`
-- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.49.0` → `v0.52.0`
-- :chart_with_downwards_trend: `golang.org/x/term`: `v0.41.0` → `v0.43.0`
+- :chart_with_downwards_trend: `github.com/coreos/go-systemd/v22`: `v22.6.0` → `v22.7.0`
+- :chart_with_downwards_trend: `go.opentelemetry.io/otel/sdk`: `v1.42.0` → `v1.44.0`
 - :chart_with_downwards_trend: `google.golang.org/api`: `v0.256.0` → `v0.283.0`
-- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.79.3` → `v1.81.1`
 - :chart_with_downwards_trend: `github.com/klauspost/reedsolomon`: `v1.12.6` → `v1.14.0`
-- :chart_with_downwards_trend: `github.com/kopia/htmluibuild`: `v0.0.1-0.20251125011029-7f1c3f84f29d` → `v0.0.1-0.20260608231842-7bf9fcc0831d`
-- :chart_with_downwards_trend: `github.com/mxk/go-vss`: `v1.2.0` → `v1.2.1`
-- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.42.0` → `v0.46.0`
-- :chart_with_downwards_trend: `golang.org/x/exp`: `v0.0.0-20230522175609-2e198f4a06a1` → `v0.0.0-20260410095643-746e56fc9e2f`
-- :chart_with_downwards_trend: `golang.org/x/mod`: `v0.33.0` → `v0.36.0`
-- :chart_with_downwards_trend: `golang.org/x/oauth2`: `v0.35.0` → `v0.36.0`
+- :chart_with_downwards_trend: `go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc`: `v1.42.0` → `v1.44.0`
 - :chart_with_downwards_trend: `github.com/studio-b12/gowebdav`: `v0.11.0` → `v0.12.0`
 - :chart_with_downwards_trend: `go.opentelemetry.io/otel/trace`: `v1.42.0` → `v1.44.0`
-- :chart_with_downwards_trend: `github.com/dustinkirkland/golang-petname`: `v0.0.0-20191129215211-8e5a1ed0cff0` → `v0.0.0-20260215035315-f0c533e9ce9b`
-- :chart_with_downwards_trend: `github.com/fatih/color`: `v1.18.0` → `v1.19.0`
-- :chart_with_downwards_trend: `golang.org/x/net`: `v0.52.0` → `v0.55.0`
+- :chart_with_downwards_trend: `github.com/kopia/htmluibuild`: `v0.0.1-0.20251125011029-7f1c3f84f29d` → `v0.0.1-0.20260608231842-7bf9fcc0831d`
+- :chart_with_downwards_trend: `github.com/mattn/go-colorable`: `v0.1.14` → `v0.1.15`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.35.0` → `v0.37.0`
-- :chart_with_downwards_trend: `github.com/coreos/go-systemd/v22`: `v22.6.0` → `v22.7.0`
-- :chart_with_downwards_trend: `github.com/hanwen/go-fuse/v2`: `v2.9.0` → `v2.10.1`
+- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/azcore`: `v1.20.0` → `v1.22.0`
 - :chart_with_downwards_trend: `github.com/klauspost/compress`: `v1.18.2` → `v1.18.6`
+- :chart_with_downwards_trend: `github.com/mxk/go-vss`: `v1.2.0` → `v1.2.1`
 - :chart_with_downwards_trend: `github.com/prometheus/common`: `v0.67.4` → `v0.68.1`
-- :chart_with_downwards_trend: `go.opentelemetry.io/otel/sdk`: `v1.42.0` → `v1.44.0`
-- :chart_with_downwards_trend: `golang.org/x/sync`: `v0.20.0` → `v0.21.0`
 - :chart_with_downwards_trend: `github.com/zalando/go-keyring`: `v0.2.6` → `v0.2.8`
 - :chart_with_downwards_trend: `go.opentelemetry.io/otel`: `v1.42.0` → `v1.44.0`
-- :chart_with_downwards_trend: `github.com/mattn/go-colorable`: `v0.1.14` → `v0.1.15`
+- :chart_with_downwards_trend: `go.uber.org/zap`: `v1.27.1` → `v1.28.0`
+- :chart_with_downwards_trend: `github.com/fatih/color`: `v1.18.0` → `v1.19.0`
+- :chart_with_downwards_trend: `golang.org/x/exp`: `v0.0.0-20230522175609-2e198f4a06a1` → `v0.0.0-20260410095643-746e56fc9e2f`
+- :chart_with_downwards_trend: `github.com/hanwen/go-fuse/v2`: `v2.9.0` → `v2.10.1`
 - :chart_with_downwards_trend: `github.com/minio/minio-go/v7`: `v7.0.97` → `v7.2.0`
-- :chart_with_downwards_trend: `go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc`: `v1.42.0` → `v1.44.0`
-- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/azcore`: `v1.20.0` → `v1.22.0`
+- :chart_with_downwards_trend: `golang.org/x/term`: `v0.41.0` → `v0.43.0`
+- :chart_with_downwards_trend: `github.com/mocktools/go-smtp-mock/v2`: `v2.5.1` → `v2.5.4`
+- :chart_with_downwards_trend: `golang.org/x/mod`: `v0.33.0` → `v0.36.0`
+- :chart_with_downwards_trend: `golang.org/x/oauth2`: `v0.35.0` → `v0.36.0`
+- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.79.3` → `v1.81.1`
+- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/storage/azblob`: `v1.6.3` → `v1.7.0`
+- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.49.0` → `v0.52.0`
+- :chart_with_downwards_trend: `golang.org/x/net`: `v0.52.0` → `v0.55.0`
+- :chart_with_downwards_trend: `golang.org/x/sync`: `v0.20.0` → `v0.21.0`
+- :chart_with_downwards_trend: `cloud.google.com/go/storage`: `v1.57.2` → `v1.62.3`
+- :chart_with_downwards_trend: `github.com/dustinkirkland/golang-petname`: `v0.0.0-20191129215211-8e5a1ed0cff0` → `v0.0.0-20260215035315-f0c533e9ce9b`
+- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.42.0` → `v0.46.0`
 - :x: 33 direct deps downgraded vs upstream
 
 ## :construction: Wave 2 — Velero Integration (0/1)
@@ -2106,6 +2106,8 @@ _Generated 2026-07-29 16:31 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`af7a56731c20`](https://github.com/openshift/velero/commit/af7a56731c20dae68aeb8187f83be152ccbe905a) UPSTREAM: <drop>: Updating go modules
   - [`9fd82631ce8e`](https://github.com/openshift/velero/commit/9fd82631ce8e33ee23bd584bb584cb7e6fc2c6cd) UPSTREAM: <drop>: update restic @ 21e781dec (branch oadp-dev)
   - [`37c17dda0586`](https://github.com/openshift/velero/commit/37c17dda0586779d0e6f3f27c46d6baae18f66c3) Merge pull request #554 from oadp-rebasebot/rebase-bot-oadp-dev
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `56ba9c6f9c7f` → ``
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-dev): `35c7b5331189` → ``
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-dev): `20bfabbfc7a0` → `81dddf4e925a`
   - [`36608d28a553`](https://github.com/migtools/kopia/commit/36608d28a553aff71792e57f9355b7bf1f2e425e) build(deps): bump the common-golang-dependencies group with 7 updates (#4970)
   - [`7114e991c6a3`](https://github.com/migtools/kopia/commit/7114e991c6a3b59294a60ece8e0ab073b9d490e3) feat(general): add stats to maintenance run - SnapshotGC (#4964)
@@ -2357,8 +2359,6 @@ _Generated 2026-07-29 16:31 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`b7c209e93672`](https://github.com/migtools/kopia/commit/b7c209e936723d8702fbb270d8c2c918de9efd7c) UPSTREAM: <drop>: reconcile go.mod versions with upstream
   - [`c2f469569c22`](https://github.com/migtools/kopia/commit/c2f469569c226aa461bcf915654265dd71ef43d6) UPSTREAM: <drop>: Updating go modules
   - [`81dddf4e925a`](https://github.com/migtools/kopia/commit/81dddf4e925a62b47bf6b2278b1330b911fbc159) Merge pull request #43 from oadp-rebasebot/rebase-bot-oadp-dev
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `56ba9c6f9c7f` → ``
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-dev): `35c7b5331189` → ``
 - :warning: could not resolve 2 internal dep(s)
 
 **oadp-cli**
@@ -2940,13 +2940,35 @@ _Generated 2026-07-29 16:31 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`81dddf4e925a`](https://github.com/migtools/kopia/commit/81dddf4e925a62b47bf6b2278b1330b911fbc159) Merge pull request #43 from oadp-rebasebot/rebase-bot-oadp-dev
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-dev): `922d19d3b4ba` → `c8fae15af446`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-dev): `922d19d3b4ba` → `37185892c605`
   - [`4c636bcf5a8e`](https://github.com/migtools/kubevirt-datamover-controller/commit/4c636bcf5a8e11fbe1a7c0e3fbe3057628e4b322) Bump GitHub Actions to node24 runtime versions
   - [`91c05ffd25f4`](https://github.com/migtools/kubevirt-datamover-controller/commit/91c05ffd25f4199e47c29affd331da11f614bd7e) Bump golangci-lint to v2.12.2 to match CI and support go 1.26
   - [`aa84edf68fd0`](https://github.com/migtools/kubevirt-datamover-controller/commit/aa84edf68fd0f5238aecd5b217e7bb9a6833ec61) feat: implement downloader runtime for VM restore (issue #73 Phase 2)
   - [`87f8e86ac20f`](https://github.com/migtools/kubevirt-datamover-controller/commit/87f8e86ac20f3cf3c032bb46233ebbadd5c9db73) Merge pull request #115 from kaovilai/issue-73-phase2-downloader-runtime
   - [`31858d666b29`](https://github.com/migtools/kubevirt-datamover-controller/commit/31858d666b29cbbf555aa912af102d5c259c4924) Merge pull request #142 from redhat-chai-bot/bump-gha-node20-oadp-dev
   - [`c8fae15af446`](https://github.com/migtools/kubevirt-datamover-controller/commit/c8fae15af446c5334e78cd937c03db44f27f34ca) Merge pull request #144 from migtools/copilot/fix-linter-errors
+  - [`5c717728b3e8`](https://github.com/migtools/kubevirt-datamover-controller/commit/5c717728b3e8c387bb91f8771fe4c579aa2a024c) feat: add AzureObjectStore implementation and tests
+  - [`8ba39be1aa0f`](https://github.com/migtools/kubevirt-datamover-controller/commit/8ba39be1aa0f61e28054dbf9c872a7a42a3e3085) Updated to fix ai-generated code
+  - [`a13fd363e468`](https://github.com/migtools/kubevirt-datamover-controller/commit/a13fd363e46864a5079ebbf8fdb8eb8b13cb3706) fix: update Azure storage account key environment variables
+  - [`0e96df240c26`](https://github.com/migtools/kubevirt-datamover-controller/commit/0e96df240c26a6b391166a8b7c4e6f0f7d450306) refactor: use Velero's azure.NewStorageClient in AzureObjectStore
+  - [`4bc5196688f3`](https://github.com/migtools/kubevirt-datamover-controller/commit/4bc5196688f37998676b779b49274905d601f5b9) style: remove trailing whitespace in azure_objectstore.go
+  - [`a3f6e195ad4a`](https://github.com/migtools/kubevirt-datamover-controller/commit/a3f6e195ad4a122d9fc931c631ab96f9bcdac687) fix: populate required Azure storage config for Velero client
+  - [`0866658232c8`](https://github.com/migtools/kubevirt-datamover-controller/commit/0866658232c87fcd8d33aa1e357036ca388c75f1) go mod tidy
+  - [`954d35c9e864`](https://github.com/migtools/kubevirt-datamover-controller/commit/954d35c9e8643dc0a45773a77fb09c1c2069b7d9) fix: set AZURE_CREDENTIALS_FILE env var and add newline to test data
+  - [`280ad831dbc3`](https://github.com/migtools/kubevirt-datamover-controller/commit/280ad831dbc338f5860dfded08119cc25cfabca2) feat: add Azure-specific config fields to BSL and Uploader configs
+  - [`c06fd728f5c9`](https://github.com/migtools/kubevirt-datamover-controller/commit/c06fd728f5c9df5726b847119fc28d49f3f52682) feat: add Azure-specific environment variables and pod config fields
+  - [`98a2bdbf13bc`](https://github.com/migtools/kubevirt-datamover-controller/commit/98a2bdbf13bc1902c70ead5f19cb53046566a5f8) style: fix indentation in evaluateVMBackupStatus
+  - [`932212959bc1`](https://github.com/migtools/kubevirt-datamover-controller/commit/932212959bc12580a8a9cd9f0122365c21505083) feat: add BSLStorageAccountKeyEnvVar to Azure config
+  - [`9467ccb7a321`](https://github.com/migtools/kubevirt-datamover-controller/commit/9467ccb7a321a3f29d2028c39b973e031cc6e875) test: update Azure object store tests for new config fields
+  - [`653fd08818b5`](https://github.com/migtools/kubevirt-datamover-controller/commit/653fd08818b56f62fa38e48c33ed6e87c990dee9) removed unnecessary block
+  - [`ee7a7fafefa7`](https://github.com/migtools/kubevirt-datamover-controller/commit/ee7a7fafefa7e173649eb26acbf6b22ed286f741) fixed tests
+  - [`663fe9450707`](https://github.com/migtools/kubevirt-datamover-controller/commit/663fe945070767486eb6614186bd4d5fccb0208b) feat: add storageAccountURI and activeDirectoryAuthorityURI to Azure config
+  - [`0d2eed7aebfe`](https://github.com/migtools/kubevirt-datamover-controller/commit/0d2eed7aebfe386ead67d66ede019e674e7a574f) removed unneeded code block
+  - [`f6ba2e2e25aa`](https://github.com/migtools/kubevirt-datamover-controller/commit/f6ba2e2e25aabf54707fb939617e44c99cecd2cb) fix: resolve make lint errors in azure objectstore
+  - [`b4e3c98988d6`](https://github.com/migtools/kubevirt-datamover-controller/commit/b4e3c98988d633ae844e646129bedd03c1b9218c) style: fix lint errors for goconst and long lines
+  - [`3b543513c99e`](https://github.com/migtools/kubevirt-datamover-controller/commit/3b543513c99e8c177630edd2eb461ceb59cba6be) fix: resolve remaining lint errors in azure objectstore
+  - [`95968541a1e4`](https://github.com/migtools/kubevirt-datamover-controller/commit/95968541a1e49c107702556d58f1185451322789) post-rebase fixes
+  - [`37185892c605`](https://github.com/migtools/kubevirt-datamover-controller/commit/37185892c60590e16df79d1fa8bc2d285641a112) Merge pull request #131 from sseago/azure-objectstore2
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `e2178e7e7c29` → `37c17dda0586`
   - [`302bfbaaac98`](https://github.com/openshift/velero/commit/302bfbaaac98fd889aefbabe0573946fe2b10b44) Add design for server default restore resource modifier
   - [`89dc9b06b26b`](https://github.com/openshift/velero/commit/89dc9b06b26b9bb62e703963c2d9177ddff98f4a) Add changelog for PR #9921
