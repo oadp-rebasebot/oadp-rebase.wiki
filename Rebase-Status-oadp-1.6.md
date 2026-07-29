@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-07-29 22:20 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-29 23:22 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
@@ -451,9 +451,11 @@ _Generated 2026-07-29 22:20 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `423ea904f183` → `61f8add93545`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `423ea904f183` → `f7e901db3a27`
+  - [`50bba63681a3`](https://github.com/migtools/kubevirt-datamover-controller/commit/50bba63681a3319e8be1b32975fe6a56fbe4dd70) Bump GitHub Actions to node24 runtime versions
   - [`782a46a1d534`](https://github.com/migtools/kubevirt-datamover-controller/commit/782a46a1d534be8792dfe1181732d840fe72a2ef) feat: implement downloader runtime for VM restore (issue #73 Phase 2)
   - [`61f8add93545`](https://github.com/migtools/kubevirt-datamover-controller/commit/61f8add935456f28c143b83da657e036c2f0e4a2) Merge pull request #148 from openshift-cherrypick-robot/cherry-pick-115-to-oadp-1.6
+  - [`f7e901db3a27`](https://github.com/migtools/kubevirt-datamover-controller/commit/f7e901db3a27d45956e8188aab3783f67d90d17b) Merge pull request #143 from redhat-chai-bot/bump-gha-node20-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `6eaceb8ae162`
   - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
