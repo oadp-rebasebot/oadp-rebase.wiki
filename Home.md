@@ -171,7 +171,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-3/11 repos ready (27%) | 8 error(s) | :mailbox_with_mail: bot triggered 5 times, 9 opened prs, 9 merged prs
+3/11 repos ready (27%) | 8 error(s) | :mailbox_with_mail: bot triggered 5 times, 9 opened prs, 10 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
@@ -186,7 +186,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 - [kopia #40](https://github.com/migtools/kopia/pull/40) — Wave 1 (2026-07-13)
 - [kubevirt-velero-plugin #79](https://github.com/migtools/kubevirt-velero-plugin/pull/79) — Wave 3 (2026-07-29)
-- [oadp-operator #2302](https://github.com/openshift/oadp-operator/pull/2302) — Wave 3 (2026-07-15)
 - [velero-plugin-for-aws #155](https://github.com/openshift/velero-plugin-for-aws/pull/155) — Wave 3 (2026-07-08)
 - [velero-plugin-for-legacy-aws #69](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/69) — Wave 3 (2026-07-29)
 - [velero-plugin-for-microsoft-azure #158](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/158) — Wave 3 (2026-07-29)
@@ -199,7 +198,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-3/11 repos ready (27%) | 8 error(s) | :mailbox_with_mail: bot triggered 5 times, 9 opened prs, 9 merged prs
+3/11 repos ready (27%) | 8 error(s) | :mailbox_with_mail: bot triggered 5 times, 9 opened prs, 10 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
 :shield: 1 open CVE fix PR(s)
   • migtools/kopia #40 — Fix CVE-2026-34986
@@ -214,8 +213,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/migtools/kopia/pull/40
   • kubevirt-velero-plugin #79 — Wave 3 (2026-07-29)
     https://github.com/migtools/kubevirt-velero-plugin/pull/79
-  • oadp-operator #2302 — Wave 3 (2026-07-15)
-    https://github.com/openshift/oadp-operator/pull/2302
   • velero-plugin-for-aws #155 — Wave 3 (2026-07-08)
     https://github.com/openshift/velero-plugin-for-aws/pull/155
   • velero-plugin-for-legacy-aws #69 — Wave 3 (2026-07-29)
