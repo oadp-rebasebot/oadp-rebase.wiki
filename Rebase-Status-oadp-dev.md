@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-07-30 17:32 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-30 18:31 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **6/19 repos ready (31%)** | 14 errors | 1 warnings
 
@@ -18,46 +18,46 @@ _Generated 2026-07-30 17:32 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-dev](https://github.com/migtools/kopia/tree/oadp-dev) | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev) | [#33](https://github.com/migtools/oadp-vmdp/pull/33) | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-dev) | [1.25.0 (tc 1.25.8)](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | 33 | [2026-07-30](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/konflux.Dockerfile) |
 
 **filebrowser**
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
-- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
-- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
+- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
+- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :x: 4 direct deps downgraded vs upstream
 
 **oadp-vmdp**
-- :chart_with_downwards_trend: `github.com/studio-b12/gowebdav`: `v0.11.0` → `v0.12.0`
-- :chart_with_downwards_trend: `go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc`: `v1.42.0` → `v1.44.0`
-- :chart_with_downwards_trend: `github.com/dustinkirkland/golang-petname`: `v0.0.0-20191129215211-8e5a1ed0cff0` → `v0.0.0-20260215035315-f0c533e9ce9b`
-- :chart_with_downwards_trend: `github.com/klauspost/compress`: `v1.18.2` → `v1.18.6`
-- :chart_with_downwards_trend: `github.com/minio/minio-go/v7`: `v7.0.97` → `v7.2.0`
-- :chart_with_downwards_trend: `github.com/mocktools/go-smtp-mock/v2`: `v2.5.1` → `v2.5.4`
-- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/storage/azblob`: `v1.6.3` → `v1.7.0`
-- :chart_with_downwards_trend: `github.com/klauspost/reedsolomon`: `v1.12.6` → `v1.14.0`
-- :chart_with_downwards_trend: `github.com/prometheus/common`: `v0.67.4` → `v0.68.1`
-- :chart_with_downwards_trend: `golang.org/x/oauth2`: `v0.35.0` → `v0.36.0`
-- :chart_with_downwards_trend: `golang.org/x/term`: `v0.41.0` → `v0.43.0`
-- :chart_with_downwards_trend: `go.opentelemetry.io/otel`: `v1.42.0` → `v1.44.0`
-- :chart_with_downwards_trend: `google.golang.org/api`: `v0.256.0` → `v0.283.0`
-- :chart_with_downwards_trend: `cloud.google.com/go/storage`: `v1.57.2` → `v1.62.3`
-- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.49.0` → `v0.52.0`
-- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.42.0` → `v0.46.0`
-- :chart_with_downwards_trend: `github.com/hanwen/go-fuse/v2`: `v2.9.0` → `v2.10.1`
-- :chart_with_downwards_trend: `golang.org/x/mod`: `v0.33.0` → `v0.36.0`
-- :chart_with_downwards_trend: `go.uber.org/zap`: `v1.27.1` → `v1.28.0`
-- :chart_with_downwards_trend: `github.com/coreos/go-systemd/v22`: `v22.6.0` → `v22.7.0`
-- :chart_with_downwards_trend: `github.com/fatih/color`: `v1.18.0` → `v1.19.0`
 - :chart_with_downwards_trend: `github.com/mxk/go-vss`: `v1.2.0` → `v1.2.1`
-- :chart_with_downwards_trend: `github.com/zalando/go-keyring`: `v0.2.6` → `v0.2.8`
-- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.79.3` → `v1.81.1`
-- :chart_with_downwards_trend: `github.com/kopia/htmluibuild`: `v0.0.1-0.20251125011029-7f1c3f84f29d` → `v0.0.1-0.20260608231842-7bf9fcc0831d`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.35.0` → `v0.37.0`
-- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/azcore`: `v1.20.0` → `v1.22.0`
-- :chart_with_downwards_trend: `go.opentelemetry.io/otel/trace`: `v1.42.0` → `v1.44.0`
-- :chart_with_downwards_trend: `golang.org/x/net`: `v0.52.0` → `v0.55.0`
-- :chart_with_downwards_trend: `github.com/mattn/go-colorable`: `v0.1.14` → `v0.1.15`
-- :chart_with_downwards_trend: `go.opentelemetry.io/otel/sdk`: `v1.42.0` → `v1.44.0`
-- :chart_with_downwards_trend: `golang.org/x/exp`: `v0.0.0-20230522175609-2e198f4a06a1` → `v0.0.0-20260410095643-746e56fc9e2f`
+- :chart_with_downwards_trend: `go.opentelemetry.io/otel`: `v1.42.0` → `v1.44.0`
+- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.42.0` → `v0.46.0`
 - :chart_with_downwards_trend: `golang.org/x/sync`: `v0.20.0` → `v0.21.0`
+- :chart_with_downwards_trend: `golang.org/x/oauth2`: `v0.35.0` → `v0.36.0`
+- :chart_with_downwards_trend: `github.com/dustinkirkland/golang-petname`: `v0.0.0-20191129215211-8e5a1ed0cff0` → `v0.0.0-20260215035315-f0c533e9ce9b`
+- :chart_with_downwards_trend: `github.com/fatih/color`: `v1.18.0` → `v1.19.0`
+- :chart_with_downwards_trend: `go.opentelemetry.io/otel/trace`: `v1.42.0` → `v1.44.0`
+- :chart_with_downwards_trend: `google.golang.org/api`: `v0.256.0` → `v0.283.0`
+- :chart_with_downwards_trend: `github.com/minio/minio-go/v7`: `v7.0.97` → `v7.2.0`
+- :chart_with_downwards_trend: `github.com/prometheus/common`: `v0.67.4` → `v0.68.1`
+- :chart_with_downwards_trend: `golang.org/x/net`: `v0.52.0` → `v0.55.0`
+- :chart_with_downwards_trend: `github.com/klauspost/compress`: `v1.18.2` → `v1.18.6`
+- :chart_with_downwards_trend: `github.com/coreos/go-systemd/v22`: `v22.6.0` → `v22.7.0`
+- :chart_with_downwards_trend: `cloud.google.com/go/storage`: `v1.57.2` → `v1.62.3`
+- :chart_with_downwards_trend: `github.com/mocktools/go-smtp-mock/v2`: `v2.5.1` → `v2.5.4`
+- :chart_with_downwards_trend: `github.com/zalando/go-keyring`: `v0.2.6` → `v0.2.8`
+- :chart_with_downwards_trend: `github.com/hanwen/go-fuse/v2`: `v2.9.0` → `v2.10.1`
+- :chart_with_downwards_trend: `go.opentelemetry.io/otel/sdk`: `v1.42.0` → `v1.44.0`
+- :chart_with_downwards_trend: `go.uber.org/zap`: `v1.27.1` → `v1.28.0`
+- :chart_with_downwards_trend: `golang.org/x/mod`: `v0.33.0` → `v0.36.0`
+- :chart_with_downwards_trend: `golang.org/x/term`: `v0.41.0` → `v0.43.0`
+- :chart_with_downwards_trend: `github.com/mattn/go-colorable`: `v0.1.14` → `v0.1.15`
+- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/storage/azblob`: `v1.6.3` → `v1.7.0`
+- :chart_with_downwards_trend: `github.com/studio-b12/gowebdav`: `v0.11.0` → `v0.12.0`
+- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/azcore`: `v1.20.0` → `v1.22.0`
+- :chart_with_downwards_trend: `github.com/kopia/htmluibuild`: `v0.0.1-0.20251125011029-7f1c3f84f29d` → `v0.0.1-0.20260608231842-7bf9fcc0831d`
+- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.49.0` → `v0.52.0`
+- :chart_with_downwards_trend: `golang.org/x/exp`: `v0.0.0-20230522175609-2e198f4a06a1` → `v0.0.0-20260410095643-746e56fc9e2f`
+- :chart_with_downwards_trend: `go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc`: `v1.42.0` → `v1.44.0`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.35.0` → `v0.37.0`
+- :chart_with_downwards_trend: `github.com/klauspost/reedsolomon`: `v1.12.6` → `v1.14.0`
+- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.79.3` → `v1.81.1`
 - :x: 33 direct deps downgraded vs upstream
 
 ## :construction: Wave 2 — Velero Integration (0/1)
@@ -1247,11 +1247,17 @@ _Generated 2026-07-30 17:32 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | [#95](https://github.com/migtools/oadp-vm-file-restore/pull/95) | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-07-30](https://quay.io/repository/konveyor/oadp-vmfr-access-sshd?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `5e9c79ae4b09` → `d36061d1d66c`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `5e9c79ae4b09` → `e87668ed63b1`
   - [`a604ddf906e8`](https://github.com/openshift/oadp-operator/commit/a604ddf906e858a65603d9072194fe96df8ca11f) Add e2e test for ImageStream backup with stale cross-namespace tag reference
   - [`59be444102a9`](https://github.com/openshift/oadp-operator/commit/59be444102a94ef955e188a6284978b8a1f7eaf6) Merge pull request #2313 from kaovilai/e2e-ovp-443-imagestream-stale-tag
+  - [`2a24a6751599`](https://github.com/openshift/oadp-operator/commit/2a24a6751599e36f1f197c5649a110a4dbd1fe4d) docs: update config examples to use kopia uploader and fix errors
+  - [`741ccb13f40e`](https://github.com/openshift/oadp-operator/commit/741ccb13f40e5124b06e89539cd9798753683e89) docs: move obsolete designs to docs/design/obsolete/ and update design docs
   - [`fca479d811ba`](https://github.com/openshift/oadp-operator/commit/fca479d811ba7feb20e3184292498bd25fe63c97) docs: add deprecation and context headers to blog posts
+  - [`d56d3d7a2aa6`](https://github.com/openshift/oadp-operator/commit/d56d3d7a2aa6af2ca8da5704980f39a5df23542e) docs: remove obsolete documentation files
   - [`d36061d1d66c`](https://github.com/openshift/oadp-operator/commit/d36061d1d66c39d91bad3deb5373a99d11a6379d) Merge pull request #2333 from redhat-chai-bot/docs/fix-blogs
+  - [`03e61dd06e52`](https://github.com/openshift/oadp-operator/commit/03e61dd06e52748fef2b5566a937d03ed99ec83f) Merge pull request #2332 from redhat-chai-bot/docs/fix-design
+  - [`817e6f7141bf`](https://github.com/openshift/oadp-operator/commit/817e6f7141bf40c83df741477f4909a2e9471f17) Merge pull request #2335 from redhat-chai-bot/docs/fix-config
+  - [`e87668ed63b1`](https://github.com/openshift/oadp-operator/commit/e87668ed63b12281036ce01b44c4dc6f40b68d98) Merge pull request #2336 from redhat-chai-bot/docs/remove-obsolete
 - :x: no ci-operator config for branch oadp-dev in openshift/release
 
 **kubevirt-datamover-controller**
@@ -1647,7 +1653,7 @@ _Generated 2026-07-30 17:32 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`a0412354d2c0`](https://github.com/migtools/oadp-non-admin/commit/a0412354d2c0af4a30857378cf0440c69b229676) Merge pull request #368 from Joeavaikath/fix-vgs-label-key-test-oadp-dev
   - [`006d24c0b2ca`](https://github.com/migtools/oadp-non-admin/commit/006d24c0b2cac93e480bf8af537899a6c45f0245) UPSTREAM: <drop>: Updating go modules
   - [`6c46410835a6`](https://github.com/migtools/oadp-non-admin/commit/6c46410835a60bc15e2aef1a3e7156608874e574) Merge pull request #367 from oadp-rebasebot/rebase-bot-oadp-dev
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d68148204751` → `d36061d1d66c`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d68148204751` → `e87668ed63b1`
   - [`cd16e0345c2b`](https://github.com/openshift/oadp-operator/commit/cd16e0345c2b99aa5e08dcd89c1f510e23421507) Add e2e backup and restore test suite for oadp-cli (#1835)
   - [`c354db6988a9`](https://github.com/openshift/oadp-operator/commit/c354db6988a927a7d4c055ab6688351d1a3aab38) Update master to oadp-dev references (#1765)
   - [`c61fc92159e6`](https://github.com/openshift/oadp-operator/commit/c61fc92159e6cc51160ddfe0c7a1664b27cce751) Upgrade operator-sdk from v1.34.2 to v1.35.0 (#1804)
@@ -1857,8 +1863,14 @@ _Generated 2026-07-30 17:32 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`a604ddf906e8`](https://github.com/openshift/oadp-operator/commit/a604ddf906e858a65603d9072194fe96df8ca11f) Add e2e test for ImageStream backup with stale cross-namespace tag reference
   - [`5e9c79ae4b09`](https://github.com/openshift/oadp-operator/commit/5e9c79ae4b09dc9796a095ed0a3be327c992469b) Merge pull request #2319 from NicholasYancey/add-startup-probe-dev
   - [`59be444102a9`](https://github.com/openshift/oadp-operator/commit/59be444102a94ef955e188a6284978b8a1f7eaf6) Merge pull request #2313 from kaovilai/e2e-ovp-443-imagestream-stale-tag
+  - [`2a24a6751599`](https://github.com/openshift/oadp-operator/commit/2a24a6751599e36f1f197c5649a110a4dbd1fe4d) docs: update config examples to use kopia uploader and fix errors
+  - [`741ccb13f40e`](https://github.com/openshift/oadp-operator/commit/741ccb13f40e5124b06e89539cd9798753683e89) docs: move obsolete designs to docs/design/obsolete/ and update design docs
   - [`fca479d811ba`](https://github.com/openshift/oadp-operator/commit/fca479d811ba7feb20e3184292498bd25fe63c97) docs: add deprecation and context headers to blog posts
+  - [`d56d3d7a2aa6`](https://github.com/openshift/oadp-operator/commit/d56d3d7a2aa6af2ca8da5704980f39a5df23542e) docs: remove obsolete documentation files
   - [`d36061d1d66c`](https://github.com/openshift/oadp-operator/commit/d36061d1d66c39d91bad3deb5373a99d11a6379d) Merge pull request #2333 from redhat-chai-bot/docs/fix-blogs
+  - [`03e61dd06e52`](https://github.com/openshift/oadp-operator/commit/03e61dd06e52748fef2b5566a937d03ed99ec83f) Merge pull request #2332 from redhat-chai-bot/docs/fix-design
+  - [`817e6f7141bf`](https://github.com/openshift/oadp-operator/commit/817e6f7141bf40c83df741477f4909a2e9471f17) Merge pull request #2335 from redhat-chai-bot/docs/fix-config
+  - [`e87668ed63b1`](https://github.com/openshift/oadp-operator/commit/e87668ed63b12281036ce01b44c4dc6f40b68d98) Merge pull request #2336 from redhat-chai-bot/docs/remove-obsolete
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `584cf1148a74` → `37c17dda0586`
   - [`1e1ce4d2215a`](https://github.com/openshift/velero/commit/1e1ce4d2215a826c375c50ce444c27f2dd0607ff) bump up kopia 0.23.1 (#9923)
   - [`6a8ba4af5c03`](https://github.com/openshift/velero/commit/6a8ba4af5c03713235f577797f38d29f4f1ac509) support fsType for data mover
@@ -2110,8 +2122,6 @@ _Generated 2026-07-30 17:32 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`af7a56731c20`](https://github.com/openshift/velero/commit/af7a56731c20dae68aeb8187f83be152ccbe905a) UPSTREAM: <drop>: Updating go modules
   - [`9fd82631ce8e`](https://github.com/openshift/velero/commit/9fd82631ce8e33ee23bd584bb584cb7e6fc2c6cd) UPSTREAM: <drop>: update restic @ 21e781dec (branch oadp-dev)
   - [`37c17dda0586`](https://github.com/openshift/velero/commit/37c17dda0586779d0e6f3f27c46d6baae18f66c3) Merge pull request #554 from oadp-rebasebot/rebase-bot-oadp-dev
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `56ba9c6f9c7f` → ``
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-dev): `35c7b5331189` → ``
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-dev): `20bfabbfc7a0` → `81dddf4e925a`
   - [`36608d28a553`](https://github.com/migtools/kopia/commit/36608d28a553aff71792e57f9355b7bf1f2e425e) build(deps): bump the common-golang-dependencies group with 7 updates (#4970)
   - [`7114e991c6a3`](https://github.com/migtools/kopia/commit/7114e991c6a3b59294a60ece8e0ab073b9d490e3) feat(general): add stats to maintenance run - SnapshotGC (#4964)
@@ -2363,6 +2373,8 @@ _Generated 2026-07-30 17:32 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`b7c209e93672`](https://github.com/migtools/kopia/commit/b7c209e936723d8702fbb270d8c2c918de9efd7c) UPSTREAM: <drop>: reconcile go.mod versions with upstream
   - [`c2f469569c22`](https://github.com/migtools/kopia/commit/c2f469569c226aa461bcf915654265dd71ef43d6) UPSTREAM: <drop>: Updating go modules
   - [`81dddf4e925a`](https://github.com/migtools/kopia/commit/81dddf4e925a62b47bf6b2278b1330b911fbc159) Merge pull request #43 from oadp-rebasebot/rebase-bot-oadp-dev
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `56ba9c6f9c7f` → ``
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-dev): `35c7b5331189` → ``
 - :warning: could not resolve 2 internal dep(s)
 
 **oadp-cli**
@@ -2389,7 +2401,7 @@ _Generated 2026-07-30 17:32 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`a0412354d2c0`](https://github.com/migtools/oadp-non-admin/commit/a0412354d2c0af4a30857378cf0440c69b229676) Merge pull request #368 from Joeavaikath/fix-vgs-label-key-test-oadp-dev
   - [`006d24c0b2ca`](https://github.com/migtools/oadp-non-admin/commit/006d24c0b2cac93e480bf8af537899a6c45f0245) UPSTREAM: <drop>: Updating go modules
   - [`6c46410835a6`](https://github.com/migtools/oadp-non-admin/commit/6c46410835a60bc15e2aef1a3e7156608874e574) Merge pull request #367 from oadp-rebasebot/rebase-bot-oadp-dev
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `f2f8c5ed3c61` → `d36061d1d66c`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `f2f8c5ed3c61` → `e87668ed63b1`
   - [`0bffba7085f2`](https://github.com/openshift/oadp-operator/commit/0bffba7085f24c4f86991129c9a9d78e5898ede3) Align DPA defaultVolumesToFsBackup with Velero backup spec
   - [`3719b241aa47`](https://github.com/openshift/oadp-operator/commit/3719b241aa474b852f785140bf286ad43bbd1bf8) Require region in BSL validation when s3Url is set
   - [`2075a9c05ce6`](https://github.com/openshift/oadp-operator/commit/2075a9c05ce6996532143ea64ba1013712411a1a) Update non-admin CRDs to include ReadyToStart backup phase
@@ -2498,8 +2510,14 @@ _Generated 2026-07-30 17:32 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`a604ddf906e8`](https://github.com/openshift/oadp-operator/commit/a604ddf906e858a65603d9072194fe96df8ca11f) Add e2e test for ImageStream backup with stale cross-namespace tag reference
   - [`5e9c79ae4b09`](https://github.com/openshift/oadp-operator/commit/5e9c79ae4b09dc9796a095ed0a3be327c992469b) Merge pull request #2319 from NicholasYancey/add-startup-probe-dev
   - [`59be444102a9`](https://github.com/openshift/oadp-operator/commit/59be444102a94ef955e188a6284978b8a1f7eaf6) Merge pull request #2313 from kaovilai/e2e-ovp-443-imagestream-stale-tag
+  - [`2a24a6751599`](https://github.com/openshift/oadp-operator/commit/2a24a6751599e36f1f197c5649a110a4dbd1fe4d) docs: update config examples to use kopia uploader and fix errors
+  - [`741ccb13f40e`](https://github.com/openshift/oadp-operator/commit/741ccb13f40e5124b06e89539cd9798753683e89) docs: move obsolete designs to docs/design/obsolete/ and update design docs
   - [`fca479d811ba`](https://github.com/openshift/oadp-operator/commit/fca479d811ba7feb20e3184292498bd25fe63c97) docs: add deprecation and context headers to blog posts
+  - [`d56d3d7a2aa6`](https://github.com/openshift/oadp-operator/commit/d56d3d7a2aa6af2ca8da5704980f39a5df23542e) docs: remove obsolete documentation files
   - [`d36061d1d66c`](https://github.com/openshift/oadp-operator/commit/d36061d1d66c39d91bad3deb5373a99d11a6379d) Merge pull request #2333 from redhat-chai-bot/docs/fix-blogs
+  - [`03e61dd06e52`](https://github.com/openshift/oadp-operator/commit/03e61dd06e52748fef2b5566a937d03ed99ec83f) Merge pull request #2332 from redhat-chai-bot/docs/fix-design
+  - [`817e6f7141bf`](https://github.com/openshift/oadp-operator/commit/817e6f7141bf40c83df741477f4909a2e9471f17) Merge pull request #2335 from redhat-chai-bot/docs/fix-config
+  - [`e87668ed63b1`](https://github.com/openshift/oadp-operator/commit/e87668ed63b12281036ce01b44c4dc6f40b68d98) Merge pull request #2336 from redhat-chai-bot/docs/remove-obsolete
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `5ef912f438f6` → `37c17dda0586`
   - [`1e1ce4d2215a`](https://github.com/openshift/velero/commit/1e1ce4d2215a826c375c50ce444c27f2dd0607ff) bump up kopia 0.23.1 (#9923)
   - [`6a8ba4af5c03`](https://github.com/openshift/velero/commit/6a8ba4af5c03713235f577797f38d29f4f1ac509) support fsType for data mover
