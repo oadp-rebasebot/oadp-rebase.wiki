@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-05 14:49 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/19 repos ready (21%)** | 17 errors | 1 warnings
 
@@ -18,10 +18,10 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-dev](https://github.com/migtools/kopia/tree/oadp-dev) | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-dev) | [1.25.8](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | ✅ | [2026-08-05](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/konflux.Dockerfile) |
 
 **filebrowser**
-- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
-- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
-- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
+- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
+- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
+- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :x: 4 direct deps downgraded vs upstream
 
 ## :construction: Wave 2 — Velero Integration (0/1)
@@ -51,10 +51,7 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [main](https://github.com/velero-io/velero-plugin-for-gcp/tree/main) | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-gcp/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-gcp) | 0/1 | ✅ | [2026-08-05](https://quay.io/repository/konveyor/velero-plugin-for-gcp?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-dev/konflux.Dockerfile) |
 
 **kubevirt-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/main): `c1eb1d016cd2` → `dad0b5522325`
-  - [`3fa00c679c46`](https://github.com/openshift/velero/commit/3fa00c679c4640d51efd92d108495c13dcfde5e6) Merge pull request #9908 from adam-jian-zhang/cache-ns-filter-lookup
-  - [`8a31544a64de`](https://github.com/openshift/velero/commit/8a31544a64de5d74b4f18e094d90410e95142671) Design for global volume policies
-  - [`55eb5f282030`](https://github.com/openshift/velero/commit/55eb5f282030963c64413a1e3b57d076291dd87b) Clone pv on rebind (#9913)
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/main): `c1eb1d016cd2` → `2091b09b93bb`
   - [`1e1ce4d2215a`](https://github.com/openshift/velero/commit/1e1ce4d2215a826c375c50ce444c27f2dd0607ff) bump up kopia 0.23.1 (#9923)
   - [`6a8ba4af5c03`](https://github.com/openshift/velero/commit/6a8ba4af5c03713235f577797f38d29f4f1ac509) support fsType for data mover
   - [`faf24ae9c160`](https://github.com/openshift/velero/commit/faf24ae9c1602ac6f4c7f7de4ae087d30c803c08) Merge pull request #9901 from reasonerjt/bak-vol-policy-design
@@ -74,6 +71,8 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`20a0def15d7c`](https://github.com/openshift/velero/commit/20a0def15d7c5bc0d335641a0c8d1e0ba1a109ee) add wait restorePV detach to same mode route
   - [`eb0aa625cebe`](https://github.com/openshift/velero/commit/eb0aa625cebefe61c1cd9c04938e86c40d328fca) use restorePV to cover retained and non-retained case
   - [`04ef90dfb7be`](https://github.com/openshift/velero/commit/04ef90dfb7be6c700fb37538dacb3cca3a1e2879) recall the way to rebind volume with restorePV
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`dd5db4e86345`](https://github.com/openshift/velero/commit/dd5db4e86345d48a964f6d7ec704842c715f72f1) restore filter enhancement (#9924)
   - [`960a20f12cfd`](https://github.com/openshift/velero/commit/960a20f12cfd6e41955a93385acd7197653818f7) Merge pull request #9932 from Lyndon-Li/pv-rebind-test-2
   - [`9a615430ed3e`](https://github.com/openshift/velero/commit/9a615430ed3e7ecf4a66e0f8b3d9f31f61fbc0da) recall the way to rebind volume with restorePV
@@ -302,11 +301,14 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`37c17dda0586`](https://github.com/openshift/velero/commit/37c17dda0586779d0e6f3f27c46d6baae18f66c3) Merge pull request #554 from oadp-rebasebot/rebase-bot-oadp-dev
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 
 **hypershift-oadp-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/main): `e2178e7e7c29` → `dad0b5522325`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/main): `e2178e7e7c29` → `2091b09b93bb`
   - [`302bfbaaac98`](https://github.com/openshift/velero/commit/302bfbaaac98fd889aefbabe0573946fe2b10b44) Add design for server default restore resource modifier
   - [`89dc9b06b26b`](https://github.com/openshift/velero/commit/89dc9b06b26b9bb62e703963c2d9177ddff98f4a) Add changelog for PR #9921
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`3deb7d14042e`](https://github.com/openshift/velero/commit/3deb7d14042eaf7ad88c48e2d5eebd1d257a4370) Address review comments on design doc
   - [`e593ba73f98c`](https://github.com/openshift/velero/commit/e593ba73f98cbea9ffa679bb2a880300709ddc9a) Fix PodVolumeBackup metadata loss on fs-backup timeout (#9995)
   - [`61043244360b`](https://github.com/openshift/velero/commit/61043244360baba35fb4b466d2bf71aef34e5a77) Skip upstream-only workflows on forks
@@ -404,12 +406,10 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`37c17dda0586`](https://github.com/openshift/velero/commit/37c17dda0586779d0e6f3f27c46d6baae18f66c3) Merge pull request #554 from oadp-rebasebot/rebase-bot-oadp-dev
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 
 **oadp-operator**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `5cf28471570d` → `dad0b5522325`
-  - [`faf24ae9c160`](https://github.com/openshift/velero/commit/faf24ae9c1602ac6f4c7f7de4ae087d30c803c08) Merge pull request #9901 from reasonerjt/bak-vol-policy-design
-  - [`483becaa7b76`](https://github.com/openshift/velero/commit/483becaa7b761e4f137243f0ab21e1181da91152) Add CONTAINER_TOOL variable to Makefile for podman support (#9904)
-  - [`2826b98190ec`](https://github.com/openshift/velero/commit/2826b98190ec16cf7bfc7e153bb61e8dff23644b) Fix restore finalization overwriting dynamically provisioned PV labels (#9903)
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `5cf28471570d` → `2091b09b93bb`
   - [`6b9fd2f51f44`](https://github.com/openshift/velero/commit/6b9fd2f51f4465ca110ee1ec07a3df384f165504) Merge branch 'main' into data-mover-support-fs-type
   - [`4f2204847267`](https://github.com/openshift/velero/commit/4f2204847267d66a26a53a352919c056fc5d24fa) support fsType for data mover
   - [`87544593811b`](https://github.com/openshift/velero/commit/87544593811b5e0ecb668ae3fa7620c3ba60b93d) Merge pull request #9930 from Lyndon-Li/data-mover-support-fs-type
@@ -424,6 +424,8 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`20a0def15d7c`](https://github.com/openshift/velero/commit/20a0def15d7c5bc0d335641a0c8d1e0ba1a109ee) add wait restorePV detach to same mode route
   - [`eb0aa625cebe`](https://github.com/openshift/velero/commit/eb0aa625cebefe61c1cd9c04938e86c40d328fca) use restorePV to cover retained and non-retained case
   - [`04ef90dfb7be`](https://github.com/openshift/velero/commit/04ef90dfb7be6c700fb37538dacb3cca3a1e2879) recall the way to rebind volume with restorePV
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`dd5db4e86345`](https://github.com/openshift/velero/commit/dd5db4e86345d48a964f6d7ec704842c715f72f1) restore filter enhancement (#9924)
   - [`960a20f12cfd`](https://github.com/openshift/velero/commit/960a20f12cfd6e41955a93385acd7197653818f7) Merge pull request #9932 from Lyndon-Li/pv-rebind-test-2
   - [`9a615430ed3e`](https://github.com/openshift/velero/commit/9a615430ed3e7ecf4a66e0f8b3d9f31f61fbc0da) recall the way to rebind volume with restorePV
@@ -657,6 +659,7 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`37c17dda0586`](https://github.com/openshift/velero/commit/37c17dda0586779d0e6f3f27c46d6baae18f66c3) Merge pull request #554 from oadp-rebasebot/rebase-bot-oadp-dev
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-dev): `b68c22afd36d` → `8961a5c645c9`
   - [`db82e4571679`](https://github.com/migtools/kopia/commit/db82e45716790e945f598c95b399a70c047a0c1b) deps(build): upgrade Go to 1.25.5 (#5059)
   - [`f36079b69ea6`](https://github.com/migtools/kopia/commit/f36079b69ea68ec166114ca59647abb1462735ac) build(deps): bump the common-golang-dependencies group with 10 updates (#5067)
@@ -856,9 +859,11 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`8961a5c645c9`](https://github.com/migtools/kopia/commit/8961a5c645c9978ebfcc47b7d363de697a59966c) Merge pull request #45 from redhat-chai-bot/remove-inactive-owners-kopia
 
 **velero-plugin-for-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `e2178e7e7c29` → `dad0b5522325`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `e2178e7e7c29` → `2091b09b93bb`
   - [`302bfbaaac98`](https://github.com/openshift/velero/commit/302bfbaaac98fd889aefbabe0573946fe2b10b44) Add design for server default restore resource modifier
   - [`89dc9b06b26b`](https://github.com/openshift/velero/commit/89dc9b06b26b9bb62e703963c2d9177ddff98f4a) Add changelog for PR #9921
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`3deb7d14042e`](https://github.com/openshift/velero/commit/3deb7d14042eaf7ad88c48e2d5eebd1d257a4370) Address review comments on design doc
   - [`e593ba73f98c`](https://github.com/openshift/velero/commit/e593ba73f98cbea9ffa679bb2a880300709ddc9a) Fix PodVolumeBackup metadata loss on fs-backup timeout (#9995)
   - [`61043244360b`](https://github.com/openshift/velero/commit/61043244360baba35fb4b466d2bf71aef34e5a77) Skip upstream-only workflows on forks
@@ -956,12 +961,10 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`37c17dda0586`](https://github.com/openshift/velero/commit/37c17dda0586779d0e6f3f27c46d6baae18f66c3) Merge pull request #554 from oadp-rebasebot/rebase-bot-oadp-dev
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 
 **velero-plugin-for-legacy-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `5cf28471570d` → `dad0b5522325`
-  - [`faf24ae9c160`](https://github.com/openshift/velero/commit/faf24ae9c1602ac6f4c7f7de4ae087d30c803c08) Merge pull request #9901 from reasonerjt/bak-vol-policy-design
-  - [`483becaa7b76`](https://github.com/openshift/velero/commit/483becaa7b761e4f137243f0ab21e1181da91152) Add CONTAINER_TOOL variable to Makefile for podman support (#9904)
-  - [`2826b98190ec`](https://github.com/openshift/velero/commit/2826b98190ec16cf7bfc7e153bb61e8dff23644b) Fix restore finalization overwriting dynamically provisioned PV labels (#9903)
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `5cf28471570d` → `2091b09b93bb`
   - [`6b9fd2f51f44`](https://github.com/openshift/velero/commit/6b9fd2f51f4465ca110ee1ec07a3df384f165504) Merge branch 'main' into data-mover-support-fs-type
   - [`4f2204847267`](https://github.com/openshift/velero/commit/4f2204847267d66a26a53a352919c056fc5d24fa) support fsType for data mover
   - [`87544593811b`](https://github.com/openshift/velero/commit/87544593811b5e0ecb668ae3fa7620c3ba60b93d) Merge pull request #9930 from Lyndon-Li/data-mover-support-fs-type
@@ -976,6 +979,8 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`20a0def15d7c`](https://github.com/openshift/velero/commit/20a0def15d7c5bc0d335641a0c8d1e0ba1a109ee) add wait restorePV detach to same mode route
   - [`eb0aa625cebe`](https://github.com/openshift/velero/commit/eb0aa625cebefe61c1cd9c04938e86c40d328fca) use restorePV to cover retained and non-retained case
   - [`04ef90dfb7be`](https://github.com/openshift/velero/commit/04ef90dfb7be6c700fb37538dacb3cca3a1e2879) recall the way to rebind volume with restorePV
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`dd5db4e86345`](https://github.com/openshift/velero/commit/dd5db4e86345d48a964f6d7ec704842c715f72f1) restore filter enhancement (#9924)
   - [`960a20f12cfd`](https://github.com/openshift/velero/commit/960a20f12cfd6e41955a93385acd7197653818f7) Merge pull request #9932 from Lyndon-Li/pv-rebind-test-2
   - [`9a615430ed3e`](https://github.com/openshift/velero/commit/9a615430ed3e7ecf4a66e0f8b3d9f31f61fbc0da) recall the way to rebind volume with restorePV
@@ -1209,16 +1214,23 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`37c17dda0586`](https://github.com/openshift/velero/commit/37c17dda0586779d0e6f3f27c46d6baae18f66c3) Merge pull request #554 from oadp-rebasebot/rebase-bot-oadp-dev
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 
 **velero-plugin-for-microsoft-azure**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `37c17dda0586` → `dad0b5522325`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `37c17dda0586` → `2091b09b93bb`
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 
 **velero-plugin-for-gcp**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `37c17dda0586` → `dad0b5522325`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `37c17dda0586` → `2091b09b93bb`
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 
 ## :construction: Wave 4 — Downstream Controllers (0/4)
 
@@ -1227,10 +1239,10 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-non-admin/blob/oadp-dev/go.mod) | ❌ | 0/2 | — | [2026-08-05](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-dev/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/1 | — | [2026-08-05](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-dev/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-dev) | [#147](https://github.com/migtools/kubevirt-datamover-controller/pull/147) | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-08-05](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | — |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-08-05](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-08-05](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `5e9c79ae4b09` → `1c4c34228f6f`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `5e9c79ae4b09` → `5b6f63705539`
   - [`a604ddf906e8`](https://github.com/openshift/oadp-operator/commit/a604ddf906e858a65603d9072194fe96df8ca11f) Add e2e test for ImageStream backup with stale cross-namespace tag reference
   - [`59be444102a9`](https://github.com/openshift/oadp-operator/commit/59be444102a94ef955e188a6284978b8a1f7eaf6) Merge pull request #2313 from kaovilai/e2e-ovp-443-imagestream-stale-tag
   - [`f63fc5915671`](https://github.com/openshift/oadp-operator/commit/f63fc5915671bd97bdc233aa2d6c9c158c03fd61) docs: fix broken links in README.md and update PARTNERS.md
@@ -1260,21 +1272,31 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`139b2ef4369a`](https://github.com/openshift/oadp-operator/commit/139b2ef4369adf43e7b68c0df58daa88e13de839) fix: use MergeFrom patch for DPA status update to avoid conflicts
   - [`0992b554e93c`](https://github.com/openshift/oadp-operator/commit/0992b554e93cd814b1f9ebce33311b48f28ebbe7) fix: correct comment on why MergeFrom patch avoids status conflicts
   - [`65aba4d162a5`](https://github.com/openshift/oadp-operator/commit/65aba4d162a554691d99db1c84ff8b3a14830a97) Merge pull request #2352 from kaovilai/wt/oadp-dev-20260804
+  - [`0aa7038e0fd9`](https://github.com/openshift/oadp-operator/commit/0aa7038e0fd965f206c0358050a298b04982ab51) feat: use velero SA and add bound-sa-token volume for KDM controller
   - [`1c4c34228f6f`](https://github.com/openshift/oadp-operator/commit/1c4c34228f6feaeeb4405bce18287027b59a85b5) Merge pull request #2353 from kaovilai/issue-2236-dpa-reconcile-race
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `37c17dda0586` → `dad0b5522325`
+  - [`5b6f63705539`](https://github.com/openshift/oadp-operator/commit/5b6f637055393fc2e555bcc3fcbb88d3701da57a) Merge pull request #2349 from shubham-pampattiwar/feat/kdm-sts-bound-sa-token
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `37c17dda0586` → `2091b09b93bb`
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 - :x: no ci-operator config for branch oadp-dev in openshift/release
 
 **openshift-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `37c17dda0586` → `dad0b5522325`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `37c17dda0586` → `2091b09b93bb`
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 
 **kubevirt-datamover-controller**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `e2178e7e7c29` → `dad0b5522325`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `e2178e7e7c29` → `2091b09b93bb`
   - [`302bfbaaac98`](https://github.com/openshift/velero/commit/302bfbaaac98fd889aefbabe0573946fe2b10b44) Add design for server default restore resource modifier
   - [`89dc9b06b26b`](https://github.com/openshift/velero/commit/89dc9b06b26b9bb62e703963c2d9177ddff98f4a) Add changelog for PR #9921
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`3deb7d14042e`](https://github.com/openshift/velero/commit/3deb7d14042eaf7ad88c48e2d5eebd1d257a4370) Address review comments on design doc
   - [`e593ba73f98c`](https://github.com/openshift/velero/commit/e593ba73f98cbea9ffa679bb2a880300709ddc9a) Fix PodVolumeBackup metadata loss on fs-backup timeout (#9995)
   - [`61043244360b`](https://github.com/openshift/velero/commit/61043244360baba35fb4b466d2bf71aef34e5a77) Skip upstream-only workflows on forks
@@ -1372,11 +1394,15 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`37c17dda0586`](https://github.com/openshift/velero/commit/37c17dda0586779d0e6f3f27c46d6baae18f66c3) Merge pull request #554 from oadp-rebasebot/rebase-bot-oadp-dev
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 
 **oadp-vm-file-restore**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `37c17dda0586` → `dad0b5522325`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `37c17dda0586` → `2091b09b93bb`
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 
 <a id="images-oadp-vm-file-restore"></a>
 - :white_check_mark: [oadp-vm-file-restore](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags): `:latest` (2026-08-05)
@@ -1422,7 +1448,7 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`84a3ae37f80d`](https://github.com/migtools/oadp-non-admin/commit/84a3ae37f80de724c0cdb8ddfe9dcbf6465cf98f) Merge pull request #369 from redhat-chai-bot/remove-inactive-owners
   - [`3ab918b560d6`](https://github.com/migtools/oadp-non-admin/commit/3ab918b560d6cc52d2339440e6a40c343413c23e) ⬆ Bump hadolint/hadolint-action from 3.1.0 to 3.4.0
   - [`6f2798f88e67`](https://github.com/migtools/oadp-non-admin/commit/6f2798f88e6745bdcbb6d416ec8ecb19f1e3c572) Merge pull request #372 from migtools/dependabot/github_actions/hadolint/hadolint-action-3.4.0
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d68148204751` → `1c4c34228f6f`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d68148204751` → `5b6f63705539`
   - [`cd16e0345c2b`](https://github.com/openshift/oadp-operator/commit/cd16e0345c2b99aa5e08dcd89c1f510e23421507) Add e2e backup and restore test suite for oadp-cli (#1835)
   - [`c354db6988a9`](https://github.com/openshift/oadp-operator/commit/c354db6988a927a7d4c055ab6688351d1a3aab38) Update master to oadp-dev references (#1765)
   - [`c61fc92159e6`](https://github.com/openshift/oadp-operator/commit/c61fc92159e6cc51160ddfe0c7a1664b27cce751) Upgrade operator-sdk from v1.34.2 to v1.35.0 (#1804)
@@ -1659,11 +1685,10 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`139b2ef4369a`](https://github.com/openshift/oadp-operator/commit/139b2ef4369adf43e7b68c0df58daa88e13de839) fix: use MergeFrom patch for DPA status update to avoid conflicts
   - [`0992b554e93c`](https://github.com/openshift/oadp-operator/commit/0992b554e93cd814b1f9ebce33311b48f28ebbe7) fix: correct comment on why MergeFrom patch avoids status conflicts
   - [`65aba4d162a5`](https://github.com/openshift/oadp-operator/commit/65aba4d162a554691d99db1c84ff8b3a14830a97) Merge pull request #2352 from kaovilai/wt/oadp-dev-20260804
+  - [`0aa7038e0fd9`](https://github.com/openshift/oadp-operator/commit/0aa7038e0fd965f206c0358050a298b04982ab51) feat: use velero SA and add bound-sa-token volume for KDM controller
   - [`1c4c34228f6f`](https://github.com/openshift/oadp-operator/commit/1c4c34228f6feaeeb4405bce18287027b59a85b5) Merge pull request #2353 from kaovilai/issue-2236-dpa-reconcile-race
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `584cf1148a74` → `dad0b5522325`
-  - [`faf24ae9c160`](https://github.com/openshift/velero/commit/faf24ae9c1602ac6f4c7f7de4ae087d30c803c08) Merge pull request #9901 from reasonerjt/bak-vol-policy-design
-  - [`483becaa7b76`](https://github.com/openshift/velero/commit/483becaa7b761e4f137243f0ab21e1181da91152) Add CONTAINER_TOOL variable to Makefile for podman support (#9904)
-  - [`2826b98190ec`](https://github.com/openshift/velero/commit/2826b98190ec16cf7bfc7e153bb61e8dff23644b) Fix restore finalization overwriting dynamically provisioned PV labels (#9903)
+  - [`5b6f63705539`](https://github.com/openshift/oadp-operator/commit/5b6f637055393fc2e555bcc3fcbb88d3701da57a) Merge pull request #2349 from shubham-pampattiwar/feat/kdm-sts-bound-sa-token
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `584cf1148a74` → `2091b09b93bb`
   - [`6b9fd2f51f44`](https://github.com/openshift/velero/commit/6b9fd2f51f4465ca110ee1ec07a3df384f165504) Merge branch 'main' into data-mover-support-fs-type
   - [`4f2204847267`](https://github.com/openshift/velero/commit/4f2204847267d66a26a53a352919c056fc5d24fa) support fsType for data mover
   - [`87544593811b`](https://github.com/openshift/velero/commit/87544593811b5e0ecb668ae3fa7620c3ba60b93d) Merge pull request #9930 from Lyndon-Li/data-mover-support-fs-type
@@ -1678,6 +1703,8 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`20a0def15d7c`](https://github.com/openshift/velero/commit/20a0def15d7c5bc0d335641a0c8d1e0ba1a109ee) add wait restorePV detach to same mode route
   - [`eb0aa625cebe`](https://github.com/openshift/velero/commit/eb0aa625cebefe61c1cd9c04938e86c40d328fca) use restorePV to cover retained and non-retained case
   - [`04ef90dfb7be`](https://github.com/openshift/velero/commit/04ef90dfb7be6c700fb37538dacb3cca3a1e2879) recall the way to rebind volume with restorePV
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`dd5db4e86345`](https://github.com/openshift/velero/commit/dd5db4e86345d48a964f6d7ec704842c715f72f1) restore filter enhancement (#9924)
   - [`960a20f12cfd`](https://github.com/openshift/velero/commit/960a20f12cfd6e41955a93385acd7197653818f7) Merge pull request #9932 from Lyndon-Li/pv-rebind-test-2
   - [`9a615430ed3e`](https://github.com/openshift/velero/commit/9a615430ed3e7ecf4a66e0f8b3d9f31f61fbc0da) recall the way to rebind volume with restorePV
@@ -1911,6 +1938,7 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`37c17dda0586`](https://github.com/openshift/velero/commit/37c17dda0586779d0e6f3f27c46d6baae18f66c3) Merge pull request #554 from oadp-rebasebot/rebase-bot-oadp-dev
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `56ba9c6f9c7f` → ``
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-dev): `35c7b5331189` → ``
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-dev): `20bfabbfc7a0` → `8961a5c645c9`
@@ -2194,7 +2222,7 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`84a3ae37f80d`](https://github.com/migtools/oadp-non-admin/commit/84a3ae37f80de724c0cdb8ddfe9dcbf6465cf98f) Merge pull request #369 from redhat-chai-bot/remove-inactive-owners
   - [`3ab918b560d6`](https://github.com/migtools/oadp-non-admin/commit/3ab918b560d6cc52d2339440e6a40c343413c23e) ⬆ Bump hadolint/hadolint-action from 3.1.0 to 3.4.0
   - [`6f2798f88e67`](https://github.com/migtools/oadp-non-admin/commit/6f2798f88e6745bdcbb6d416ec8ecb19f1e3c572) Merge pull request #372 from migtools/dependabot/github_actions/hadolint/hadolint-action-3.4.0
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `f2f8c5ed3c61` → `1c4c34228f6f`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `f2f8c5ed3c61` → `5b6f63705539`
   - [`0bffba7085f2`](https://github.com/openshift/oadp-operator/commit/0bffba7085f24c4f86991129c9a9d78e5898ede3) Align DPA defaultVolumesToFsBackup with Velero backup spec
   - [`3719b241aa47`](https://github.com/openshift/oadp-operator/commit/3719b241aa474b852f785140bf286ad43bbd1bf8) Require region in BSL validation when s3Url is set
   - [`2075a9c05ce6`](https://github.com/openshift/oadp-operator/commit/2075a9c05ce6996532143ea64ba1013712411a1a) Update non-admin CRDs to include ReadyToStart backup phase
@@ -2330,11 +2358,10 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`139b2ef4369a`](https://github.com/openshift/oadp-operator/commit/139b2ef4369adf43e7b68c0df58daa88e13de839) fix: use MergeFrom patch for DPA status update to avoid conflicts
   - [`0992b554e93c`](https://github.com/openshift/oadp-operator/commit/0992b554e93cd814b1f9ebce33311b48f28ebbe7) fix: correct comment on why MergeFrom patch avoids status conflicts
   - [`65aba4d162a5`](https://github.com/openshift/oadp-operator/commit/65aba4d162a554691d99db1c84ff8b3a14830a97) Merge pull request #2352 from kaovilai/wt/oadp-dev-20260804
+  - [`0aa7038e0fd9`](https://github.com/openshift/oadp-operator/commit/0aa7038e0fd965f206c0358050a298b04982ab51) feat: use velero SA and add bound-sa-token volume for KDM controller
   - [`1c4c34228f6f`](https://github.com/openshift/oadp-operator/commit/1c4c34228f6feaeeb4405bce18287027b59a85b5) Merge pull request #2353 from kaovilai/issue-2236-dpa-reconcile-race
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `5ef912f438f6` → `dad0b5522325`
-  - [`faf24ae9c160`](https://github.com/openshift/velero/commit/faf24ae9c1602ac6f4c7f7de4ae087d30c803c08) Merge pull request #9901 from reasonerjt/bak-vol-policy-design
-  - [`483becaa7b76`](https://github.com/openshift/velero/commit/483becaa7b761e4f137243f0ab21e1181da91152) Add CONTAINER_TOOL variable to Makefile for podman support (#9904)
-  - [`2826b98190ec`](https://github.com/openshift/velero/commit/2826b98190ec16cf7bfc7e153bb61e8dff23644b) Fix restore finalization overwriting dynamically provisioned PV labels (#9903)
+  - [`5b6f63705539`](https://github.com/openshift/oadp-operator/commit/5b6f637055393fc2e555bcc3fcbb88d3701da57a) Merge pull request #2349 from shubham-pampattiwar/feat/kdm-sts-bound-sa-token
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `5ef912f438f6` → `2091b09b93bb`
   - [`6b9fd2f51f44`](https://github.com/openshift/velero/commit/6b9fd2f51f4465ca110ee1ec07a3df384f165504) Merge branch 'main' into data-mover-support-fs-type
   - [`4f2204847267`](https://github.com/openshift/velero/commit/4f2204847267d66a26a53a352919c056fc5d24fa) support fsType for data mover
   - [`87544593811b`](https://github.com/openshift/velero/commit/87544593811b5e0ecb668ae3fa7620c3ba60b93d) Merge pull request #9930 from Lyndon-Li/data-mover-support-fs-type
@@ -2349,6 +2376,8 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`20a0def15d7c`](https://github.com/openshift/velero/commit/20a0def15d7c5bc0d335641a0c8d1e0ba1a109ee) add wait restorePV detach to same mode route
   - [`eb0aa625cebe`](https://github.com/openshift/velero/commit/eb0aa625cebefe61c1cd9c04938e86c40d328fca) use restorePV to cover retained and non-retained case
   - [`04ef90dfb7be`](https://github.com/openshift/velero/commit/04ef90dfb7be6c700fb37538dacb3cca3a1e2879) recall the way to rebind volume with restorePV
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`dd5db4e86345`](https://github.com/openshift/velero/commit/dd5db4e86345d48a964f6d7ec704842c715f72f1) restore filter enhancement (#9924)
   - [`960a20f12cfd`](https://github.com/openshift/velero/commit/960a20f12cfd6e41955a93385acd7197653818f7) Merge pull request #9932 from Lyndon-Li/pv-rebind-test-2
   - [`9a615430ed3e`](https://github.com/openshift/velero/commit/9a615430ed3e7ecf4a66e0f8b3d9f31f61fbc0da) recall the way to rebind volume with restorePV
@@ -2582,6 +2611,7 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`37c17dda0586`](https://github.com/openshift/velero/commit/37c17dda0586779d0e6f3f27c46d6baae18f66c3) Merge pull request #554 from oadp-rebasebot/rebase-bot-oadp-dev
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-dev): `30d2789aa138` → `8961a5c645c9`
   - [`db82e4571679`](https://github.com/migtools/kopia/commit/db82e45716790e945f598c95b399a70c047a0c1b) deps(build): upgrade Go to 1.25.5 (#5059)
   - [`f36079b69ea6`](https://github.com/migtools/kopia/commit/f36079b69ea68ec166114ca59647abb1462735ac) build(deps): bump the common-golang-dependencies group with 10 updates (#5067)
@@ -2812,9 +2842,11 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`5fea09eae80a`](https://github.com/migtools/kubevirt-datamover-controller/commit/5fea09eae80a2fd7d9995182b5edb80e2540ce31) Merge pull request #156 from redhat-chai-bot/remove-inactive-owners
   - [`a215e3d3bda2`](https://github.com/migtools/kubevirt-datamover-controller/commit/a215e3d3bda200f82d1b95254ea9bc8c2b5715bb) feat: add bound-sa-token projected volume to datamover pod for STS auth
   - [`d56c7a723fcb`](https://github.com/migtools/kubevirt-datamover-controller/commit/d56c7a723fcb396718272d89250cd04e0885649b) Merge pull request #158 from shubham-pampattiwar/feat/sts-bound-sa-token
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `e2178e7e7c29` → `dad0b5522325`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `e2178e7e7c29` → `2091b09b93bb`
   - [`302bfbaaac98`](https://github.com/openshift/velero/commit/302bfbaaac98fd889aefbabe0573946fe2b10b44) Add design for server default restore resource modifier
   - [`89dc9b06b26b`](https://github.com/openshift/velero/commit/89dc9b06b26b9bb62e703963c2d9177ddff98f4a) Add changelog for PR #9921
+  - [`7d2aa0d6f37f`](https://github.com/openshift/velero/commit/7d2aa0d6f37fbf3e9cb462ef9df2ab5d434c8ed8) refactor: Optimize VSC handle readiness polling for VSS backups
+  - [`99738e018367`](https://github.com/openshift/velero/commit/99738e018367df6b6f90f1f155f51ef4152a5169) feat: Implement early frequent polling for CSI snapshots
   - [`3deb7d14042e`](https://github.com/openshift/velero/commit/3deb7d14042eaf7ad88c48e2d5eebd1d257a4370) Address review comments on design doc
   - [`e593ba73f98c`](https://github.com/openshift/velero/commit/e593ba73f98cbea9ffa679bb2a880300709ddc9a) Fix PodVolumeBackup metadata loss on fs-backup timeout (#9995)
   - [`61043244360b`](https://github.com/openshift/velero/commit/61043244360baba35fb4b466d2bf71aef34e5a77) Skip upstream-only workflows on forks
@@ -2912,6 +2944,7 @@ _Generated 2026-08-05 13:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`37c17dda0586`](https://github.com/openshift/velero/commit/37c17dda0586779d0e6f3f27c46d6baae18f66c3) Merge pull request #554 from oadp-rebasebot/rebase-bot-oadp-dev
   - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
   - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
+  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
 
 ---
 

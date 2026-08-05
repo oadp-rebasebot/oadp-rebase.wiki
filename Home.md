@@ -161,7 +161,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-4/11 repos ready (36%) | 7 error(s) | :mailbox_with_mail: bot triggered 7 times, 13 opened prs, 15 merged prs
+5/11 repos ready (45%) | 6 error(s) | :mailbox_with_mail: bot triggered 7 times, 13 opened prs, 15 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
@@ -170,7 +170,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 > Latest PR: [oadp-must-gather #156](https://github.com/openshift/oadp-must-gather/pull/156) Wave 5 · **1 day ago**
 
 - :construction: [Wave 3 — Plugins and Operator (1/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-16)
-- :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-02)
+- :construction: [Wave 5 — Final Dependents (1/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-12)
 
 **Open rebase PRs:**
 
@@ -186,13 +186,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-4/11 repos ready (36%) | 7 error(s) | :mailbox_with_mail: bot triggered 7 times, 13 opened prs, 15 merged prs
+5/11 repos ready (45%) | 6 error(s) | :mailbox_with_mail: bot triggered 7 times, 13 opened prs, 15 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 3 — Plugins and Operator (1/6)
-  • Wave 5 — Final Dependents (0/2)
+  • Wave 5 — Final Dependents (1/2)
 
 :memo: Open rebase PRs:
   • kubevirt-velero-plugin #79 — Wave 3 (2026-07-29)
