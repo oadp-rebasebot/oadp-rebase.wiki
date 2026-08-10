@@ -1,8 +1,8 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-08-10 13:44 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-10 14:27 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
-**2/11 repos ready (18%)** | 9 errors
+**4/11 repos ready (36%)** | 7 errors
 
 ### :white_check_mark: Velero Tag Alignment
 
@@ -11,10 +11,10 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 | Repo | Pinned Commit | Status |
 | --- | --- | :---: |
 | [migtools/kubevirt-velero-plugin](https://github.com/migtools/kubevirt-velero-plugin) | [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9e) | :white_check_mark: |
-| [migtools/oadp-cli](https://github.com/migtools/oadp-cli) | [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb) | :white_check_mark: |
+| [migtools/oadp-cli](https://github.com/migtools/oadp-cli) | [`2945c62545ba`](https://github.com/openshift/velero/commit/2945c62545ba) | :white_check_mark: |
 | [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb) | :white_check_mark: |
 | [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb) | :white_check_mark: |
-| [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb) | :white_check_mark: |
+| [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`2945c62545ba`](https://github.com/openshift/velero/commit/2945c62545ba) | :white_check_mark: |
 | [openshift/velero-plugin-for-aws](https://github.com/openshift/velero-plugin-for-aws) | [`d2360cc9d557`](https://github.com/openshift/velero/commit/d2360cc9d557) | :white_check_mark: |
 | [openshift/velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp) | [`d2360cc9d557`](https://github.com/openshift/velero/commit/d2360cc9d557) | :white_check_mark: |
 | [openshift/velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws) | [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9e) | :white_check_mark: |
@@ -176,26 +176,18 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`6d6a3079d0ff`](https://github.com/openshift/velero/commit/6d6a3079d0ffc265bef3b1d9554fb0c4de233f13) Add unit test for WaitGroup logic in Backupper event handler
   - [`2945c62545ba`](https://github.com/openshift/velero/commit/2945c62545ba44c53e698ae014d6bedaf57e7004) Merge pull request #434 from kaovilai/8940-oadp-1.4
 
-## :construction: Wave 4 — Downstream Controllers (0/1)
+## :white_check_mark: Wave 4 — Downstream Controllers (1/1)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4) | [#462](https://github.com/openshift/openshift-velero-plugin/pull/462) | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/1 | — | [2026-08-10](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/konflux.Dockerfile) |
+| [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 1/1 | — | [2026-08-10](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/konflux.Dockerfile) |
 
-**openshift-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `787b83d5efeb` → `2945c62545ba`
-  - [`5ee09103f8cc`](https://github.com/openshift/velero/commit/5ee09103f8cc82ca8efd4c3b46cf7907ec19a8e3) Call WaitGroup.Done() once only when PVB changes to final status the first time to avoid panic
-  - [`0104c14f5f31`](https://github.com/openshift/velero/commit/0104c14f5f31b0a53f9adcbafb8825f2864bc18f) Update Go version from 1.22.5 to 1.23.0
-  - [`e8d014fd3083`](https://github.com/openshift/velero/commit/e8d014fd3083e3c6383f426240f0879f25d0c86c) Fix WaitGroup handling to avoid panic by calling Done() only when PVB status changes to final for the first time
-  - [`6d6a3079d0ff`](https://github.com/openshift/velero/commit/6d6a3079d0ffc265bef3b1d9554fb0c4de233f13) Add unit test for WaitGroup logic in Backupper event handler
-  - [`2945c62545ba`](https://github.com/openshift/velero/commit/2945c62545ba44c53e698ae014d6bedaf57e7004) Merge pull request #434 from kaovilai/8940-oadp-1.4
-
-## :construction: Wave 5 — Final Dependents (0/2)
+## :construction: Wave 5 — Final Dependents (1/2)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [oadp-must-gather](https://github.com/openshift/oadp-must-gather/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-4) | [#156](https://github.com/openshift/oadp-must-gather/pull/156) | [✅](https://github.com/oadp-rebasebot/oadp-must-gather/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/oadp-must-gather/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-must-gather) | 3/6 | — | [2026-08-10](https://quay.io/repository/konveyor/oadp-must-gather?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/oadp-must-gather/blob/oadp-1.4/konflux.Dockerfile) |
-| [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4) | [#256](https://github.com/migtools/oadp-cli/pull/256) | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/migtools/oadp-cli/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 1/2 | — | [2026-08-10](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-cli/blob/oadp-1.4/konflux.Dockerfile) |
+| [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/migtools/oadp-cli/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 2/2 | — | [2026-08-10](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-cli/blob/oadp-1.4/konflux.Dockerfile) |
 
 **oadp-must-gather**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `0a38a4bfd039` → `42938cefa173`
@@ -211,14 +203,6 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`e8d014fd3083`](https://github.com/openshift/velero/commit/e8d014fd3083e3c6383f426240f0879f25d0c86c) Fix WaitGroup handling to avoid panic by calling Done() only when PVB status changes to final for the first time
   - [`6d6a3079d0ff`](https://github.com/openshift/velero/commit/6d6a3079d0ffc265bef3b1d9554fb0c4de233f13) Add unit test for WaitGroup logic in Backupper event handler
   - [`2945c62545ba`](https://github.com/openshift/velero/commit/2945c62545ba44c53e698ae014d6bedaf57e7004) Merge pull request #434 from kaovilai/8940-oadp-1.4
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `787b83d5efeb` → `2945c62545ba`
-  - [`5ee09103f8cc`](https://github.com/openshift/velero/commit/5ee09103f8cc82ca8efd4c3b46cf7907ec19a8e3) Call WaitGroup.Done() once only when PVB changes to final status the first time to avoid panic
-  - [`0104c14f5f31`](https://github.com/openshift/velero/commit/0104c14f5f31b0a53f9adcbafb8825f2864bc18f) Update Go version from 1.22.5 to 1.23.0
-  - [`e8d014fd3083`](https://github.com/openshift/velero/commit/e8d014fd3083e3c6383f426240f0879f25d0c86c) Fix WaitGroup handling to avoid panic by calling Done() only when PVB status changes to final for the first time
-  - [`6d6a3079d0ff`](https://github.com/openshift/velero/commit/6d6a3079d0ffc265bef3b1d9554fb0c4de233f13) Add unit test for WaitGroup logic in Backupper event handler
-  - [`2945c62545ba`](https://github.com/openshift/velero/commit/2945c62545ba44c53e698ae014d6bedaf57e7004) Merge pull request #434 from kaovilai/8940-oadp-1.4
-
-**oadp-cli**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `787b83d5efeb` → `2945c62545ba`
   - [`5ee09103f8cc`](https://github.com/openshift/velero/commit/5ee09103f8cc82ca8efd4c3b46cf7907ec19a8e3) Call WaitGroup.Done() once only when PVB changes to final status the first time to avoid panic
   - [`0104c14f5f31`](https://github.com/openshift/velero/commit/0104c14f5f31b0a53f9adcbafb8825f2864bc18f) Update Go version from 1.22.5 to 1.23.0
