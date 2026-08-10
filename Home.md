@@ -161,40 +161,35 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-9/11 repos ready (81%) | 2 error(s) | :mailbox_with_mail: bot triggered 9 times, 16 opened prs, 22 merged prs
+10/11 repos ready (90%) | 1 error(s) | :mailbox_with_mail: bot triggered 9 times, 16 opened prs, 23 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-must-gather #156](https://github.com/openshift/oadp-must-gather/pull/156) Wave 5 · **6 days ago**
+> Latest PR: [velero-plugin-for-gcp #152](https://github.com/openshift/velero-plugin-for-gcp/pull/152) Wave 3 · **33 days ago**
 
 - :construction: [Wave 3 — Plugins and Operator (5/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-56)
-- :construction: [Wave 5 — Final Dependents (1/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-12)
 
 **Open rebase PRs:**
 
 - [velero-plugin-for-gcp #152](https://github.com/openshift/velero-plugin-for-gcp/pull/152) — Wave 3 (2026-07-08)
-- [oadp-must-gather #156](https://github.com/openshift/oadp-must-gather/pull/156) — Wave 5 (2026-08-03)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.4*
-9/11 repos ready (81%) | 2 error(s) | :mailbox_with_mail: bot triggered 9 times, 16 opened prs, 22 merged prs
+10/11 repos ready (90%) | 1 error(s) | :mailbox_with_mail: bot triggered 9 times, 16 opened prs, 23 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 3 — Plugins and Operator (5/6)
-  • Wave 5 — Final Dependents (1/2)
 
 :memo: Open rebase PRs:
   • velero-plugin-for-gcp #152 — Wave 3 (2026-07-08)
     https://github.com/openshift/velero-plugin-for-gcp/pull/152
-  • oadp-must-gather #156 — Wave 5 (2026-08-03)
-    https://github.com/openshift/oadp-must-gather/pull/156
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
