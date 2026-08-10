@@ -1,5 +1,21 @@
 # Auto Rebase Log
 
+## 2026-08-10T17:11:56Z
+
+**Run:** [#57](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/31411950801)
+**Triggered by:** Joeavaikath (workflow_dispatch)
+**Branches:** `oadp-1.4`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kopia-oadp-1.4` | oadp-1.4 | wave1-always | ✅ Success | — |
+| `velero-plugin-for-gcp-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-gcp/pull/152) |
+| `oadp-must-gather-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | [link](https://github.com/openshift/oadp-must-gather/pull/156) |
+
+---
+
 ## 2026-08-10T13:43:06Z
 
 **Run:** [#56](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/31392376641)
