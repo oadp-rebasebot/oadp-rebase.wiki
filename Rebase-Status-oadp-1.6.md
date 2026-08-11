@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-08-11 12:19 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-11 13:30 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
@@ -534,7 +534,7 @@ _Generated 2026-08-11 12:19 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba5857ce97e53e1d229ca4c79258281b) Merge pull request #558 from redhat-chai-bot/remove-inactive-owners-oadp-1.6
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `37185892c605` → `8f38716c9631`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `37185892c605` → `8eb2e2d15c75`
   - [`61c7dd73350f`](https://github.com/migtools/kubevirt-datamover-controller/commit/61c7dd73350fba204c959acd75f76d0511174e1b) UPSTREAM: <drop>: Updating go modules
   - [`5aa68a3b0bae`](https://github.com/migtools/kubevirt-datamover-controller/commit/5aa68a3b0bae2341f6c340a7aee0de791cc191ed) Merge pull request #36 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`b6c57ed1ba22`](https://github.com/migtools/kubevirt-datamover-controller/commit/b6c57ed1ba22c12c983d883874e1113a06138d2b) first pass at konflux.dockerfile
@@ -681,6 +681,10 @@ _Generated 2026-08-11 12:19 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`788c085290dc`](https://github.com/migtools/kubevirt-datamover-controller/commit/788c085290dc6a45313d058e224ee3ca300a0344) Merge pull request #161 from openshift-cherrypick-robot/cherry-pick-158-to-oadp-1.6
   - [`3d9cb42bf081`](https://github.com/migtools/kubevirt-datamover-controller/commit/3d9cb42bf081f14c75dbeb18f2b1e35ef7723e20) feat: inject Azure Workload Identity env vars into datamover pods
   - [`8f38716c9631`](https://github.com/migtools/kubevirt-datamover-controller/commit/8f38716c9631083a8b90d2a4397b01735a90fe9b) Merge pull request #176 from openshift-cherrypick-robot/cherry-pick-173-to-oadp-1.6
+  - [`da23b3e69729`](https://github.com/migtools/kubevirt-datamover-controller/commit/da23b3e697292c19466ff3311081650fa2136aa4) feat: add BSL config parity with Velero AWS plugin (#127)
+  - [`4618bdc5f74b`](https://github.com/migtools/kubevirt-datamover-controller/commit/4618bdc5f74b4ea1848198547cc81d8639ab9e3f) fix: switch SSE-C to customerKeyEncryptionSecret, add mutual exclusivity and newline trimming
+  - [`251035587e9d`](https://github.com/migtools/kubevirt-datamover-controller/commit/251035587e9daf7569a2fc53a78d67686bda1d0e) fix: address CI lint and CodeRabbit review feedback
+  - [`8eb2e2d15c75`](https://github.com/migtools/kubevirt-datamover-controller/commit/8eb2e2d15c75bee2ef4834de3b2969a313dbf937) Merge pull request #178 from openshift-cherrypick-robot/cherry-pick-167-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `9bb8423aba58`
   - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
