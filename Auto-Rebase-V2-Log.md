@@ -1,5 +1,19 @@
 # Auto Rebase Log
 
+## 2026-08-13T13:29:09Z
+
+**Run:** [#58](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/31704992167)
+**Triggered by:** Joeavaikath (workflow_dispatch)
+**Branches:** `oadp-1.4`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kopia-oadp-1.4` | oadp-1.4 | wave1-always | ✅ Success | — |
+
+---
+
 ## 2026-08-10T17:11:56Z
 
 **Run:** [#57](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/31411950801)
