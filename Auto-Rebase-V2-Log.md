@@ -1,5 +1,36 @@
 # Auto Rebase Log
 
+## 2026-08-13T21:55:17Z
+
+**Run:** [#60](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/31745586092)
+**Triggered by:** Joeavaikath (workflow_dispatch)
+**Branches:** `oadp-dev`
+**Dry run:** false
+**Overall result:** failure
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kopia-oadp-dev` | oadp-dev | wave1-always | ✅ Success | — |
+| `filebrowser-oadp-dev` | oadp-dev | wave1-always | ❌ Failed (rc=1) | — |
+| `udistribution-main` | oadp-dev | wave1-always | ❌ Failed (rc=1) | — |
+| `oadp-vmdp-oadp-dev` | oadp-dev | wave1-always | ✅ Success | — |
+| `velero-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=1) | — |
+| `kubevirt-velero-plugin-main` | oadp-dev | deps-changed | ❌ Failed (rc=1) | — |
+| `hypershift-oadp-plugin-main` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/openshift/hypershift-oadp-plugin/pull/298) |
+| `oadp-operator-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=1) | — |
+| `velero-plugin-for-aws-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-aws/pull/157) |
+| `velero-plugin-for-legacy-aws-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=1) | — |
+| `velero-plugin-for-microsoft-azure-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=1) | — |
+| `velero-plugin-for-gcp-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-gcp/pull/163) |
+| `oadp-non-admin-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/migtools/oadp-non-admin/pull/374) |
+| `openshift-velero-plugin-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/openshift/openshift-velero-plugin/pull/463) |
+| `kubevirt-datamover-controller-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/migtools/kubevirt-datamover-controller/pull/147) |
+| `oadp-vm-file-restore-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/migtools/oadp-vm-file-restore/pull/98) |
+| `oadp-cli-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=1) | — |
+| `kubevirt-datamover-plugin-oadp-dev` | oadp-dev | deps-changed | ✅ Success | [link](https://github.com/migtools/kubevirt-datamover-plugin/pull/33) |
+
+---
+
 ## 2026-08-13T16:36:32Z
 
 **Run:** [#59](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/31720756397)
