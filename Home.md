@@ -8,7 +8,7 @@
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [openshift-velero-plugin #463](https://github.com/openshift/openshift-velero-plugin/pull/463) Wave 4 · **6 days ago**
+> Latest PR: [openshift-velero-plugin #463](https://github.com/openshift/openshift-velero-plugin/pull/463) Wave 4 · **7 days ago**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
