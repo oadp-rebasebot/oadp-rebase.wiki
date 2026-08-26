@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-08-26 20:49 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-26 21:57 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **9/18 repos ready (50%)** | 9 errors
 
@@ -89,10 +89,10 @@ _Generated 2026-08-26 20:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-non-admin) | 1/2 | — | [2026-08-26](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 1/1 | — | [2026-08-26](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-08-26](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/konflux.Dockerfile) |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 1/1 | — | [2026-08-26](https://quay.io/repository/konveyor/oadp-vmfr-access-sshd?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 1/1 | — | [2026-08-26](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `6322b058336b`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `542412f1e1fa`
   - [`182d32c1bf08`](https://github.com/openshift/oadp-operator/commit/182d32c1bf08052fd68801b3bb6cb15daf15e7fd) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
   - [`1d05fc84ea2d`](https://github.com/openshift/oadp-operator/commit/1d05fc84ea2d2277d55bc6bdeb42fa7e770b6a6d) UPSTREAM: <drop>: Updating go modules
   - [`a471adbd65b0`](https://github.com/openshift/oadp-operator/commit/a471adbd65b0b4eba5605c7429b5f62b958d0180) Bump CSV metadata to v1.6.2
@@ -102,6 +102,10 @@ _Generated 2026-08-26 20:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`4f5d0eb06791`](https://github.com/openshift/oadp-operator/commit/4f5d0eb067915a602ddbb02d20711e04e624bf02) Migrate Claude e2e failure analysis to claude-ai-helpers step-registry
   - [`7eb81de355ee`](https://github.com/openshift/oadp-operator/commit/7eb81de355ee52c08a01d35df1317c7d289ff747) Rewrite design doc for claude-ai-helpers step-registry architecture
   - [`6322b058336b`](https://github.com/openshift/oadp-operator/commit/6322b058336b66d7b9948229617b1630fe6c28d7) Merge pull request #2409 from kaovilai/issue-2407-claude-ai-helpers-migration-1.6
+  - [`64d9ac583791`](https://github.com/openshift/oadp-operator/commit/64d9ac583791aa5dde584ba521a2b0c7f564de89) fix(e2e): pin MCE to stable-2.8, matching the real HCP target env
+  - [`5d5b2efbed5b`](https://github.com/openshift/oadp-operator/commit/5d5b2efbed5b600af1c3cc893c6882220a459917) fix(e2e): make MCE channel pin conditional on cluster OCP version
+  - [`7f38a33cecc2`](https://github.com/openshift/oadp-operator/commit/7f38a33cecc2791210324012a0094105868e2f87) fix(e2e): bound diagnostics context, redact logged errors and log lines
+  - [`542412f1e1fa`](https://github.com/openshift/oadp-operator/commit/542412f1e1fa91c194eaaf1903e7c55d18a3ddc9) Merge pull request #2412 from openshift-cherrypick-robot/cherry-pick-2406-to-oadp-1.6
 
 **kubevirt-datamover-controller**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e2178e7e7c29` → `9bb8423aba58`
@@ -375,7 +379,7 @@ _Generated 2026-08-26 20:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `b85b84a03536` → `63a89f8a54a7`
   - [`54030520150b`](https://github.com/migtools/oadp-non-admin/commit/54030520150b98adab027aece46d8491b2964034) UPSTREAM: <drop>: Updating go modules
   - [`63a89f8a54a7`](https://github.com/migtools/oadp-non-admin/commit/63a89f8a54a7df381fdadf2ba21aa0d1a0d1fb44) Merge pull request #375 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `6322b058336b`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `542412f1e1fa`
   - [`182d32c1bf08`](https://github.com/openshift/oadp-operator/commit/182d32c1bf08052fd68801b3bb6cb15daf15e7fd) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
   - [`1d05fc84ea2d`](https://github.com/openshift/oadp-operator/commit/1d05fc84ea2d2277d55bc6bdeb42fa7e770b6a6d) UPSTREAM: <drop>: Updating go modules
   - [`a471adbd65b0`](https://github.com/openshift/oadp-operator/commit/a471adbd65b0b4eba5605c7429b5f62b958d0180) Bump CSV metadata to v1.6.2
@@ -385,12 +389,16 @@ _Generated 2026-08-26 20:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`4f5d0eb06791`](https://github.com/openshift/oadp-operator/commit/4f5d0eb067915a602ddbb02d20711e04e624bf02) Migrate Claude e2e failure analysis to claude-ai-helpers step-registry
   - [`7eb81de355ee`](https://github.com/openshift/oadp-operator/commit/7eb81de355ee52c08a01d35df1317c7d289ff747) Rewrite design doc for claude-ai-helpers step-registry architecture
   - [`6322b058336b`](https://github.com/openshift/oadp-operator/commit/6322b058336b66d7b9948229617b1630fe6c28d7) Merge pull request #2409 from kaovilai/issue-2407-claude-ai-helpers-migration-1.6
+  - [`64d9ac583791`](https://github.com/openshift/oadp-operator/commit/64d9ac583791aa5dde584ba521a2b0c7f564de89) fix(e2e): pin MCE to stable-2.8, matching the real HCP target env
+  - [`5d5b2efbed5b`](https://github.com/openshift/oadp-operator/commit/5d5b2efbed5b600af1c3cc893c6882220a459917) fix(e2e): make MCE channel pin conditional on cluster OCP version
+  - [`7f38a33cecc2`](https://github.com/openshift/oadp-operator/commit/7f38a33cecc2791210324012a0094105868e2f87) fix(e2e): bound diagnostics context, redact logged errors and log lines
+  - [`542412f1e1fa`](https://github.com/openshift/oadp-operator/commit/542412f1e1fa91c194eaaf1903e7c55d18a3ddc9) Merge pull request #2412 from openshift-cherrypick-robot/cherry-pick-2406-to-oadp-1.6
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `b85b84a03536` → `63a89f8a54a7`
   - [`54030520150b`](https://github.com/migtools/oadp-non-admin/commit/54030520150b98adab027aece46d8491b2964034) UPSTREAM: <drop>: Updating go modules
   - [`63a89f8a54a7`](https://github.com/migtools/oadp-non-admin/commit/63a89f8a54a7df381fdadf2ba21aa0d1a0d1fb44) Merge pull request #375 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `6322b058336b`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `542412f1e1fa`
   - [`182d32c1bf08`](https://github.com/openshift/oadp-operator/commit/182d32c1bf08052fd68801b3bb6cb15daf15e7fd) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
   - [`1d05fc84ea2d`](https://github.com/openshift/oadp-operator/commit/1d05fc84ea2d2277d55bc6bdeb42fa7e770b6a6d) UPSTREAM: <drop>: Updating go modules
   - [`a471adbd65b0`](https://github.com/openshift/oadp-operator/commit/a471adbd65b0b4eba5605c7429b5f62b958d0180) Bump CSV metadata to v1.6.2
@@ -400,6 +408,10 @@ _Generated 2026-08-26 20:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`4f5d0eb06791`](https://github.com/openshift/oadp-operator/commit/4f5d0eb067915a602ddbb02d20711e04e624bf02) Migrate Claude e2e failure analysis to claude-ai-helpers step-registry
   - [`7eb81de355ee`](https://github.com/openshift/oadp-operator/commit/7eb81de355ee52c08a01d35df1317c7d289ff747) Rewrite design doc for claude-ai-helpers step-registry architecture
   - [`6322b058336b`](https://github.com/openshift/oadp-operator/commit/6322b058336b66d7b9948229617b1630fe6c28d7) Merge pull request #2409 from kaovilai/issue-2407-claude-ai-helpers-migration-1.6
+  - [`64d9ac583791`](https://github.com/openshift/oadp-operator/commit/64d9ac583791aa5dde584ba521a2b0c7f564de89) fix(e2e): pin MCE to stable-2.8, matching the real HCP target env
+  - [`5d5b2efbed5b`](https://github.com/openshift/oadp-operator/commit/5d5b2efbed5b600af1c3cc893c6882220a459917) fix(e2e): make MCE channel pin conditional on cluster OCP version
+  - [`7f38a33cecc2`](https://github.com/openshift/oadp-operator/commit/7f38a33cecc2791210324012a0094105868e2f87) fix(e2e): bound diagnostics context, redact logged errors and log lines
+  - [`542412f1e1fa`](https://github.com/openshift/oadp-operator/commit/542412f1e1fa91c194eaaf1903e7c55d18a3ddc9) Merge pull request #2412 from openshift-cherrypick-robot/cherry-pick-2406-to-oadp-1.6
 
 **kubevirt-datamover-plugin**
 - :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `7af7b5bbf269` → `a1a1d3e3a6c4`
