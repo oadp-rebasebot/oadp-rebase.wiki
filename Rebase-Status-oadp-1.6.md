@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-08-31 22:09 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-31 23:09 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **9/18 repos ready (50%)** | 9 errors
 
@@ -414,7 +414,7 @@ _Generated 2026-08-31 22:09 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`542412f1e1fa`](https://github.com/openshift/oadp-operator/commit/542412f1e1fa91c194eaaf1903e7c55d18a3ddc9) Merge pull request #2412 from openshift-cherrypick-robot/cherry-pick-2406-to-oadp-1.6
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `7af7b5bbf269` → `a1a1d3e3a6c4`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `7af7b5bbf269` → `7eef9e0114e3`
   - [`3e6da257d7da`](https://github.com/migtools/kubevirt-datamover-controller/commit/3e6da257d7daa0c87edc42c775ec8e209305c8f7) fix: work PVC must be ReadWriteOnce, not the target's AccessModes
   - [`2568352099be`](https://github.com/migtools/kubevirt-datamover-controller/commit/2568352099be72a25e4b212f85c2d3f79ea5265a) test: pin ensureWorkPVC forcing ReadWriteOnce regardless of target AccessModes
   - [`cdcbb668c879`](https://github.com/migtools/kubevirt-datamover-controller/commit/cdcbb668c87977377471cd4015bc5f6d76592ba2) test: pin that a same-restore-name incomplete sibling still blocks the VM flip
@@ -422,6 +422,11 @@ _Generated 2026-08-31 22:09 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`252c5673bdb2`](https://github.com/migtools/kubevirt-datamover-controller/commit/252c5673bdb2c69dd12157ed43b92940d238a3ea) Merge pull request #203 from openshift-cherrypick-robot/cherry-pick-200-to-oadp-1.6
   - [`cddaecb15486`](https://github.com/migtools/kubevirt-datamover-controller/commit/cddaecb1548675f8289f7097a77a45b7329bc8bf) Merge pull request #204 from openshift-cherrypick-robot/cherry-pick-199-to-oadp-1.6
   - [`a1a1d3e3a6c4`](https://github.com/migtools/kubevirt-datamover-controller/commit/a1a1d3e3a6c4b22f2cac03d86baff3621aaffd56) Merge pull request #202 from openshift-cherrypick-robot/cherry-pick-197-to-oadp-1.6
+  - [`68e785f3ec34`](https://github.com/migtools/kubevirt-datamover-controller/commit/68e785f3ec34d612e7110121e1698d5b2dfc4286) fix: merge-patch expected-backup-type annotation instead of retrying Update
+  - [`dbe044bbe150`](https://github.com/migtools/kubevirt-datamover-controller/commit/dbe044bbe150be30c68ff199025953198572da12) test: assert exact expected-backup-type value, not just non-empty
+  - [`bb9ab431a823`](https://github.com/migtools/kubevirt-datamover-controller/commit/bb9ab431a82329fde17e7c8b15e8d526bba45155) refactor: use client.MergeFrom instead of hand-built merge-patch JSON
+  - [`959e8d04ac03`](https://github.com/migtools/kubevirt-datamover-controller/commit/959e8d04ac03d8a16550e5edbea714a292e550fe) build: retry go mod download on transient proxy.golang.org errors
+  - [`7eef9e0114e3`](https://github.com/migtools/kubevirt-datamover-controller/commit/7eef9e0114e3b937d2661153afaa96e11c86095a) Merge pull request #214 from openshift-cherrypick-robot/cherry-pick-207-to-oadp-1.6
 
 ---
 
