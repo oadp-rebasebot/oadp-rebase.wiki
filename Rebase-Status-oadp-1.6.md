@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-01 19:09 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-01 20:10 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **9/18 repos ready (50%)** | 10 errors
 
@@ -48,11 +48,11 @@ _Generated 2026-09-01 19:09 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `6accd09859c7` → `990719ca53f4`
   - [`7e67ef3dc8e9`](https://github.com/openshift/restic/commit/7e67ef3dc8e92ae0f53e29ae9e1437966307b9c8) Fix CVE-2025-65637: github.com/sirupsen/logrus@v1.9.3
   - [`990719ca53f4`](https://github.com/openshift/restic/commit/990719ca53f488209d7fe834ad1c3e35ee7d4126) Merge pull request #62 from oadp-rebasebot/cve-fix/oadp-1.6/20260713-1
+- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.81.1` → `v1.82.1`
 - :chart_with_downwards_trend: `golang.org/x/sys`: `v0.46.0` → `v0.47.0`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.41.0`
 - :chart_with_downwards_trend: `go.uber.org/zap`: `v1.27.1` → `v1.28.0`
 - :chart_with_downwards_trend: `golang.org/x/mod`: `v0.36.0` → `v0.40.0`
-- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.81.1` → `v1.82.1`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.41.0`
 - :x: 5 direct deps downgraded vs upstream
 
 ## :construction: Wave 3 — Plugins and Operator (4/7)
