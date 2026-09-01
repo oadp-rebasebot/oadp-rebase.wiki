@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-01 17:21 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-01 18:13 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **9/18 repos ready (50%)** | 10 errors
 
@@ -48,11 +48,11 @@ _Generated 2026-09-01 17:21 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `6accd09859c7` → `990719ca53f4`
   - [`7e67ef3dc8e9`](https://github.com/openshift/restic/commit/7e67ef3dc8e92ae0f53e29ae9e1437966307b9c8) Fix CVE-2025-65637: github.com/sirupsen/logrus@v1.9.3
   - [`990719ca53f4`](https://github.com/openshift/restic/commit/990719ca53f488209d7fe834ad1c3e35ee7d4126) Merge pull request #62 from oadp-rebasebot/cve-fix/oadp-1.6/20260713-1
-- :chart_with_downwards_trend: `go.uber.org/zap`: `v1.27.1` → `v1.28.0`
-- :chart_with_downwards_trend: `golang.org/x/mod`: `v0.36.0` → `v0.40.0`
 - :chart_with_downwards_trend: `golang.org/x/sys`: `v0.46.0` → `v0.47.0`
-- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.81.1` → `v1.82.1`
+- :chart_with_downwards_trend: `golang.org/x/mod`: `v0.36.0` → `v0.40.0`
+- :chart_with_downwards_trend: `go.uber.org/zap`: `v1.27.1` → `v1.28.0`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.41.0`
+- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.81.1` → `v1.82.1`
 - :x: 5 direct deps downgraded vs upstream
 
 ## :construction: Wave 3 — Plugins and Operator (4/7)
@@ -95,10 +95,10 @@ _Generated 2026-09-01 17:21 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6) | [#378](https://github.com/migtools/oadp-non-admin/pull/378) | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-non-admin) | 1/2 | — | [2026-09-01](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 1/1 | — | [2026-09-01](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-09-01](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/konflux.Dockerfile) |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 1/1 | — | [2026-09-01](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 1/1 | — | [2026-09-01](https://quay.io/repository/konveyor/oadp-vmfr-access-sshd?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `e1cceda7f270`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `7d620e1d141e`
   - [`182d32c1bf08`](https://github.com/openshift/oadp-operator/commit/182d32c1bf08052fd68801b3bb6cb15daf15e7fd) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
   - [`1d05fc84ea2d`](https://github.com/openshift/oadp-operator/commit/1d05fc84ea2d2277d55bc6bdeb42fa7e770b6a6d) UPSTREAM: <drop>: Updating go modules
   - [`a471adbd65b0`](https://github.com/openshift/oadp-operator/commit/a471adbd65b0b4eba5605c7429b5f62b958d0180) Bump CSV metadata to v1.6.2
@@ -114,6 +114,9 @@ _Generated 2026-09-01 17:21 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`542412f1e1fa`](https://github.com/openshift/oadp-operator/commit/542412f1e1fa91c194eaaf1903e7c55d18a3ddc9) Merge pull request #2412 from openshift-cherrypick-robot/cherry-pick-2406-to-oadp-1.6
   - [`a272dc44bcb0`](https://github.com/openshift/oadp-operator/commit/a272dc44bcb0631d5d49b9ecc04f7a8ae5ec4786) e2e: add cacert tests using in-cluster minio with TLS
   - [`e1cceda7f270`](https://github.com/openshift/oadp-operator/commit/e1cceda7f27090b07bc44f715cf29043e653afeb) Merge pull request #2422 from openshift-cherrypick-robot/cherry-pick-2395-to-oadp-1.6
+  - [`580520d03362`](https://github.com/openshift/oadp-operator/commit/580520d033622703c3ab862fed67e556277d032b) fix(e2e): TEST_VIRT excludes kdm specs, split-job support
+  - [`cb3554a76996`](https://github.com/openshift/oadp-operator/commit/cb3554a76996b17ad0f12cbcd6708e9baebb719d) fix(e2e): distinguish unset vs explicit TEST_VIRT_KDM=false
+  - [`7d620e1d141e`](https://github.com/openshift/oadp-operator/commit/7d620e1d141e2b77f121bed4e706824d2932bfb5) Merge pull request #2424 from openshift-cherrypick-robot/cherry-pick-2423-to-oadp-1.6
 
 **kubevirt-datamover-controller**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e2178e7e7c29` → `9bb8423aba58`
@@ -387,7 +390,7 @@ _Generated 2026-09-01 17:21 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `b85b84a03536` → `63a89f8a54a7`
   - [`54030520150b`](https://github.com/migtools/oadp-non-admin/commit/54030520150b98adab027aece46d8491b2964034) UPSTREAM: <drop>: Updating go modules
   - [`63a89f8a54a7`](https://github.com/migtools/oadp-non-admin/commit/63a89f8a54a7df381fdadf2ba21aa0d1a0d1fb44) Merge pull request #375 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `e1cceda7f270`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `7d620e1d141e`
   - [`182d32c1bf08`](https://github.com/openshift/oadp-operator/commit/182d32c1bf08052fd68801b3bb6cb15daf15e7fd) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
   - [`1d05fc84ea2d`](https://github.com/openshift/oadp-operator/commit/1d05fc84ea2d2277d55bc6bdeb42fa7e770b6a6d) UPSTREAM: <drop>: Updating go modules
   - [`a471adbd65b0`](https://github.com/openshift/oadp-operator/commit/a471adbd65b0b4eba5605c7429b5f62b958d0180) Bump CSV metadata to v1.6.2
@@ -403,12 +406,15 @@ _Generated 2026-09-01 17:21 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`542412f1e1fa`](https://github.com/openshift/oadp-operator/commit/542412f1e1fa91c194eaaf1903e7c55d18a3ddc9) Merge pull request #2412 from openshift-cherrypick-robot/cherry-pick-2406-to-oadp-1.6
   - [`a272dc44bcb0`](https://github.com/openshift/oadp-operator/commit/a272dc44bcb0631d5d49b9ecc04f7a8ae5ec4786) e2e: add cacert tests using in-cluster minio with TLS
   - [`e1cceda7f270`](https://github.com/openshift/oadp-operator/commit/e1cceda7f27090b07bc44f715cf29043e653afeb) Merge pull request #2422 from openshift-cherrypick-robot/cherry-pick-2395-to-oadp-1.6
+  - [`580520d03362`](https://github.com/openshift/oadp-operator/commit/580520d033622703c3ab862fed67e556277d032b) fix(e2e): TEST_VIRT excludes kdm specs, split-job support
+  - [`cb3554a76996`](https://github.com/openshift/oadp-operator/commit/cb3554a76996b17ad0f12cbcd6708e9baebb719d) fix(e2e): distinguish unset vs explicit TEST_VIRT_KDM=false
+  - [`7d620e1d141e`](https://github.com/openshift/oadp-operator/commit/7d620e1d141e2b77f121bed4e706824d2932bfb5) Merge pull request #2424 from openshift-cherrypick-robot/cherry-pick-2423-to-oadp-1.6
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `b85b84a03536` → `63a89f8a54a7`
   - [`54030520150b`](https://github.com/migtools/oadp-non-admin/commit/54030520150b98adab027aece46d8491b2964034) UPSTREAM: <drop>: Updating go modules
   - [`63a89f8a54a7`](https://github.com/migtools/oadp-non-admin/commit/63a89f8a54a7df381fdadf2ba21aa0d1a0d1fb44) Merge pull request #375 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `e1cceda7f270`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `7d620e1d141e`
   - [`182d32c1bf08`](https://github.com/openshift/oadp-operator/commit/182d32c1bf08052fd68801b3bb6cb15daf15e7fd) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
   - [`1d05fc84ea2d`](https://github.com/openshift/oadp-operator/commit/1d05fc84ea2d2277d55bc6bdeb42fa7e770b6a6d) UPSTREAM: <drop>: Updating go modules
   - [`a471adbd65b0`](https://github.com/openshift/oadp-operator/commit/a471adbd65b0b4eba5605c7429b5f62b958d0180) Bump CSV metadata to v1.6.2
@@ -424,6 +430,9 @@ _Generated 2026-09-01 17:21 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`542412f1e1fa`](https://github.com/openshift/oadp-operator/commit/542412f1e1fa91c194eaaf1903e7c55d18a3ddc9) Merge pull request #2412 from openshift-cherrypick-robot/cherry-pick-2406-to-oadp-1.6
   - [`a272dc44bcb0`](https://github.com/openshift/oadp-operator/commit/a272dc44bcb0631d5d49b9ecc04f7a8ae5ec4786) e2e: add cacert tests using in-cluster minio with TLS
   - [`e1cceda7f270`](https://github.com/openshift/oadp-operator/commit/e1cceda7f27090b07bc44f715cf29043e653afeb) Merge pull request #2422 from openshift-cherrypick-robot/cherry-pick-2395-to-oadp-1.6
+  - [`580520d03362`](https://github.com/openshift/oadp-operator/commit/580520d033622703c3ab862fed67e556277d032b) fix(e2e): TEST_VIRT excludes kdm specs, split-job support
+  - [`cb3554a76996`](https://github.com/openshift/oadp-operator/commit/cb3554a76996b17ad0f12cbcd6708e9baebb719d) fix(e2e): distinguish unset vs explicit TEST_VIRT_KDM=false
+  - [`7d620e1d141e`](https://github.com/openshift/oadp-operator/commit/7d620e1d141e2b77f121bed4e706824d2932bfb5) Merge pull request #2424 from openshift-cherrypick-robot/cherry-pick-2423-to-oadp-1.6
 
 **kubevirt-datamover-plugin**
 - :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `7af7b5bbf269` → `8907df45cb0c`
