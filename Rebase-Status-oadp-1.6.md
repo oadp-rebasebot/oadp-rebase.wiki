@@ -1,29 +1,29 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-01 16:32 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-01 17:08 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
-**9/18 repos ready (50%)** | 9 errors
+**9/18 repos ready (50%)** | 10 errors
 
 ### :construction: Velero Tag Alignment
 
-13/14 repos at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
+0/14 repos at or after `v1.18.3-rc.1` (`6e8f61c35f5c`)
 
 | Repo | Pinned Commit | Status |
 | --- | --- | :---: |
 | [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller) | [`e2178e7e7c29`](https://github.com/openshift/velero/commit/e2178e7e7c29) | :x: |
-| [migtools/kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
-| [migtools/kubevirt-velero-plugin](https://github.com/migtools/kubevirt-velero-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
-| [migtools/oadp-cli](https://github.com/migtools/oadp-cli) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
-| [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
-| [migtools/oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
-| [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
-| [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
-| [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
-| [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
-| [openshift/velero-plugin-for-aws](https://github.com/openshift/velero-plugin-for-aws) | [`b7b4cdc9cc18`](https://github.com/openshift/velero/commit/b7b4cdc9cc18) | :white_check_mark: |
-| [openshift/velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp) | [`b7b4cdc9cc18`](https://github.com/openshift/velero/commit/b7b4cdc9cc18) | :white_check_mark: |
-| [openshift/velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws) | [`b7b4cdc9cc18`](https://github.com/openshift/velero/commit/b7b4cdc9cc18) | :white_check_mark: |
-| [openshift/velero-plugin-for-microsoft-azure](https://github.com/openshift/velero-plugin-for-microsoft-azure) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
+| [migtools/kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: |
+| [migtools/kubevirt-velero-plugin](https://github.com/migtools/kubevirt-velero-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: |
+| [migtools/oadp-cli](https://github.com/migtools/oadp-cli) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: |
+| [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: |
+| [migtools/oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: |
+| [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: |
+| [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: |
+| [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: |
+| [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: |
+| [openshift/velero-plugin-for-aws](https://github.com/openshift/velero-plugin-for-aws) | [`b7b4cdc9cc18`](https://github.com/openshift/velero/commit/b7b4cdc9cc18) | :x: |
+| [openshift/velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp) | [`b7b4cdc9cc18`](https://github.com/openshift/velero/commit/b7b4cdc9cc18) | :x: |
+| [openshift/velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws) | [`b7b4cdc9cc18`](https://github.com/openshift/velero/commit/b7b4cdc9cc18) | :x: |
+| [openshift/velero-plugin-for-microsoft-azure](https://github.com/openshift/velero-plugin-for-microsoft-azure) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: |
 
 
 ### :white_check_mark: No open CVE fix PRs
@@ -42,12 +42,18 @@ _Generated 2026-09-01 16:32 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.18.2-rc.2](https://github.com/velero-io/velero/tree/v1.18.2-rc.2) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6) | [#551](https://github.com/openshift/velero/pull/551) | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/openshift/velero/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 1/2 | ✅ | [2026-09-01](https://quay.io/repository/konveyor/velero?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.6/konflux.Dockerfile) |
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.18.3-rc.1](https://github.com/velero-io/velero/tree/v1.18.3-rc.1) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6) | [#551](https://github.com/openshift/velero/pull/551) | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/openshift/velero/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 1/2 | 5 | [2026-09-01](https://quay.io/repository/konveyor/velero?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.6/konflux.Dockerfile) |
 
 **velero**
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `6accd09859c7` → `990719ca53f4`
   - [`7e67ef3dc8e9`](https://github.com/openshift/restic/commit/7e67ef3dc8e92ae0f53e29ae9e1437966307b9c8) Fix CVE-2025-65637: github.com/sirupsen/logrus@v1.9.3
   - [`990719ca53f4`](https://github.com/openshift/restic/commit/990719ca53f488209d7fe834ad1c3e35ee7d4126) Merge pull request #62 from oadp-rebasebot/cve-fix/oadp-1.6/20260713-1
+- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.46.0` → `v0.47.0`
+- :chart_with_downwards_trend: `golang.org/x/mod`: `v0.36.0` → `v0.40.0`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.41.0`
+- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.81.1` → `v1.82.1`
+- :chart_with_downwards_trend: `go.uber.org/zap`: `v1.27.1` → `v1.28.0`
+- :x: 5 direct deps downgraded vs upstream
 
 ## :construction: Wave 3 — Plugins and Operator (4/7)
 
