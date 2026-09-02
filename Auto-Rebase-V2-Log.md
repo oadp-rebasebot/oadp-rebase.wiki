@@ -1,5 +1,30 @@
 # Auto Rebase Log
 
+## 2026-09-02T21:36:25Z
+
+**Run:** [#67](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/33683159789)
+**Triggered by:** Joeavaikath (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** false
+**Overall result:** failure
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kopia-oadp-1.6` | oadp-1.6 | wave1-always | ✅ Success | — |
+| `filebrowser-oadp-1.6` | oadp-1.6 | wave1-always | ✅ Success | — |
+| `oadp-vmdp-oadp-1.6` | oadp-1.6 | wave1-always | ✅ Success | — |
+| `kubevirt-velero-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/migtools/kubevirt-velero-plugin/pull/82) |
+| `hypershift-oadp-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/hypershift-oadp-plugin/pull/307) |
+| `oadp-operator-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/oadp-operator/pull/2428) |
+| `velero-plugin-for-gcp-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-gcp/pull/165) |
+| `openshift-velero-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/openshift-velero-plugin/pull/467) |
+| `kubevirt-datamover-controller-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=1) | — |
+| `oadp-must-gather-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/oadp-must-gather/pull/164) |
+| `oadp-cli-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/migtools/oadp-cli/pull/260) |
+| `kubevirt-datamover-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/migtools/kubevirt-datamover-plugin/pull/56) |
+
+---
+
 ## 2026-09-02T19:16:20Z
 
 **Run:** [#66](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/33668316181)
