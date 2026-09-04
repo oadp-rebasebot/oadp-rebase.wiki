@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-4/19 repos ready (21%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 6 times, 14 opened prs, 18 merged prs
+5/19 repos ready (26%) | 16 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 6 times, 14 opened prs, 18 merged prs
 
 :white_check_mark: No open CVE fix PRs
 
@@ -12,7 +12,7 @@
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
-- :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-07)
+- :construction: [Wave 3 — Plugins and Operator (1/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-17)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-dev#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-dev#construction-wave-5--final-dependents-13)
 
@@ -29,13 +29,13 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-4/19 repos ready (21%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 6 times, 14 opened prs, 18 merged prs
+5/19 repos ready (26%) | 16 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 6 times, 14 opened prs, 18 merged prs
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (3/4)
   • Wave 2 — Velero Integration (0/1)
-  • Wave 3 — Plugins and Operator (0/7)
+  • Wave 3 — Plugins and Operator (1/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (1/3)
 
@@ -58,7 +58,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-3/18 repos ready (16%) | 15 error(s) | 4 warning(s) | :mailbox_with_mail: bot triggered 5 times, 25 opened prs, 24 merged prs
+3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 5 times, 25 opened prs, 24 merged prs
 
 :construction: Velero `v1.18.3-rc.1` — 11/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
@@ -82,7 +82,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-3/18 repos ready (16%) | 15 error(s) | 4 warning(s) | :mailbox_with_mail: bot triggered 5 times, 25 opened prs, 24 merged prs
+3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 5 times, 25 opened prs, 24 merged prs
 :construction: Velero v1.18.3-rc.1 — 11/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
