@@ -58,21 +58,19 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-13/18 repos ready (72%) | 5 error(s) | :mailbox_with_mail: bot triggered 5 times, 25 opened prs, 23 merged prs
+14/18 repos ready (77%) | 4 error(s) | :mailbox_with_mail: bot triggered 5 times, 25 opened prs, 24 merged prs
 
-:construction: Velero `v1.18.3-rc.1` — 10/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
+:construction: Velero `v1.18.3-rc.1` — 11/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
 :white_check_mark: No open CVE fix PRs
 
 > Latest PR: [kubevirt-datamover-plugin #56](https://github.com/migtools/kubevirt-datamover-plugin/pull/56) Wave 5 · **2 days ago**
 
-- :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
 - :construction: [Wave 4 — Downstream Controllers (3/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-34)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
 
 **Open rebase PRs:**
 
-- [velero-plugin-for-gcp #165](https://github.com/openshift/velero-plugin-for-gcp/pull/165) — Wave 3 (2026-08-21)
 - [oadp-must-gather #164](https://github.com/openshift/oadp-must-gather/pull/164) — Wave 5 (2026-09-01)
 - [oadp-cli #260](https://github.com/migtools/oadp-cli/pull/260) — Wave 5 (2026-09-01)
 - [kubevirt-datamover-plugin #56](https://github.com/migtools/kubevirt-datamover-plugin/pull/56) — Wave 5 (2026-09-01)
@@ -82,18 +80,15 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-13/18 repos ready (72%) | 5 error(s) | :mailbox_with_mail: bot triggered 5 times, 25 opened prs, 23 merged prs
-:construction: Velero v1.18.3-rc.1 — 10/14 repos aligned
+14/18 repos ready (77%) | 4 error(s) | :mailbox_with_mail: bot triggered 5 times, 25 opened prs, 24 merged prs
+:construction: Velero v1.18.3-rc.1 — 11/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (6/7)
   • Wave 4 — Downstream Controllers (3/4)
   • Wave 5 — Final Dependents (0/3)
 
 :memo: Open rebase PRs:
-  • velero-plugin-for-gcp #165 — Wave 3 (2026-08-21)
-    https://github.com/openshift/velero-plugin-for-gcp/pull/165
   • oadp-must-gather #164 — Wave 5 (2026-09-01)
     https://github.com/openshift/oadp-must-gather/pull/164
   • oadp-cli #260 — Wave 5 (2026-09-01)
