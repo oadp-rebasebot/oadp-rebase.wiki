@@ -107,11 +107,11 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 2 times, 40 opened prs, 15 merged prs
+1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 3 times, 40 opened prs, 16 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 10 repos aligned
 
-:shield: 13 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-13)
+:shield: 12 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-12)
 
 > Latest PR: [openshift-velero-plugin #472](https://github.com/openshift/openshift-velero-plugin/pull/472) Wave 4 · **today**
 
@@ -122,7 +122,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 **Open rebase PRs:**
 
-- [kopia #52](https://github.com/migtools/kopia/pull/52) — Wave 1 (2026-09-04)
 - [velero #574](https://github.com/openshift/velero/pull/574) — Wave 2 (2026-09-04)
 - [kubevirt-velero-plugin #86](https://github.com/migtools/kubevirt-velero-plugin/pull/86) — Wave 3 (2026-09-04)
 - [hypershift-oadp-plugin #310](https://github.com/openshift/hypershift-oadp-plugin/pull/310) — Wave 3 (2026-09-04)
@@ -141,11 +140,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.5*
-1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 2 times, 40 opened prs, 15 merged prs
+1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 3 times, 40 opened prs, 16 merged prs
 :white_check_mark: Velero v1.16.2 — all 10 repos aligned
-:shield: 13 open CVE fix PR(s)
-  • migtools/kopia #52 — Fix 21 CVEs (CVE-2026-34986, CVE-2026-39828, CVE-2026-39829, ...)
-    https://github.com/migtools/kopia/pull/52
+:shield: 12 open CVE fix PR(s)
   • openshift/velero #574 — Fix 7 CVEs (CVE-2026-56854, CVE-2026-56864, CVE-2026-56865, ...)
     https://github.com/openshift/velero/pull/574
   • migtools/kubevirt-velero-plugin #86 — Fix 9 CVEs (CVE-2026-25681, CVE-2026-27136, CVE-2026-33814, ...)
@@ -178,8 +175,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 5 — Final Dependents (0/2)
 
 :memo: Open rebase PRs:
-  • kopia #52 — Wave 1 (2026-09-04)
-    https://github.com/migtools/kopia/pull/52
   • velero #574 — Wave 2 (2026-09-04)
     https://github.com/openshift/velero/pull/574
   • kubevirt-velero-plugin #86 — Wave 3 (2026-09-04)
