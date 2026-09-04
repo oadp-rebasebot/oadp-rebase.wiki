@@ -1,8 +1,8 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-04 03:11 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-04 04:11 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
-**14/18 repos ready (77%)** | 4 errors
+**13/18 repos ready (72%)** | 5 errors
 
 ### :construction: Velero Tag Alignment
 
@@ -216,14 +216,23 @@ _Generated 2026-09-04 03:11 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`1b8173e68720`](https://github.com/openshift/velero/commit/1b8173e687204d123f5ca2fd205bd32903284186) ci: gate pr-ci-check to upstream main on oadp-1.6
   - [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f761217094a2d50e9c41989837b7a933a1) Merge pull request #551 from oadp-rebasebot/rebase-bot-oadp-1.6
 
-## :white_check_mark: Wave 4 — Downstream Controllers (4/4)
+## :construction: Wave 4 — Downstream Controllers (3/4)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-non-admin) | 2/2 | — | [2026-09-04](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/konflux.Dockerfile) |
+| [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-non-admin) | 1/2 | — | [2026-09-04](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 1/1 | — | [2026-09-04](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 1/1 | — | [2026-09-04](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/konflux.Dockerfile) |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 1/1 | — | [2026-09-04](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 1/1 | — | [2026-09-04](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
+
+**oadp-non-admin**
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `bbd94e2895e1` → `c934b51211d1`
+  - [`b73d32ddb91e`](https://github.com/openshift/oadp-operator/commit/b73d32ddb91ee9f9cde3ca57bc879208534a87e6) Pass --log-level to NodeAgent DaemonSet container args
+  - [`db401c549ff5`](https://github.com/openshift/oadp-operator/commit/db401c549ff5a6808829664c75e0657d8c33e1e5) fix: only set region in BSL config for AWS CloudStorage Limit region propagation from CloudStorage to BackupStorageLocation config to AWS provider only, since region in BSL config is not supported for GCP/Azure in this path.
+  - [`42c39fa53516`](https://github.com/openshift/oadp-operator/commit/42c39fa53516271bb96557fb03ae5ae273fe41a0) Fix unit tests
+  - [`a79ee960ef0f`](https://github.com/openshift/oadp-operator/commit/a79ee960ef0fae7b80474a5454cd65df21bf5b04) add defensive cleanup to remove region from non-aws BSLs
+  - [`b3f880af24b8`](https://github.com/openshift/oadp-operator/commit/b3f880af24b833c8d65316e5da3904476d802e47) Merge pull request #2417 from openshift-cherrypick-robot/cherry-pick-2139-to-oadp-1.6
+  - [`c934b51211d1`](https://github.com/openshift/oadp-operator/commit/c934b51211d1eee81197555eb4b0462dcd570881) Merge pull request #2419 from openshift-cherrypick-robot/cherry-pick-2397-to-oadp-1.6
 
 **oadp-vm-file-restore**
 
@@ -252,7 +261,7 @@ _Generated 2026-09-04 03:11 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`a5b9844d569d`](https://github.com/migtools/oadp-non-admin/commit/a5b9844d569dd4eeffd0fc5731132ea7b43db955) Merge pull request #379 from openshift-cherrypick-robot/cherry-pick-377-to-oadp-1.6
   - [`14d3eccab8f2`](https://github.com/migtools/oadp-non-admin/commit/14d3eccab8f2474e7fa13a078a64d980a123fc12) Merge branch 'oadp-1.6' into rebase-bot-oadp-1.6
   - [`6388e02cb152`](https://github.com/migtools/oadp-non-admin/commit/6388e02cb152f3ca8352aef7f75f66f281e3509c) Merge pull request #381 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `bbd94e2895e1`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `c934b51211d1`
   - [`182d32c1bf08`](https://github.com/openshift/oadp-operator/commit/182d32c1bf08052fd68801b3bb6cb15daf15e7fd) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
   - [`1d05fc84ea2d`](https://github.com/openshift/oadp-operator/commit/1d05fc84ea2d2277d55bc6bdeb42fa7e770b6a6d) UPSTREAM: <drop>: Updating go modules
   - [`a471adbd65b0`](https://github.com/openshift/oadp-operator/commit/a471adbd65b0b4eba5605c7429b5f62b958d0180) Bump CSV metadata to v1.6.2
@@ -266,6 +275,10 @@ _Generated 2026-09-04 03:11 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`5d5b2efbed5b`](https://github.com/openshift/oadp-operator/commit/5d5b2efbed5b600af1c3cc893c6882220a459917) fix(e2e): make MCE channel pin conditional on cluster OCP version
   - [`7f38a33cecc2`](https://github.com/openshift/oadp-operator/commit/7f38a33cecc2791210324012a0094105868e2f87) fix(e2e): bound diagnostics context, redact logged errors and log lines
   - [`542412f1e1fa`](https://github.com/openshift/oadp-operator/commit/542412f1e1fa91c194eaaf1903e7c55d18a3ddc9) Merge pull request #2412 from openshift-cherrypick-robot/cherry-pick-2406-to-oadp-1.6
+  - [`b73d32ddb91e`](https://github.com/openshift/oadp-operator/commit/b73d32ddb91ee9f9cde3ca57bc879208534a87e6) Pass --log-level to NodeAgent DaemonSet container args
+  - [`db401c549ff5`](https://github.com/openshift/oadp-operator/commit/db401c549ff5a6808829664c75e0657d8c33e1e5) fix: only set region in BSL config for AWS CloudStorage Limit region propagation from CloudStorage to BackupStorageLocation config to AWS provider only, since region in BSL config is not supported for GCP/Azure in this path.
+  - [`42c39fa53516`](https://github.com/openshift/oadp-operator/commit/42c39fa53516271bb96557fb03ae5ae273fe41a0) Fix unit tests
+  - [`a79ee960ef0f`](https://github.com/openshift/oadp-operator/commit/a79ee960ef0fae7b80474a5454cd65df21bf5b04) add defensive cleanup to remove region from non-aws BSLs
   - [`a272dc44bcb0`](https://github.com/openshift/oadp-operator/commit/a272dc44bcb0631d5d49b9ecc04f7a8ae5ec4786) e2e: add cacert tests using in-cluster minio with TLS
   - [`e1cceda7f270`](https://github.com/openshift/oadp-operator/commit/e1cceda7f27090b07bc44f715cf29043e653afeb) Merge pull request #2422 from openshift-cherrypick-robot/cherry-pick-2395-to-oadp-1.6
   - [`580520d03362`](https://github.com/openshift/oadp-operator/commit/580520d033622703c3ab862fed67e556277d032b) fix(e2e): TEST_VIRT excludes kdm specs, split-job support
@@ -308,6 +321,8 @@ _Generated 2026-09-04 03:11 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ee4817829080`](https://github.com/openshift/oadp-operator/commit/ee4817829080c47d7328e47d69d9e96788a5347e) fix: allow VMFR NetworkPolicy egress to BSL endpoints
   - [`d55672681547`](https://github.com/openshift/oadp-operator/commit/d556726815478188a031b5043be63b0894af073d) Merge pull request #2432 from openshift-cherrypick-robot/cherry-pick-2430-to-oadp-1.6
   - [`bbd94e2895e1`](https://github.com/openshift/oadp-operator/commit/bbd94e2895e186314af97820ca75c7361d02e5bc) Merge pull request #2428 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`b3f880af24b8`](https://github.com/openshift/oadp-operator/commit/b3f880af24b833c8d65316e5da3904476d802e47) Merge pull request #2417 from openshift-cherrypick-robot/cherry-pick-2139-to-oadp-1.6
+  - [`c934b51211d1`](https://github.com/openshift/oadp-operator/commit/c934b51211d1eee81197555eb4b0462dcd570881) Merge pull request #2419 from openshift-cherrypick-robot/cherry-pick-2397-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `9bb8423aba58` → `2561b5f76121`
   - [`25402b620981`](https://github.com/openshift/velero/commit/25402b6209817369f26d906b0a9147d7113eba23) [1.18] Deprecate inactive maintained packages (#9912)
   - [`89e8642d3d92`](https://github.com/openshift/velero/commit/89e8642d3d921aae36cc26f2b59c959c1ecf4420) Fix PodVolumeBackup metadata loss on fs-backup timeout (#9995)
@@ -629,7 +644,7 @@ _Generated 2026-09-04 03:11 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`a5b9844d569d`](https://github.com/migtools/oadp-non-admin/commit/a5b9844d569dd4eeffd0fc5731132ea7b43db955) Merge pull request #379 from openshift-cherrypick-robot/cherry-pick-377-to-oadp-1.6
   - [`14d3eccab8f2`](https://github.com/migtools/oadp-non-admin/commit/14d3eccab8f2474e7fa13a078a64d980a123fc12) Merge branch 'oadp-1.6' into rebase-bot-oadp-1.6
   - [`6388e02cb152`](https://github.com/migtools/oadp-non-admin/commit/6388e02cb152f3ca8352aef7f75f66f281e3509c) Merge pull request #381 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `bbd94e2895e1`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `c934b51211d1`
   - [`182d32c1bf08`](https://github.com/openshift/oadp-operator/commit/182d32c1bf08052fd68801b3bb6cb15daf15e7fd) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
   - [`1d05fc84ea2d`](https://github.com/openshift/oadp-operator/commit/1d05fc84ea2d2277d55bc6bdeb42fa7e770b6a6d) UPSTREAM: <drop>: Updating go modules
   - [`a471adbd65b0`](https://github.com/openshift/oadp-operator/commit/a471adbd65b0b4eba5605c7429b5f62b958d0180) Bump CSV metadata to v1.6.2
@@ -643,6 +658,10 @@ _Generated 2026-09-04 03:11 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`5d5b2efbed5b`](https://github.com/openshift/oadp-operator/commit/5d5b2efbed5b600af1c3cc893c6882220a459917) fix(e2e): make MCE channel pin conditional on cluster OCP version
   - [`7f38a33cecc2`](https://github.com/openshift/oadp-operator/commit/7f38a33cecc2791210324012a0094105868e2f87) fix(e2e): bound diagnostics context, redact logged errors and log lines
   - [`542412f1e1fa`](https://github.com/openshift/oadp-operator/commit/542412f1e1fa91c194eaaf1903e7c55d18a3ddc9) Merge pull request #2412 from openshift-cherrypick-robot/cherry-pick-2406-to-oadp-1.6
+  - [`b73d32ddb91e`](https://github.com/openshift/oadp-operator/commit/b73d32ddb91ee9f9cde3ca57bc879208534a87e6) Pass --log-level to NodeAgent DaemonSet container args
+  - [`db401c549ff5`](https://github.com/openshift/oadp-operator/commit/db401c549ff5a6808829664c75e0657d8c33e1e5) fix: only set region in BSL config for AWS CloudStorage Limit region propagation from CloudStorage to BackupStorageLocation config to AWS provider only, since region in BSL config is not supported for GCP/Azure in this path.
+  - [`42c39fa53516`](https://github.com/openshift/oadp-operator/commit/42c39fa53516271bb96557fb03ae5ae273fe41a0) Fix unit tests
+  - [`a79ee960ef0f`](https://github.com/openshift/oadp-operator/commit/a79ee960ef0fae7b80474a5454cd65df21bf5b04) add defensive cleanup to remove region from non-aws BSLs
   - [`a272dc44bcb0`](https://github.com/openshift/oadp-operator/commit/a272dc44bcb0631d5d49b9ecc04f7a8ae5ec4786) e2e: add cacert tests using in-cluster minio with TLS
   - [`e1cceda7f270`](https://github.com/openshift/oadp-operator/commit/e1cceda7f27090b07bc44f715cf29043e653afeb) Merge pull request #2422 from openshift-cherrypick-robot/cherry-pick-2395-to-oadp-1.6
   - [`580520d03362`](https://github.com/openshift/oadp-operator/commit/580520d033622703c3ab862fed67e556277d032b) fix(e2e): TEST_VIRT excludes kdm specs, split-job support
@@ -685,6 +704,8 @@ _Generated 2026-09-04 03:11 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ee4817829080`](https://github.com/openshift/oadp-operator/commit/ee4817829080c47d7328e47d69d9e96788a5347e) fix: allow VMFR NetworkPolicy egress to BSL endpoints
   - [`d55672681547`](https://github.com/openshift/oadp-operator/commit/d556726815478188a031b5043be63b0894af073d) Merge pull request #2432 from openshift-cherrypick-robot/cherry-pick-2430-to-oadp-1.6
   - [`bbd94e2895e1`](https://github.com/openshift/oadp-operator/commit/bbd94e2895e186314af97820ca75c7361d02e5bc) Merge pull request #2428 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`b3f880af24b8`](https://github.com/openshift/oadp-operator/commit/b3f880af24b833c8d65316e5da3904476d802e47) Merge pull request #2417 from openshift-cherrypick-robot/cherry-pick-2139-to-oadp-1.6
+  - [`c934b51211d1`](https://github.com/openshift/oadp-operator/commit/c934b51211d1eee81197555eb4b0462dcd570881) Merge pull request #2419 from openshift-cherrypick-robot/cherry-pick-2397-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `9bb8423aba58` → `2561b5f76121`
   - [`25402b620981`](https://github.com/openshift/velero/commit/25402b6209817369f26d906b0a9147d7113eba23) [1.18] Deprecate inactive maintained packages (#9912)
   - [`89e8642d3d92`](https://github.com/openshift/velero/commit/89e8642d3d921aae36cc26f2b59c959c1ecf4420) Fix PodVolumeBackup metadata loss on fs-backup timeout (#9995)
