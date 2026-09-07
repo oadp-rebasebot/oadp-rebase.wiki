@@ -58,7 +58,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 5 times, 25 opened prs, 24 merged prs
+4/18 repos ready (22%) | 14 error(s) | :mailbox_with_mail: bot triggered 5 times, 26 opened prs, 25 merged prs
 
 :construction: Velero `v1.18.3-rc.1` — 11/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
@@ -67,7 +67,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 > Latest PR: [kubevirt-datamover-plugin #56](https://github.com/migtools/kubevirt-datamover-plugin/pull/56) Wave 5 · **5 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
-- :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
+- :construction: [Wave 3 — Plugins and Operator (1/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-17)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
 
@@ -82,13 +82,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 5 times, 25 opened prs, 24 merged prs
+4/18 repos ready (22%) | 14 error(s) | :mailbox_with_mail: bot triggered 5 times, 26 opened prs, 25 merged prs
 :construction: Velero v1.18.3-rc.1 — 11/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 2 — Velero Integration (0/1)
-  • Wave 3 — Plugins and Operator (0/7)
+  • Wave 3 — Plugins and Operator (1/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (0/3)
 
@@ -107,15 +107,15 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-5/13 repos ready (38%) | 8 error(s) | :mailbox_with_mail: bot triggered 5 times, 45 opened prs, 24 merged prs
+6/13 repos ready (46%) | 7 error(s) | :mailbox_with_mail: bot triggered 5 times, 46 opened prs, 25 merged prs
 
-:white_check_mark: Velero `v1.16.2` — all 10 repos aligned
+:white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
 :shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-3)
 
 > Latest PR: [velero-plugin-for-aws #169](https://github.com/openshift/velero-plugin-for-aws/pull/169) Wave 3 · **today**
 
-- :construction: [Wave 3 — Plugins and Operator (3/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-37)
+- :construction: [Wave 3 — Plugins and Operator (4/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-47)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.5#construction-wave-5--final-dependents-02)
 
@@ -134,8 +134,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.5*
-5/13 repos ready (38%) | 8 error(s) | :mailbox_with_mail: bot triggered 5 times, 45 opened prs, 24 merged prs
-:white_check_mark: Velero v1.16.2 — all 10 repos aligned
+6/13 repos ready (46%) | 7 error(s) | :mailbox_with_mail: bot triggered 5 times, 46 opened prs, 25 merged prs
+:white_check_mark: Velero v1.16.2 — all 11 repos aligned
 :shield: 3 open CVE fix PR(s)
   • openshift/hypershift-oadp-plugin #310 — Fix 4 CVEs (CVE-2026-46600, CVE-2026-56852, GHSA-hrxh-6v49-42gf, ...)
     https://github.com/openshift/hypershift-oadp-plugin/pull/310
@@ -145,7 +145,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/migtools/oadp-cli/pull/267
 
 :construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (3/7)
+  • Wave 3 — Plugins and Operator (4/7)
   • Wave 4 — Downstream Controllers (0/2)
   • Wave 5 — Final Dependents (0/2)
 
