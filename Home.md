@@ -107,7 +107,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-7/13 repos ready (53%) | 6 error(s) | :mailbox_with_mail: bot triggered 5 times, 47 opened prs, 30 merged prs
+7/13 repos ready (53%) | 6 error(s) | :mailbox_with_mail: bot triggered 5 times, 47 opened prs, 31 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
@@ -124,14 +124,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 - [hypershift-oadp-plugin #310](https://github.com/openshift/hypershift-oadp-plugin/pull/310) — Wave 3 (2026-09-04)
 - [velero-plugin-for-gcp #170](https://github.com/openshift/velero-plugin-for-gcp/pull/170) — Wave 3 (2026-09-07)
 - [oadp-non-admin #355](https://github.com/migtools/oadp-non-admin/pull/355) — Wave 4 (2026-06-30)
-- [openshift-velero-plugin #471](https://github.com/openshift/openshift-velero-plugin/pull/471) — Wave 4 (2026-09-04)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.5*
-7/13 repos ready (53%) | 6 error(s) | :mailbox_with_mail: bot triggered 5 times, 47 opened prs, 30 merged prs
+7/13 repos ready (53%) | 6 error(s) | :mailbox_with_mail: bot triggered 5 times, 47 opened prs, 31 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
 :shield: 1 open CVE fix PR(s)
   • openshift/hypershift-oadp-plugin #310 — Fix 4 CVEs (CVE-2026-46600, CVE-2026-56852, GHSA-hrxh-6v49-42gf, ...)
@@ -149,8 +148,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/openshift/velero-plugin-for-gcp/pull/170
   • oadp-non-admin #355 — Wave 4 (2026-06-30)
     https://github.com/migtools/oadp-non-admin/pull/355
-  • openshift-velero-plugin #471 — Wave 4 (2026-09-04)
-    https://github.com/openshift/openshift-velero-plugin/pull/471
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5
 ```
