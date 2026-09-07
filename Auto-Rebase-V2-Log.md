@@ -1,5 +1,21 @@
 # Auto Rebase Log
 
+## 2026-09-07T05:29:01Z
+
+**Run:** [#72](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/34086565049)
+**Triggered by:** Joeavaikath (workflow_dispatch)
+**Branches:** `oadp-1.5`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `hypershift-oadp-plugin-oadp-1.5` | oadp-1.5 | deps-changed | ✅ Success | [link](https://github.com/openshift/hypershift-oadp-plugin/pull/283) |
+| `velero-plugin-for-aws-oadp-1.5` | oadp-1.5 | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-aws/pull/169) |
+| `velero-plugin-for-gcp-oadp-1.5` | oadp-1.5 | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-gcp/pull/164) |
+
+---
+
 ## 2026-09-04T19:55:56Z
 
 **Run:** [#71](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/33912357849)
