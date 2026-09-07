@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-09-07 14:43 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-07 15:09 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **7/13 repos ready (53%)** | 6 errors
 
@@ -349,17 +349,13 @@ All 11 repos pinned at or after `v1.16.2` (`a60808256d36`)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [oadp-must-gather](https://github.com/openshift/oadp-must-gather/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-5) | [#168](https://github.com/openshift/oadp-must-gather/pull/168) | [✅](https://github.com/oadp-rebasebot/oadp-must-gather/tree/rebase-bot-oadp-1.5) | [1.25.0](https://github.com/openshift/oadp-must-gather/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-must-gather) | 0/6 | — | [2026-09-07](https://quay.io/repository/konveyor/oadp-must-gather?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/oadp-must-gather/blob/oadp-1.5/konflux.Dockerfile) |
+| [oadp-must-gather](https://github.com/openshift/oadp-must-gather/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/oadp-must-gather/tree/rebase-bot-oadp-1.5) | [1.25.0](https://github.com/openshift/oadp-must-gather/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-must-gather) | 0/6 | — | [2026-09-07](https://quay.io/repository/konveyor/oadp-must-gather?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/oadp-must-gather/blob/oadp-1.5/konflux.Dockerfile) |
 | [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.5) | [1.25.0](https://github.com/migtools/oadp-cli/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 0/4 | — | [2026-09-07](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-cli/blob/oadp-1.5/konflux.Dockerfile) |
 
 **oadp-must-gather**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.5): `dccbd51f6a00` → `88e7d48902cf`
   - [`88e7d48902cf`](https://github.com/migtools/oadp-non-admin/commit/88e7d48902cf4b580ba509175ef7d1aa1894c1d0) Fix CVE-2026-46600, CVE-2026-56852 (#384)
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `6138d9b5f589` → `bdb91bda180e`
-  - [`2ac837317f77`](https://github.com/openshift/oadp-operator/commit/2ac837317f777b9d31cfde293c74c86322b13a8a) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
-  - [`980b912ca86d`](https://github.com/openshift/oadp-operator/commit/980b912ca86d21fd7cf7fc4e87904b42078a414e) UPSTREAM: <drop>: Updating go modules
-  - [`4be7d5970a4d`](https://github.com/openshift/oadp-operator/commit/4be7d5970a4d76f3c4f33e28ef3a7294d8779212) Merge pull request #2355 from oadp-rebasebot/rebase-bot-oadp-1.5
-  - [`de8c590f5f98`](https://github.com/openshift/oadp-operator/commit/de8c590f5f983926597e101cfffadbb949aad93d) Merge pull request #2375 from kaovilai/fix-nodeagent-daemonset-notfound-1.5
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `de8c590f5f98` → `bdb91bda180e`
   - [`29b73d97dd78`](https://github.com/openshift/oadp-operator/commit/29b73d97dd787dd4ad56038fdc060d614a19b5bd) Add uploader-type argument to Velero deployment configuration when configuration.args is used.
   - [`0ae22bf5fd54`](https://github.com/openshift/oadp-operator/commit/0ae22bf5fd54ca133d474b67ac72144111dd37f5) UPSTREAM: <drop>: Updating go modules
   - [`53bd53d30bb6`](https://github.com/openshift/oadp-operator/commit/53bd53d30bb6ffa100db297c8598729c74bda3ca) Merge pull request #2441 from oadp-rebasebot/rebase-bot-oadp-1.5
@@ -383,9 +379,7 @@ All 11 repos pinned at or after `v1.16.2` (`a60808256d36`)
   - [`fb64d29dcfc3`](https://github.com/openshift/velero/commit/fb64d29dcfc3c106fcadd1cfc01fd6c9c7eec91b) UPSTREAM: <drop>: update restic @ d10a6abd3 (branch oadp-1.5)
   - [`f3ff5316f42e`](https://github.com/openshift/velero/commit/f3ff5316f42e8383fe78f662c30d8ea504e7c5a9) Merge pull request #563 from oadp-rebasebot/rebase-bot-oadp-1.5
   - [`3fd503971caa`](https://github.com/openshift/velero/commit/3fd503971caa7f879cc0ab1ba09c232e4bfc1393) Merge pull request #574 from oadp-rebasebot/cve-fix/oadp-1.5/20260904-2
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.5): `34ec6f2369c0` → `d10a6abd3b92`
-  - [`b48b643cb6c9`](https://github.com/openshift/restic/commit/b48b643cb6c981765f514942281c52e594586a22) fix multiple CVE's
-  - [`6eb5e211e771`](https://github.com/openshift/restic/commit/6eb5e211e771112f43d389dd757bd4418b217eeb) Merge pull request #64 from weshayutin/oadp15cve
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.5): `6eb5e211e771` → `d10a6abd3b92`
   - [`7bc03c0c08db`](https://github.com/openshift/restic/commit/7bc03c0c08db86d9bd015f6c7b89d2f77650c01d) Fix 3 CVEs
   - [`d10a6abd3b92`](https://github.com/openshift/restic/commit/d10a6abd3b92103f98f06d75c9df3b74dbfb3d24) Merge pull request #66 from oadp-rebasebot/cve-fix/oadp-1.5/20260904-2
 
