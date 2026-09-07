@@ -111,7 +111,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: Velero `v1.16.2` — all 10 repos aligned
 
-:shield: 6 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-6)
+:shield: 5 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-5)
 
 > Latest PR: [velero-plugin-for-legacy-aws #84](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/84) Wave 3 · **2 days ago**
 
@@ -124,7 +124,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 - [kubevirt-velero-plugin #86](https://github.com/migtools/kubevirt-velero-plugin/pull/86) — Wave 3 (2026-09-04)
 - [hypershift-oadp-plugin #310](https://github.com/openshift/hypershift-oadp-plugin/pull/310) — Wave 3 (2026-09-04)
 - [velero-plugin-for-legacy-aws #84](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/84) — Wave 3 (2026-09-04)
-- [velero-plugin-for-microsoft-azure #169](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/169) — Wave 3 (2026-09-04)
 - [velero-plugin-for-gcp #164](https://github.com/openshift/velero-plugin-for-gcp/pull/164) — Wave 3 (2026-08-17)
 - [oadp-non-admin #384](https://github.com/migtools/oadp-non-admin/pull/384) — Wave 4 (2026-09-04)
 - [openshift-velero-plugin #471](https://github.com/openshift/openshift-velero-plugin/pull/471) — Wave 4 (2026-09-04)
@@ -138,13 +137,11 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 *OADP Rebase Status: oadp-1.5*
 4/13 repos ready (30%) | 9 error(s) | :mailbox_with_mail: bot triggered 4 times, 44 opened prs, 22 merged prs
 :white_check_mark: Velero v1.16.2 — all 10 repos aligned
-:shield: 6 open CVE fix PR(s)
+:shield: 5 open CVE fix PR(s)
   • migtools/kubevirt-velero-plugin #86 — Fix 9 CVEs (CVE-2026-25681, CVE-2026-27136, CVE-2026-33814, ...)
     https://github.com/migtools/kubevirt-velero-plugin/pull/86
   • openshift/hypershift-oadp-plugin #310 — Fix 4 CVEs (CVE-2026-46600, CVE-2026-56852, GHSA-hrxh-6v49-42gf, ...)
     https://github.com/openshift/hypershift-oadp-plugin/pull/310
-  • openshift/velero-plugin-for-microsoft-azure #169 — Fix 5 CVEs (CVE-2026-56854, CVE-2026-46600, CVE-2026-56852, ...)
-    https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/169
   • migtools/oadp-non-admin #384 — Fix CVE-2026-46600, CVE-2026-56852
     https://github.com/migtools/oadp-non-admin/pull/384
   • openshift/oadp-must-gather #169 — Fix CVE-2026-46600, CVE-2026-56852
@@ -164,8 +161,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/openshift/hypershift-oadp-plugin/pull/310
   • velero-plugin-for-legacy-aws #84 — Wave 3 (2026-09-04)
     https://github.com/openshift/velero-plugin-for-legacy-aws/pull/84
-  • velero-plugin-for-microsoft-azure #169 — Wave 3 (2026-09-04)
-    https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/169
   • velero-plugin-for-gcp #164 — Wave 3 (2026-08-17)
     https://github.com/openshift/velero-plugin-for-gcp/pull/164
   • oadp-non-admin #384 — Wave 4 (2026-09-04)
