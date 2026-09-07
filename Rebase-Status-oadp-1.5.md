@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-09-07 08:15 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-07 09:15 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **5/13 repos ready (38%)** | 8 errors
 
@@ -385,9 +385,6 @@ All 10 repos pinned at or after `v1.16.2` (`a60808256d36`)
   - [`fb64d29dcfc3`](https://github.com/openshift/velero/commit/fb64d29dcfc3c106fcadd1cfc01fd6c9c7eec91b) UPSTREAM: <drop>: update restic @ d10a6abd3 (branch oadp-1.5)
   - [`f3ff5316f42e`](https://github.com/openshift/velero/commit/f3ff5316f42e8383fe78f662c30d8ea504e7c5a9) Merge pull request #563 from oadp-rebasebot/rebase-bot-oadp-1.5
   - [`3fd503971caa`](https://github.com/openshift/velero/commit/3fd503971caa7f879cc0ab1ba09c232e4bfc1393) Merge pull request #574 from oadp-rebasebot/cve-fix/oadp-1.5/20260904-2
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `6a146e0425c7` → `e46a7a65c7a4`
-  - [`1005649d7ce4`](https://github.com/migtools/kopia/commit/1005649d7ce4139624297da49dd0f1c28c64741d) Fix 21 CVEs
-  - [`e46a7a65c7a4`](https://github.com/migtools/kopia/commit/e46a7a65c7a46ab705f704b3b7ded1e6ab25c51f) Merge pull request #52 from oadp-rebasebot/cve-fix/oadp-1.5/20260904-2
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `7c457d695c37` → `3fd503971caa`
   - [`f97abd880950`](https://github.com/openshift/velero/commit/f97abd88095009889483100eb3be3aa3cb2ab005) Fix OADP 1.5 release branch CI checks
   - [`2382e8198a62`](https://github.com/openshift/velero/commit/2382e8198a625c5cdb81c25c9a50af122d1e4d42) Merge pull request #573 from openshift/ci-fixes/oadp-1.5
@@ -401,6 +398,9 @@ All 10 repos pinned at or after `v1.16.2` (`a60808256d36`)
   - [`6eb5e211e771`](https://github.com/openshift/restic/commit/6eb5e211e771112f43d389dd757bd4418b217eeb) Merge pull request #64 from weshayutin/oadp15cve
   - [`7bc03c0c08db`](https://github.com/openshift/restic/commit/7bc03c0c08db86d9bd015f6c7b89d2f77650c01d) Fix 3 CVEs
   - [`d10a6abd3b92`](https://github.com/openshift/restic/commit/d10a6abd3b92103f98f06d75c9df3b74dbfb3d24) Merge pull request #66 from oadp-rebasebot/cve-fix/oadp-1.5/20260904-2
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `6a146e0425c7` → `e46a7a65c7a4`
+  - [`1005649d7ce4`](https://github.com/migtools/kopia/commit/1005649d7ce4139624297da49dd0f1c28c64741d) Fix 21 CVEs
+  - [`e46a7a65c7a4`](https://github.com/migtools/kopia/commit/e46a7a65c7a46ab705f704b3b7ded1e6ab25c51f) Merge pull request #52 from oadp-rebasebot/cve-fix/oadp-1.5/20260904-2
 
 **oadp-cli**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `6138d9b5f589` → `bdb91bda180e`
