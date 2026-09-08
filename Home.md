@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-4/19 repos ready (21%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 6 times, 14 opened prs, 18 merged prs
+4/19 repos ready (21%) | 23 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 6 times, 14 opened prs, 18 merged prs
 
 :white_check_mark: No open CVE fix PRs
 
@@ -29,7 +29,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-4/19 repos ready (21%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 6 times, 14 opened prs, 18 merged prs
+4/19 repos ready (21%) | 23 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 6 times, 14 opened prs, 18 merged prs
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
@@ -107,21 +107,25 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-13/13 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+12/13 repos ready (92%) | 1 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
+- :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-67)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.5*
-13/13 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+12/13 repos ready (92%) | 1 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
 :white_check_mark: No open CVE fix PRs
+
+:construction: Waves needing attention:
+  • Wave 3 — Plugins and Operator (6/7)
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5
 ```
