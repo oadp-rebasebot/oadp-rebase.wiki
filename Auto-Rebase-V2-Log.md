@@ -1,5 +1,19 @@
 # Auto Rebase Log
 
+## 2026-09-08T20:27:51Z
+
+**Run:** [#76](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/34274293189)
+**Triggered by:** Joeavaikath (workflow_dispatch)
+**Branches:** `oadp-1.5`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kubevirt-velero-plugin-oadp-1.5` | oadp-1.5 | upstream-changed | ✅ Success | [link](https://github.com/migtools/kubevirt-velero-plugin/pull/90) |
+
+---
+
 ## 2026-09-08T20:20:50Z
 
 **Run:** [#75](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/34273840652)
