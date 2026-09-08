@@ -58,13 +58,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-4/18 repos ready (22%) | 14 error(s) | :mailbox_with_mail: bot triggered 5 times, 26 opened prs, 25 merged prs
+4/18 repos ready (22%) | 14 error(s) | :mailbox_with_mail: bot triggered 5 times, 26 opened prs, 27 merged prs
 
-:construction: Velero `v1.18.3-rc.1` — 11/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
+:construction: Velero `v1.18.3-rc.1` — 13/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [kubevirt-datamover-plugin #56](https://github.com/migtools/kubevirt-datamover-plugin/pull/56) Wave 5 · **7 days ago**
+> Latest PR: [oadp-must-gather #164](https://github.com/openshift/oadp-must-gather/pull/164) Wave 5 · **7 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (1/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-17)
@@ -74,16 +74,14 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 **Open rebase PRs:**
 
 - [oadp-must-gather #164](https://github.com/openshift/oadp-must-gather/pull/164) — Wave 5 (2026-09-01)
-- [oadp-cli #260](https://github.com/migtools/oadp-cli/pull/260) — Wave 5 (2026-09-01)
-- [kubevirt-datamover-plugin #56](https://github.com/migtools/kubevirt-datamover-plugin/pull/56) — Wave 5 (2026-09-01)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-4/18 repos ready (22%) | 14 error(s) | :mailbox_with_mail: bot triggered 5 times, 26 opened prs, 25 merged prs
-:construction: Velero v1.18.3-rc.1 — 11/14 repos aligned
+4/18 repos ready (22%) | 14 error(s) | :mailbox_with_mail: bot triggered 5 times, 26 opened prs, 27 merged prs
+:construction: Velero v1.18.3-rc.1 — 13/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
@@ -95,10 +93,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 :memo: Open rebase PRs:
   • oadp-must-gather #164 — Wave 5 (2026-09-01)
     https://github.com/openshift/oadp-must-gather/pull/164
-  • oadp-cli #260 — Wave 5 (2026-09-01)
-    https://github.com/migtools/oadp-cli/pull/260
-  • kubevirt-datamover-plugin #56 — Wave 5 (2026-09-01)
-    https://github.com/migtools/kubevirt-datamover-plugin/pull/56
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
