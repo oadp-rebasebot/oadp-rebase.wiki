@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-08 17:10 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-08 17:40 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/18 repos ready (22%)** | 14 errors
 
@@ -8,22 +8,24 @@ _Generated 2026-09-08 17:10 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 11/14 repos at or after `v1.18.3-rc.1` (`6e8f61c35f5c`)
 
-| Repo | Pinned Commit | Status |
-| --- | --- | :---: |
-| [migtools/kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: |
-| [migtools/oadp-cli](https://github.com/migtools/oadp-cli) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: |
-| [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: |
-| [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: |
-| [migtools/kubevirt-velero-plugin](https://github.com/migtools/kubevirt-velero-plugin) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :white_check_mark: |
-| [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: |
-| [migtools/oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: |
-| [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: |
-| [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: |
-| [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: |
-| [openshift/velero-plugin-for-aws](https://github.com/openshift/velero-plugin-for-aws) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: |
-| [openshift/velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: |
-| [openshift/velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: |
-| [openshift/velero-plugin-for-microsoft-azure](https://github.com/openshift/velero-plugin-for-microsoft-azure) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: |
+Latest `openshift/velero` commit: `e81ee90062e6`
+
+| Repo | Pinned Commit | Tag | Latest |
+| --- | --- | :---: | :---: |
+| [migtools/kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: | :x: |
+| [migtools/oadp-cli](https://github.com/migtools/oadp-cli) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: | :x: |
+| [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :x: | :x: |
+| [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: | :x: |
+| [migtools/kubevirt-velero-plugin](https://github.com/migtools/kubevirt-velero-plugin) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :white_check_mark: | :white_check_mark: |
+| [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: | :x: |
+| [migtools/oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: | :x: |
+| [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: | :x: |
+| [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: | :x: |
+| [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: | :x: |
+| [openshift/velero-plugin-for-aws](https://github.com/openshift/velero-plugin-for-aws) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: | :x: |
+| [openshift/velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: | :x: |
+| [openshift/velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: | :x: |
+| [openshift/velero-plugin-for-microsoft-azure](https://github.com/openshift/velero-plugin-for-microsoft-azure) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :white_check_mark: | :x: |
 
 
 ### :white_check_mark: No open CVE fix PRs
@@ -391,6 +393,9 @@ _Generated 2026-09-08 17:10 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f761217094a2d50e9c41989837b7a933a1) Merge pull request #551 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`4c6ad49e6179`](https://github.com/openshift/velero/commit/4c6ad49e6179fc41abe34b2d4672ba6b351a6e6e) Add PrasadJoshi12 as approver and reviewer
   - [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6e01f3bf5f61ef4d70aacc11a9494) Merge pull request #571 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `9ee940e2e48c` → `9d3c597548ee`
+  - [`9de4e322ed0b`](https://github.com/migtools/kopia/commit/9de4e322ed0bada6bfdd7176bc75c35500943766) Add PrasadJoshi12 as approver and reviewer
+  - [`9d3c597548ee`](https://github.com/migtools/kopia/commit/9d3c597548ee32aef8936fe22e9518bc695b2e83) Merge pull request #50 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6-kopia
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `9bb8423aba58` → `e81ee90062e6`
   - [`25402b620981`](https://github.com/openshift/velero/commit/25402b6209817369f26d906b0a9147d7113eba23) [1.18] Deprecate inactive maintained packages (#9912)
   - [`89e8642d3d92`](https://github.com/openshift/velero/commit/89e8642d3d921aae36cc26f2b59c959c1ecf4420) Fix PodVolumeBackup metadata loss on fs-backup timeout (#9995)
@@ -547,9 +552,6 @@ _Generated 2026-09-08 17:10 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f761217094a2d50e9c41989837b7a933a1) Merge pull request #551 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`4c6ad49e6179`](https://github.com/openshift/velero/commit/4c6ad49e6179fc41abe34b2d4672ba6b351a6e6e) Add PrasadJoshi12 as approver and reviewer
   - [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6e01f3bf5f61ef4d70aacc11a9494) Merge pull request #571 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `9ee940e2e48c` → `9d3c597548ee`
-  - [`9de4e322ed0b`](https://github.com/migtools/kopia/commit/9de4e322ed0bada6bfdd7176bc75c35500943766) Add PrasadJoshi12 as approver and reviewer
-  - [`9d3c597548ee`](https://github.com/migtools/kopia/commit/9d3c597548ee32aef8936fe22e9518bc695b2e83) Merge pull request #50 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6-kopia
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `b85b84a03536` → `25e079bce7ab`
