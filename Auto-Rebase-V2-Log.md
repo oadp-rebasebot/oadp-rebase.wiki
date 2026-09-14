@@ -1,5 +1,35 @@
 # Auto Rebase Log
 
+## 2026-09-14T18:38:49Z
+
+**Run:** [#78](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/34881651815)
+**Triggered by:** weshayutin (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** false
+**Overall result:** failure
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kopia-oadp-1.6` | oadp-1.6 | wave1-always | ❌ Failed (rc=125) | — |
+| `filebrowser-oadp-1.6` | oadp-1.6 | wave1-always | ❌ Failed (rc=125) | — |
+| `oadp-vmdp-oadp-1.6` | oadp-1.6 | wave1-always | ❌ Failed (rc=125) | — |
+| `velero-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+| `hypershift-oadp-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+| `oadp-operator-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+| `velero-plugin-for-aws-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+| `velero-plugin-for-legacy-aws-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+| `velero-plugin-for-microsoft-azure-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+| `velero-plugin-for-gcp-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+| `oadp-non-admin-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+| `openshift-velero-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+| `kubevirt-datamover-controller-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+| `oadp-vm-file-restore-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+| `oadp-must-gather-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+| `oadp-cli-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+| `kubevirt-datamover-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=125) | — |
+
+---
+
 ## 2026-09-09T15:52:40Z
 
 **Run:** [#77](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/34372773618)
