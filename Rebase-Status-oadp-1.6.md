@@ -1,8 +1,8 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-21 21:09 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-21 21:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
-**3/18 repos ready (16%)** | 17 errors
+**4/18 repos ready (22%)** | 15 errors
 
 ### :construction: Velero Tag Alignment
 
@@ -31,26 +31,14 @@ Latest `openshift/velero` commit: `e3e1ec2dc05d`
 ### :white_check_mark: No open CVE fix PRs
 
 
-## :construction: Wave 1 — Independent Dependencies (2/3)
+## :white_check_mark: Wave 1 — Independent Dependencies (3/3)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Upstream | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [kopia](https://github.com/migtools/kopia/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v0.22.3-velero-patch](https://github.com/project-velero/kopia/tree/v0.22.3-velero-patch) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kopia-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kopia-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/kopia/tree/rebase-bot-oadp-1.6) | ✅ | [1.25.0](https://github.com/migtools/kopia/blob/oadp-1.6/go.mod) | — | ✅ | ✅ | — | — |
 | [restic](https://github.com/openshift/restic/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | | — | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP |
-| [filebrowser](https://github.com/migtools/filebrowser/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v2.63.23](https://github.com/filebrowser/filebrowser/tree/v2.63.23) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-filebrowser-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-filebrowser-oadp-1-6) | [#41](https://github.com/migtools/filebrowser/pull/41) | [✅](https://github.com/oadp-rebasebot/filebrowser/tree/rebase-bot-oadp-1.6) | diverged | [1.25.0](https://github.com/migtools/filebrowser/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/filebrowser) | ✅ | 8 | [2026-09-21](https://quay.io/repository/konveyor/oadp-vmfr-access-filebrowser?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/filebrowser/blob/oadp-1.6/konflux.Dockerfile) |
+| [filebrowser](https://github.com/migtools/filebrowser/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v2.63.23](https://github.com/filebrowser/filebrowser/tree/v2.63.23) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-filebrowser-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-filebrowser-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/filebrowser/tree/rebase-bot-oadp-1.6) | ✅ | [1.25.0](https://github.com/migtools/filebrowser/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/filebrowser) | ✅ | ✅ | [2026-09-21](https://quay.io/repository/konveyor/oadp-vmfr-access-filebrowser?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/filebrowser/blob/oadp-1.6/konflux.Dockerfile) |
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-1.6](https://github.com/migtools/kopia/tree/oadp-1.6) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-1.6) | ✅ | [1.25.0](https://github.com/migtools/oadp-vmdp/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | ✅ | [2026-09-21](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vmdp/blob/oadp-1.6/konflux.Dockerfile) |
-
-**filebrowser**
-- :chart_with_downwards_trend: `github.com/jellydator/ttlcache/v3`: `v3.4.0` → `v3.4.1`
-- :chart_with_downwards_trend: `github.com/shirou/gopsutil/v4`: `v4.26.5` → `v4.26.6`
-- :chart_with_downwards_trend: `golang.org/x/image`: `v0.42.0` → `v0.44.0`
-- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.40.0` → `v0.42.0`
-- :chart_with_downwards_trend: `github.com/redis/go-redis/v9`: `v9.20.1` → `v9.21.0`
-- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
-- :chart_with_downwards_trend: `go.etcd.io/bbolt`: `v1.4.3` → `v1.5.0`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
-- :x: upstream https://github.com/filebrowser/filebrowser:v2.63.23 has commits not in migtools/filebrowser:oadp-1.6
-- :x: 8 direct deps downgraded vs upstream
 
 ## :white_check_mark: Wave 2 — Velero Integration (1/1)
 
@@ -1417,6 +1405,9 @@ Latest `openshift/velero` commit: `e3e1ec2dc05d`
   - [`e76cd65f3225`](https://github.com/openshift/velero/commit/e76cd65f322528d432475f4b605e7ce2c3a0e566) Add PrasadJoshi12 as approver and reviewer
   - [`fbc0c336a657`](https://github.com/openshift/velero/commit/fbc0c336a6577fe3207f2f3f981dd122ce8245af) UPSTREAM: <drop>: Updating go modules
   - [`e3e1ec2dc05d`](https://github.com/openshift/velero/commit/e3e1ec2dc05d91c18d55eddafcf59c775e2321b0) Merge pull request #576 from oadp-rebasebot/rebase-bot-oadp-1.6
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `9ee940e2e48c` → `9d3c597548ee`
+  - [`9de4e322ed0b`](https://github.com/migtools/kopia/commit/9de4e322ed0bada6bfdd7176bc75c35500943766) Add PrasadJoshi12 as approver and reviewer
+  - [`9d3c597548ee`](https://github.com/migtools/kopia/commit/9d3c597548ee32aef8936fe22e9518bc695b2e83) Merge pull request #50 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6-kopia
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `9bb8423aba58` → `e3e1ec2dc05d`
   - [`25402b620981`](https://github.com/openshift/velero/commit/25402b6209817369f26d906b0a9147d7113eba23) [1.18] Deprecate inactive maintained packages (#9912)
   - [`89e8642d3d92`](https://github.com/openshift/velero/commit/89e8642d3d921aae36cc26f2b59c959c1ecf4420) Fix PodVolumeBackup metadata loss on fs-backup timeout (#9995)
@@ -1658,9 +1649,6 @@ Latest `openshift/velero` commit: `e3e1ec2dc05d`
   - [`e76cd65f3225`](https://github.com/openshift/velero/commit/e76cd65f322528d432475f4b605e7ce2c3a0e566) Add PrasadJoshi12 as approver and reviewer
   - [`fbc0c336a657`](https://github.com/openshift/velero/commit/fbc0c336a6577fe3207f2f3f981dd122ce8245af) UPSTREAM: <drop>: Updating go modules
   - [`e3e1ec2dc05d`](https://github.com/openshift/velero/commit/e3e1ec2dc05d91c18d55eddafcf59c775e2321b0) Merge pull request #576 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `9ee940e2e48c` → `9d3c597548ee`
-  - [`9de4e322ed0b`](https://github.com/migtools/kopia/commit/9de4e322ed0bada6bfdd7176bc75c35500943766) Add PrasadJoshi12 as approver and reviewer
-  - [`9d3c597548ee`](https://github.com/migtools/kopia/commit/9d3c597548ee32aef8936fe22e9518bc695b2e83) Merge pull request #50 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6-kopia
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `25e079bce7ab` → `24ca6dd477bd`
