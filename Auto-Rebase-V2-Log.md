@@ -1,5 +1,35 @@
 # Auto Rebase Log
 
+## 2026-09-21T12:47:43Z
+
+**Run:** [#80](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/35598372193)
+**Triggered by:** weshayutin (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** false
+**Overall result:** failure
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kopia-oadp-1.6` | oadp-1.6 | wave1-always | ❌ Failed (rc=1) | — |
+| `filebrowser-oadp-1.6` | oadp-1.6 | wave1-always | ✅ Success | — |
+| `oadp-vmdp-oadp-1.6` | oadp-1.6 | wave1-always | ❌ Failed (rc=1) | — |
+| `velero-oadp-1.6` | oadp-1.6 | upstream-changed | ❌ Failed (rc=1) | — |
+| `hypershift-oadp-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/hypershift-oadp-plugin/pull/313) |
+| `oadp-operator-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/oadp-operator/pull/2459) |
+| `velero-plugin-for-aws-oadp-1.6` | oadp-1.6 | upstream-changed | ❌ Failed (rc=1) | — |
+| `velero-plugin-for-legacy-aws-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/85) |
+| `velero-plugin-for-microsoft-azure-oadp-1.6` | oadp-1.6 | upstream-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/171) |
+| `velero-plugin-for-gcp-oadp-1.6` | oadp-1.6 | upstream-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-gcp/pull/171) |
+| `oadp-non-admin-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/migtools/oadp-non-admin/pull/386) |
+| `openshift-velero-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/openshift-velero-plugin/pull/479) |
+| `kubevirt-datamover-controller-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/migtools/kubevirt-datamover-controller/pull/240) |
+| `oadp-vm-file-restore-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/migtools/oadp-vm-file-restore/pull/109) |
+| `oadp-must-gather-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/oadp-must-gather/pull/164) |
+| `oadp-cli-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/migtools/oadp-cli/pull/272) |
+| `kubevirt-datamover-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/migtools/kubevirt-datamover-plugin/pull/65) |
+
+---
+
 ## 2026-09-21T11:45:54Z
 
 **Run:** [#79](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/35595649715)
