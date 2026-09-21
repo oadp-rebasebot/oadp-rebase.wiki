@@ -58,13 +58,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-3/18 repos ready (16%) | 18 error(s) | :mailbox_with_mail: bot triggered 9 times, 40 opened prs, 33 merged prs
+3/18 repos ready (16%) | 17 error(s) | :mailbox_with_mail: bot triggered 9 times, 40 opened prs, 34 merged prs
 
 :construction: Velero `v1.18.3` — 0/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [kubevirt-velero-plugin #91](https://github.com/migtools/kubevirt-velero-plugin/pull/91) Wave 3 · **today**
+> Latest PR: [filebrowser #41](https://github.com/migtools/filebrowser/pull/41) Wave 1 · **today**
 
 - :construction: [Wave 1 — Independent Dependencies (2/3)](Rebase-Status-oadp-1.6#construction-wave-1--independent-dependencies-23)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
@@ -74,7 +74,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 **Open rebase PRs:**
 
 - [filebrowser #41](https://github.com/migtools/filebrowser/pull/41) — Wave 1 (2026-09-21)
-- [kubevirt-velero-plugin #91](https://github.com/migtools/kubevirt-velero-plugin/pull/91) — Wave 3 (2026-09-21)
 - [hypershift-oadp-plugin #313](https://github.com/openshift/hypershift-oadp-plugin/pull/313) — Wave 3 (2026-09-21)
 - [oadp-operator #2459](https://github.com/openshift/oadp-operator/pull/2459) — Wave 3 (2026-09-21)
 - [velero-plugin-for-legacy-aws #85](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/85) — Wave 3 (2026-09-21)
@@ -88,7 +87,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-3/18 repos ready (16%) | 18 error(s) | :mailbox_with_mail: bot triggered 9 times, 40 opened prs, 33 merged prs
+3/18 repos ready (16%) | 17 error(s) | :mailbox_with_mail: bot triggered 9 times, 40 opened prs, 34 merged prs
 :construction: Velero v1.18.3 — 0/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -101,8 +100,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 :memo: Open rebase PRs:
   • filebrowser #41 — Wave 1 (2026-09-21)
     https://github.com/migtools/filebrowser/pull/41
-  • kubevirt-velero-plugin #91 — Wave 3 (2026-09-21)
-    https://github.com/migtools/kubevirt-velero-plugin/pull/91
   • hypershift-oadp-plugin #313 — Wave 3 (2026-09-21)
     https://github.com/openshift/hypershift-oadp-plugin/pull/313
   • oadp-operator #2459 — Wave 3 (2026-09-21)
