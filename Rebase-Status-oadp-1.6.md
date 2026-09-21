@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-21 14:26 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-21 14:54 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **2/18 repos ready (11%)** | 23 errors
 
@@ -41,13 +41,13 @@ Latest `openshift/velero` commit: `e81ee90062e6`
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-1.6](https://github.com/migtools/kopia/tree/oadp-1.6) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-1.6) | ✅ | [1.25.0](https://github.com/migtools/oadp-vmdp/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | ✅ | [2026-09-21](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vmdp/blob/oadp-1.6/konflux.Dockerfile) |
 
 **filebrowser**
+- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.40.0` → `v0.42.0`
 - :chart_with_downwards_trend: `github.com/shirou/gopsutil/v4`: `v4.26.5` → `v4.26.6`
+- :chart_with_downwards_trend: `github.com/redis/go-redis/v9`: `v9.20.1` → `v9.21.0`
+- :chart_with_downwards_trend: `go.etcd.io/bbolt`: `v1.4.3` → `v1.5.0`
 - :chart_with_downwards_trend: `golang.org/x/image`: `v0.42.0` → `v0.44.0`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
-- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.40.0` → `v0.42.0`
 - :chart_with_downwards_trend: `github.com/jellydator/ttlcache/v3`: `v3.4.0` → `v3.4.1`
-- :chart_with_downwards_trend: `go.etcd.io/bbolt`: `v1.4.3` → `v1.5.0`
-- :chart_with_downwards_trend: `github.com/redis/go-redis/v9`: `v9.20.1` → `v9.21.0`
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
 - :x: upstream https://github.com/filebrowser/filebrowser:v2.63.23 has commits not in migtools/filebrowser:oadp-1.6
 - :x: 8 direct deps downgraded vs upstream
