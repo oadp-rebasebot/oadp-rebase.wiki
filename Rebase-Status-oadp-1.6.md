@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-22 14:10 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-22 15:10 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/18 repos ready (22%)** | 14 errors
 
@@ -18,7 +18,7 @@ Latest `openshift/velero` commit: `e3e1ec2dc05d`
 | [migtools/oadp-cli](https://github.com/migtools/oadp-cli) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :x: | :x: |
 | [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :x: | :x: |
 | [migtools/oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :x: | :x: |
-| [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f76121) | :x: | :x: |
+| [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :x: | :x: |
 | [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :x: | :x: |
 | [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :x: | :x: |
 | [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :x: | :x: |
@@ -161,14 +161,12 @@ Latest `openshift/velero` commit: `e3e1ec2dc05d`
   - [`e3e1ec2dc05d`](https://github.com/openshift/velero/commit/e3e1ec2dc05d91c18d55eddafcf59c775e2321b0) Merge pull request #576 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **hypershift-oadp-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `2561b5f76121` → `e3e1ec2dc05d`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `e3e1ec2dc05d`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
   - [`d7025edf8325`](https://github.com/openshift/velero/commit/d7025edf83258e649fd3154d3b27769db76c25ce) Merge branch 'release-1.18' into backport-10464-to-release-1.18
   - [`0fe080edc67a`](https://github.com/openshift/velero/commit/0fe080edc67a0c902abbbe17ca9b454042864a44) Merge pull request #10474 from chlins/backport-10464-to-release-1.18
-  - [`4c6ad49e6179`](https://github.com/openshift/velero/commit/4c6ad49e6179fc41abe34b2d4672ba6b351a6e6e) Add PrasadJoshi12 as approver and reviewer
-  - [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6e01f3bf5f61ef4d70aacc11a9494) Merge pull request #571 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6
   - [`31acdc02d83f`](https://github.com/openshift/velero/commit/31acdc02d83fe26d0e0bc47baf422c875d887e77) Bump Golang and dependencies versions. (#10489)
   - [`1433dc2717bb`](https://github.com/openshift/velero/commit/1433dc2717bb87580366d3792af862ba083e3b3e) update 1.18.3 changelog
   - [`cd3fd10b093d`](https://github.com/openshift/velero/commit/cd3fd10b093dad32ee284e27fcba4e9073c9c94b) Merge pull request #10498 from Lyndon-Li/release-1.18
