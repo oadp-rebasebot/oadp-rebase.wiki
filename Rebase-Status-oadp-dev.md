@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-09-22 01:20 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-22 02:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/19 repos ready (21%)** | 23 errors | 2 warnings
 
@@ -21,10 +21,10 @@ _Generated 2026-09-22 01:20 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :warning: could not compare upstream https://github.com/project-velero/kopia:$UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO: GitHub API /repos/project-velero/kopia/compare/$UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO...migtools:oadp-dev returned 404
 
 **filebrowser**
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
+- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
 - :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
-- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :x: upstream https://github.com/filebrowser/filebrowser:master has commits not in migtools/filebrowser:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
@@ -40,11 +40,11 @@ _Generated 2026-09-22 01:20 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`8961a5c645c9`](https://github.com/migtools/kopia/commit/8961a5c645c9978ebfcc47b7d363de697a59966c) Merge pull request #45 from redhat-chai-bot/remove-inactive-owners-kopia
   - [`c6984fee2766`](https://github.com/migtools/kopia/commit/c6984fee2766f25fd3712164d025a87e6ccd76a8) Add PrasadJoshi12 as approver and reviewer
   - [`9484815ab194`](https://github.com/migtools/kopia/commit/9484815ab194b4a62dc24d0ab643e523c6c250b6) Merge pull request #49 from redhat-chai-bot/add-PrasadJoshi12-owners-kopia
-- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.46.0` → `v0.47.0`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.37.0` → `v0.41.0`
 - :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.82.1` → `v1.83.2`
-- :chart_with_downwards_trend: `google.golang.org/protobuf`: `v1.36.12-0.20260120151049-f2248ac996af` → `v1.36.12`
 - :chart_with_downwards_trend: `golang.org/x/mod`: `v0.36.0` → `v0.40.0`
+- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.46.0` → `v0.47.0`
+- :chart_with_downwards_trend: `google.golang.org/protobuf`: `v1.36.12-0.20260120151049-f2248ac996af` → `v1.36.12`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.37.0` → `v0.41.0`
 - :x: upstream https://github.com/velero-io/velero:main has commits not in openshift/velero:oadp-dev
 - :x: 5 direct deps downgraded vs upstream
 
@@ -1797,7 +1797,7 @@ _Generated 2026-09-22 01:20 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | — | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-09-22](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `110aad0fbb45` → `52d7987f63ae`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `110aad0fbb45` → `1435209a30b3`
   - [`63b25d8c364d`](https://github.com/openshift/oadp-operator/commit/63b25d8c364d177374b4f4074ff2d4b037f6cec5) Add uploader-type argument to Velero deployment configuration when configuration.args is used.
   - [`d17bb5840e0a`](https://github.com/openshift/oadp-operator/commit/d17bb5840e0ac99b341d9768997f6c16ad39c50d) add some basic doc re: kopia incremental backup sizes
   - [`6daf24d003f0`](https://github.com/openshift/oadp-operator/commit/6daf24d003f0a798edc53d837a79ff7d94bc0a51) need an install path for latest openshift-virt in upstream
@@ -1956,15 +1956,25 @@ _Generated 2026-09-22 01:20 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`516bef721162`](https://github.com/openshift/oadp-operator/commit/516bef7211628e319a05246e8304e2165634b542) fix(virt-kdm-e2e): surface DataUpload poll read errors instead of swallowing them
   - [`a8ce759a3913`](https://github.com/openshift/oadp-operator/commit/a8ce759a3913746c69330a0c27096d5bfebd68d3) fix(nodeagent): propagate PodConfig.PriorityClassName to node-agent ConfigMap
   - [`6658eb58d2cc`](https://github.com/openshift/oadp-operator/commit/6658eb58d2cc0dd04d48aebb26a39803dd3061b8) OADP-6065: auto-detect AWS region for CloudStorage-backed BSLs
+  - [`9733a023f6b9`](https://github.com/openshift/oadp-operator/commit/9733a023f6b956ddd0436df764a1b61f81bf5dab) fix(bsl): create Secret from inline CACert and use CACertRef for cert rotation
   - [`329fcef5c662`](https://github.com/openshift/oadp-operator/commit/329fcef5c66233372799cda9eab237af64bd19f1) Address CodeRabbit review on PR#2453
   - [`bfa71e522a0b`](https://github.com/openshift/oadp-operator/commit/bfa71e522a0bd94bf29ad8dace568cca06bccce7) Merge pull request #2450 from kaovilai/fix/kdm-e2e-flake-fixes
+  - [`98ca1713fed9`](https://github.com/openshift/oadp-operator/commit/98ca1713fed9d47a59d8219903df6d8cdef5d9f4) fix(test): avoid import-shadowing of scheme package in new CACert secret test
   - [`61590d413d5d`](https://github.com/openshift/oadp-operator/commit/61590d413d5dc3b1ea3063f7a9e0b40eaa2ea209) Always rebuild BSL config from CloudStorage CR, not conditionally
+  - [`7e723b4dc700`](https://github.com/openshift/oadp-operator/commit/7e723b4dc7002e6887f78e6f83656ccf71ed6d3f) fix(bsl): guard CACert secret against foreign ownership, propagate CACertRef resolution errors
   - [`d8f371426e13`](https://github.com/openshift/oadp-operator/commit/d8f371426e13ce18cd5cc6d8b1d527380c449148) Preserve nil BSL config when no source provides configuration
+  - [`48e860c7943a`](https://github.com/openshift/oadp-operator/commit/48e860c7943ac006fd431924f1ea85c795a6427d) fix(bsl): make CACertRef precedence consistent across both CA cert consumers
+  - [`c9118d53594a`](https://github.com/openshift/oadp-operator/commit/c9118d53594a56b29d41ce68b1e4122b797c4784) docs(api): mark inline CACert deprecated in favor of CACertRef
+  - [`353fb80edfa8`](https://github.com/openshift/oadp-operator/commit/353fb80edfa8d116948ee3a955960c04c256ddfb) test(e2e): cover CACertRef alongside legacy CACert, add CloudStorage BSL coverage
   - [`eeb7a8b2e235`](https://github.com/openshift/oadp-operator/commit/eeb7a8b2e235ae8915e2c9a547b98e82a96140c4) Grant VMFR controller PVC delete permission
   - [`25e09ea7edb0`](https://github.com/openshift/oadp-operator/commit/25e09ea7edb0b6ecd6e870fed920386317e43a3f) Merge pull request #2456 from shubham-pampattiwar/fix/oadp-7467-vmfr-pvc-cleanup-rbac
+  - [`081f2b811202`](https://github.com/openshift/oadp-operator/commit/081f2b81120256656d2cd38d76a8ea8f32a2e601) test(e2e): set uploaderType in CloudStorage CACert E2E DPA spec
+  - [`0e160944cc3a`](https://github.com/openshift/oadp-operator/commit/0e160944cc3a0a82254a00aea25496011a8fb881) test(e2e): set CloudStorage prefix in CACert E2E DPA spec
+  - [`dd604a080ec6`](https://github.com/openshift/oadp-operator/commit/dd604a080ec6898b851ef3e0371cf65fffda4119) fix(e2e): set Default=true on CloudStorage cacert BSL
   - [`a34d3a46d0fa`](https://github.com/openshift/oadp-operator/commit/a34d3a46d0fa3b16bc1d5a8563c211ca7f914dad) Merge pull request #2452 from kaovilai/fix/OADP-7984-priorityclassname-configmap
   - [`1e8b32b59737`](https://github.com/openshift/oadp-operator/commit/1e8b32b59737dba150298fe9ae6904f41792a8ee) Merge pull request #2453 from kaovilai/fix/OADP-6065-bsl-region-detection-no-vsl
   - [`52d7987f63ae`](https://github.com/openshift/oadp-operator/commit/52d7987f63aee6110351ff6544cfea3d3bce7ceb) OADP-8830: use correct selector for non-admin controller policy (#2458)
+  - [`1435209a30b3`](https://github.com/openshift/oadp-operator/commit/1435209a30b38ad03d9030a925a2ac4b70e03f44) Merge pull request #2454 from kaovilai/OADP-8056-cacertref
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `2091b09b93bb` → `f87c340d4365`
   - [`b9d9dcfc3855`](https://github.com/openshift/velero/commit/b9d9dcfc385583d98fec0f7c1722344168c25327) Add integration test for updateTotalBackupMetric resync
   - [`4ea38216f5d1`](https://github.com/openshift/velero/commit/4ea38216f5d1e09a400c30e3e5977ba0dfb76346) Address review feedback: use DeleteLabelValues, extract resync method
@@ -3027,17 +3037,7 @@ _Generated 2026-09-22 01:20 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ea5836d1776b`](https://github.com/migtools/oadp-non-admin/commit/ea5836d1776b4c377836bfb25db13e23a62e5a03) Merge pull request #377 from SharoonAustin06/OADP-7895
   - [`a61a107b0329`](https://github.com/migtools/oadp-non-admin/commit/a61a107b0329856b687e499c96497c8e2be59357) Add PrasadJoshi12 as approver and reviewer
   - [`924e93be7f1e`](https://github.com/migtools/oadp-non-admin/commit/924e93be7f1ede4894ca8b174f4d9c164aedb543) Merge pull request #380 from redhat-chai-bot/add-PrasadJoshi12-owners
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d68148204751` → `52d7987f63ae`
-  - [`49b9f2f52b29`](https://github.com/openshift/oadp-operator/commit/49b9f2f52b294e341de1890a1f28e1ee55140cde) docs: add usage example for catalog-fbc-build target
-  - [`5997aa029e31`](https://github.com/openshift/oadp-operator/commit/5997aa029e314fdb8049ccfd818cf22c882281f4) docs: add on-cluster install instructions for catalog-fbc-build
-  - [`b41a7df0127c`](https://github.com/openshift/oadp-operator/commit/b41a7df0127c5d13af6c9fe17db1c7a9c9bbe6ca) docs: clarify OLMv0 vs OLMv1 usage in Dockerfile.catalog
-  - [`29bcf340e1e8`](https://github.com/openshift/oadp-operator/commit/29bcf340e1e8250a4e2a98f210ca87dbd42614f6) fix: move OPM_VERSION comment to separate line
-  - [`d2091b8d27e6`](https://github.com/openshift/oadp-operator/commit/d2091b8d27e6b975144e8ec2bed69b3252d3ae3e) OADP-7943: Fix DPA annotation changes not triggering reconciliation
-  - [`935b4b19460e`](https://github.com/openshift/oadp-operator/commit/935b4b19460ea4fcafbd7cc3532baf3fc04edae0) Merge pull request #2151 from sseago/restore-design
-  - [`e560c60ae9d4`](https://github.com/openshift/oadp-operator/commit/e560c60ae9d46bb9921e8c51da91a39008379264) docs: fix Table of Contents numbering in README
-  - [`20ed8ac707b3`](https://github.com/openshift/oadp-operator/commit/20ed8ac707b3570b39035d62945d1a6746afef6a) Merge pull request #2210 from redhat-chai-bot/chai-bot/readme-toc-numbering
-  - [`4300dc045fea`](https://github.com/openshift/oadp-operator/commit/4300dc045feaf2d8e98420579e2d75ca508f46af) Merge pull request #2204 from kaovilai/fbc-catalog-dockerfile
-  - [`334f12bdd22c`](https://github.com/openshift/oadp-operator/commit/334f12bdd22cc002e20173b696cc0e8e9fece62d) disable early frequent polling by default (#2213)
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d68148204751` → `1435209a30b3`
   - [`627d54e6a5ba`](https://github.com/openshift/oadp-operator/commit/627d54e6a5bad8ea8d74f2c7143f5101e3bb84c8) docs for windows vss frequent polling (#2222)
   - [`4dc72e213487`](https://github.com/openshift/oadp-operator/commit/4dc72e2134874309dddbb07eeecd37124601fde5) public velero ref 1.18.1 to match openshift/velero replace
   - [`ee1c692ed91e`](https://github.com/openshift/oadp-operator/commit/ee1c692ed91eb0d26c9e654077e661cb7380231a) add additive extraArgs for Velero server and node-agent (#2209)
@@ -3269,15 +3269,25 @@ _Generated 2026-09-22 01:20 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`516bef721162`](https://github.com/openshift/oadp-operator/commit/516bef7211628e319a05246e8304e2165634b542) fix(virt-kdm-e2e): surface DataUpload poll read errors instead of swallowing them
   - [`a8ce759a3913`](https://github.com/openshift/oadp-operator/commit/a8ce759a3913746c69330a0c27096d5bfebd68d3) fix(nodeagent): propagate PodConfig.PriorityClassName to node-agent ConfigMap
   - [`6658eb58d2cc`](https://github.com/openshift/oadp-operator/commit/6658eb58d2cc0dd04d48aebb26a39803dd3061b8) OADP-6065: auto-detect AWS region for CloudStorage-backed BSLs
+  - [`9733a023f6b9`](https://github.com/openshift/oadp-operator/commit/9733a023f6b956ddd0436df764a1b61f81bf5dab) fix(bsl): create Secret from inline CACert and use CACertRef for cert rotation
   - [`329fcef5c662`](https://github.com/openshift/oadp-operator/commit/329fcef5c66233372799cda9eab237af64bd19f1) Address CodeRabbit review on PR#2453
   - [`bfa71e522a0b`](https://github.com/openshift/oadp-operator/commit/bfa71e522a0bd94bf29ad8dace568cca06bccce7) Merge pull request #2450 from kaovilai/fix/kdm-e2e-flake-fixes
+  - [`98ca1713fed9`](https://github.com/openshift/oadp-operator/commit/98ca1713fed9d47a59d8219903df6d8cdef5d9f4) fix(test): avoid import-shadowing of scheme package in new CACert secret test
   - [`61590d413d5d`](https://github.com/openshift/oadp-operator/commit/61590d413d5dc3b1ea3063f7a9e0b40eaa2ea209) Always rebuild BSL config from CloudStorage CR, not conditionally
+  - [`7e723b4dc700`](https://github.com/openshift/oadp-operator/commit/7e723b4dc7002e6887f78e6f83656ccf71ed6d3f) fix(bsl): guard CACert secret against foreign ownership, propagate CACertRef resolution errors
   - [`d8f371426e13`](https://github.com/openshift/oadp-operator/commit/d8f371426e13ce18cd5cc6d8b1d527380c449148) Preserve nil BSL config when no source provides configuration
+  - [`48e860c7943a`](https://github.com/openshift/oadp-operator/commit/48e860c7943ac006fd431924f1ea85c795a6427d) fix(bsl): make CACertRef precedence consistent across both CA cert consumers
+  - [`c9118d53594a`](https://github.com/openshift/oadp-operator/commit/c9118d53594a56b29d41ce68b1e4122b797c4784) docs(api): mark inline CACert deprecated in favor of CACertRef
+  - [`353fb80edfa8`](https://github.com/openshift/oadp-operator/commit/353fb80edfa8d116948ee3a955960c04c256ddfb) test(e2e): cover CACertRef alongside legacy CACert, add CloudStorage BSL coverage
   - [`eeb7a8b2e235`](https://github.com/openshift/oadp-operator/commit/eeb7a8b2e235ae8915e2c9a547b98e82a96140c4) Grant VMFR controller PVC delete permission
   - [`25e09ea7edb0`](https://github.com/openshift/oadp-operator/commit/25e09ea7edb0b6ecd6e870fed920386317e43a3f) Merge pull request #2456 from shubham-pampattiwar/fix/oadp-7467-vmfr-pvc-cleanup-rbac
+  - [`081f2b811202`](https://github.com/openshift/oadp-operator/commit/081f2b81120256656d2cd38d76a8ea8f32a2e601) test(e2e): set uploaderType in CloudStorage CACert E2E DPA spec
+  - [`0e160944cc3a`](https://github.com/openshift/oadp-operator/commit/0e160944cc3a0a82254a00aea25496011a8fb881) test(e2e): set CloudStorage prefix in CACert E2E DPA spec
+  - [`dd604a080ec6`](https://github.com/openshift/oadp-operator/commit/dd604a080ec6898b851ef3e0371cf65fffda4119) fix(e2e): set Default=true on CloudStorage cacert BSL
   - [`a34d3a46d0fa`](https://github.com/openshift/oadp-operator/commit/a34d3a46d0fa3b16bc1d5a8563c211ca7f914dad) Merge pull request #2452 from kaovilai/fix/OADP-7984-priorityclassname-configmap
   - [`1e8b32b59737`](https://github.com/openshift/oadp-operator/commit/1e8b32b59737dba150298fe9ae6904f41792a8ee) Merge pull request #2453 from kaovilai/fix/OADP-6065-bsl-region-detection-no-vsl
   - [`52d7987f63ae`](https://github.com/openshift/oadp-operator/commit/52d7987f63aee6110351ff6544cfea3d3bce7ceb) OADP-8830: use correct selector for non-admin controller policy (#2458)
+  - [`1435209a30b3`](https://github.com/openshift/oadp-operator/commit/1435209a30b38ad03d9030a925a2ac4b70e03f44) Merge pull request #2454 from kaovilai/OADP-8056-cacertref
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `584cf1148a74` → `f87c340d4365`
   - [`e2249c26d5ed`](https://github.com/openshift/velero/commit/e2249c26d5edda46ae1bfae77e4895126ab3a8c0) Update docs and governance links from vmware-tanzu to velero-io
   - [`d69f6abe5cc3`](https://github.com/openshift/velero/commit/d69f6abe5cc31fbc5c0543db9ebce9f3e26a6c4d) Add param to StartRestore to facilitates future expansion (#10057)
@@ -3818,17 +3828,7 @@ _Generated 2026-09-22 01:20 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ea5836d1776b`](https://github.com/migtools/oadp-non-admin/commit/ea5836d1776b4c377836bfb25db13e23a62e5a03) Merge pull request #377 from SharoonAustin06/OADP-7895
   - [`a61a107b0329`](https://github.com/migtools/oadp-non-admin/commit/a61a107b0329856b687e499c96497c8e2be59357) Add PrasadJoshi12 as approver and reviewer
   - [`924e93be7f1e`](https://github.com/migtools/oadp-non-admin/commit/924e93be7f1ede4894ca8b174f4d9c164aedb543) Merge pull request #380 from redhat-chai-bot/add-PrasadJoshi12-owners
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `f2f8c5ed3c61` → `52d7987f63ae`
-  - [`49b9f2f52b29`](https://github.com/openshift/oadp-operator/commit/49b9f2f52b294e341de1890a1f28e1ee55140cde) docs: add usage example for catalog-fbc-build target
-  - [`5997aa029e31`](https://github.com/openshift/oadp-operator/commit/5997aa029e314fdb8049ccfd818cf22c882281f4) docs: add on-cluster install instructions for catalog-fbc-build
-  - [`b41a7df0127c`](https://github.com/openshift/oadp-operator/commit/b41a7df0127c5d13af6c9fe17db1c7a9c9bbe6ca) docs: clarify OLMv0 vs OLMv1 usage in Dockerfile.catalog
-  - [`29bcf340e1e8`](https://github.com/openshift/oadp-operator/commit/29bcf340e1e8250a4e2a98f210ca87dbd42614f6) fix: move OPM_VERSION comment to separate line
-  - [`d2091b8d27e6`](https://github.com/openshift/oadp-operator/commit/d2091b8d27e6b975144e8ec2bed69b3252d3ae3e) OADP-7943: Fix DPA annotation changes not triggering reconciliation
-  - [`935b4b19460e`](https://github.com/openshift/oadp-operator/commit/935b4b19460ea4fcafbd7cc3532baf3fc04edae0) Merge pull request #2151 from sseago/restore-design
-  - [`e560c60ae9d4`](https://github.com/openshift/oadp-operator/commit/e560c60ae9d46bb9921e8c51da91a39008379264) docs: fix Table of Contents numbering in README
-  - [`20ed8ac707b3`](https://github.com/openshift/oadp-operator/commit/20ed8ac707b3570b39035d62945d1a6746afef6a) Merge pull request #2210 from redhat-chai-bot/chai-bot/readme-toc-numbering
-  - [`4300dc045fea`](https://github.com/openshift/oadp-operator/commit/4300dc045feaf2d8e98420579e2d75ca508f46af) Merge pull request #2204 from kaovilai/fbc-catalog-dockerfile
-  - [`334f12bdd22c`](https://github.com/openshift/oadp-operator/commit/334f12bdd22cc002e20173b696cc0e8e9fece62d) disable early frequent polling by default (#2213)
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `f2f8c5ed3c61` → `1435209a30b3`
   - [`627d54e6a5ba`](https://github.com/openshift/oadp-operator/commit/627d54e6a5bad8ea8d74f2c7143f5101e3bb84c8) docs for windows vss frequent polling (#2222)
   - [`4dc72e213487`](https://github.com/openshift/oadp-operator/commit/4dc72e2134874309dddbb07eeecd37124601fde5) public velero ref 1.18.1 to match openshift/velero replace
   - [`ee1c692ed91e`](https://github.com/openshift/oadp-operator/commit/ee1c692ed91eb0d26c9e654077e661cb7380231a) add additive extraArgs for Velero server and node-agent (#2209)
@@ -4060,15 +4060,25 @@ _Generated 2026-09-22 01:20 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`516bef721162`](https://github.com/openshift/oadp-operator/commit/516bef7211628e319a05246e8304e2165634b542) fix(virt-kdm-e2e): surface DataUpload poll read errors instead of swallowing them
   - [`a8ce759a3913`](https://github.com/openshift/oadp-operator/commit/a8ce759a3913746c69330a0c27096d5bfebd68d3) fix(nodeagent): propagate PodConfig.PriorityClassName to node-agent ConfigMap
   - [`6658eb58d2cc`](https://github.com/openshift/oadp-operator/commit/6658eb58d2cc0dd04d48aebb26a39803dd3061b8) OADP-6065: auto-detect AWS region for CloudStorage-backed BSLs
+  - [`9733a023f6b9`](https://github.com/openshift/oadp-operator/commit/9733a023f6b956ddd0436df764a1b61f81bf5dab) fix(bsl): create Secret from inline CACert and use CACertRef for cert rotation
   - [`329fcef5c662`](https://github.com/openshift/oadp-operator/commit/329fcef5c66233372799cda9eab237af64bd19f1) Address CodeRabbit review on PR#2453
   - [`bfa71e522a0b`](https://github.com/openshift/oadp-operator/commit/bfa71e522a0bd94bf29ad8dace568cca06bccce7) Merge pull request #2450 from kaovilai/fix/kdm-e2e-flake-fixes
+  - [`98ca1713fed9`](https://github.com/openshift/oadp-operator/commit/98ca1713fed9d47a59d8219903df6d8cdef5d9f4) fix(test): avoid import-shadowing of scheme package in new CACert secret test
   - [`61590d413d5d`](https://github.com/openshift/oadp-operator/commit/61590d413d5dc3b1ea3063f7a9e0b40eaa2ea209) Always rebuild BSL config from CloudStorage CR, not conditionally
+  - [`7e723b4dc700`](https://github.com/openshift/oadp-operator/commit/7e723b4dc7002e6887f78e6f83656ccf71ed6d3f) fix(bsl): guard CACert secret against foreign ownership, propagate CACertRef resolution errors
   - [`d8f371426e13`](https://github.com/openshift/oadp-operator/commit/d8f371426e13ce18cd5cc6d8b1d527380c449148) Preserve nil BSL config when no source provides configuration
+  - [`48e860c7943a`](https://github.com/openshift/oadp-operator/commit/48e860c7943ac006fd431924f1ea85c795a6427d) fix(bsl): make CACertRef precedence consistent across both CA cert consumers
+  - [`c9118d53594a`](https://github.com/openshift/oadp-operator/commit/c9118d53594a56b29d41ce68b1e4122b797c4784) docs(api): mark inline CACert deprecated in favor of CACertRef
+  - [`353fb80edfa8`](https://github.com/openshift/oadp-operator/commit/353fb80edfa8d116948ee3a955960c04c256ddfb) test(e2e): cover CACertRef alongside legacy CACert, add CloudStorage BSL coverage
   - [`eeb7a8b2e235`](https://github.com/openshift/oadp-operator/commit/eeb7a8b2e235ae8915e2c9a547b98e82a96140c4) Grant VMFR controller PVC delete permission
   - [`25e09ea7edb0`](https://github.com/openshift/oadp-operator/commit/25e09ea7edb0b6ecd6e870fed920386317e43a3f) Merge pull request #2456 from shubham-pampattiwar/fix/oadp-7467-vmfr-pvc-cleanup-rbac
+  - [`081f2b811202`](https://github.com/openshift/oadp-operator/commit/081f2b81120256656d2cd38d76a8ea8f32a2e601) test(e2e): set uploaderType in CloudStorage CACert E2E DPA spec
+  - [`0e160944cc3a`](https://github.com/openshift/oadp-operator/commit/0e160944cc3a0a82254a00aea25496011a8fb881) test(e2e): set CloudStorage prefix in CACert E2E DPA spec
+  - [`dd604a080ec6`](https://github.com/openshift/oadp-operator/commit/dd604a080ec6898b851ef3e0371cf65fffda4119) fix(e2e): set Default=true on CloudStorage cacert BSL
   - [`a34d3a46d0fa`](https://github.com/openshift/oadp-operator/commit/a34d3a46d0fa3b16bc1d5a8563c211ca7f914dad) Merge pull request #2452 from kaovilai/fix/OADP-7984-priorityclassname-configmap
   - [`1e8b32b59737`](https://github.com/openshift/oadp-operator/commit/1e8b32b59737dba150298fe9ae6904f41792a8ee) Merge pull request #2453 from kaovilai/fix/OADP-6065-bsl-region-detection-no-vsl
   - [`52d7987f63ae`](https://github.com/openshift/oadp-operator/commit/52d7987f63aee6110351ff6544cfea3d3bce7ceb) OADP-8830: use correct selector for non-admin controller policy (#2458)
+  - [`1435209a30b3`](https://github.com/openshift/oadp-operator/commit/1435209a30b38ad03d9030a925a2ac4b70e03f44) Merge pull request #2454 from kaovilai/OADP-8056-cacertref
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `5ef912f438f6` → `f87c340d4365`
   - [`e2249c26d5ed`](https://github.com/openshift/velero/commit/e2249c26d5edda46ae1bfae77e4895126ab3a8c0) Update docs and governance links from vmware-tanzu to velero-io
   - [`d69f6abe5cc3`](https://github.com/openshift/velero/commit/d69f6abe5cc31fbc5c0543db9ebce9f3e26a6c4d) Add param to StartRestore to facilitates future expansion (#10057)
