@@ -1,5 +1,25 @@
 # Auto Rebase Log
 
+## 2026-09-22T23:59:47Z
+
+**Run:** [#84](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/35798461047)
+**Triggered by:** Joeavaikath (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kubevirt-velero-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/migtools/kubevirt-velero-plugin/pull/93) |
+| `hypershift-oadp-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/hypershift-oadp-plugin/pull/315) |
+| `oadp-operator-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/oadp-operator/pull/2465) |
+| `velero-plugin-for-aws-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-aws/pull/172) |
+| `velero-plugin-for-legacy-aws-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/86) |
+| `velero-plugin-for-microsoft-azure-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/173) |
+| `velero-plugin-for-gcp-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-gcp/pull/173) |
+
+---
+
 ## 2026-09-22T22:54:55Z
 
 **Run:** [#83](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/35793961671)
