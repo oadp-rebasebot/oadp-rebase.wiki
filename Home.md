@@ -58,15 +58,14 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-2/18 repos ready (11%) | 16 error(s) | :mailbox_with_mail: bot triggered 9 times, 51 opened prs, 50 merged prs
+3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 9 times, 51 opened prs, 51 merged prs
 
 :construction: Velero `v1.18.3` — 0/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
-:shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-3)
+:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-2)
 
 > Latest PR: [hypershift-oadp-plugin #314](https://github.com/openshift/hypershift-oadp-plugin/pull/314) Wave 3 · **today**
 
-- :construction: [Wave 1 — Independent Dependencies (2/3)](Rebase-Status-oadp-1.6#construction-wave-1--independent-dependencies-23)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
@@ -74,7 +73,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 **Open rebase PRs:**
 
-- [oadp-vmdp #38](https://github.com/migtools/oadp-vmdp/pull/38) — Wave 1 (2026-09-21)
 - [velero #577](https://github.com/openshift/velero/pull/577) — Wave 2 (2026-09-21)
 - [hypershift-oadp-plugin #314](https://github.com/openshift/hypershift-oadp-plugin/pull/314) — Wave 3 (2026-09-21)
 
@@ -83,26 +81,21 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-2/18 repos ready (11%) | 16 error(s) | :mailbox_with_mail: bot triggered 9 times, 51 opened prs, 50 merged prs
+3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 9 times, 51 opened prs, 51 merged prs
 :construction: Velero v1.18.3 — 0/14 repos aligned
-:shield: 3 open CVE fix PR(s)
-  • migtools/oadp-vmdp #38 — Fix 8 CVEs (CVE-2026-56854, CVE-2026-56864, CVE-2026-56865, ...)
-    https://github.com/migtools/oadp-vmdp/pull/38
+:shield: 2 open CVE fix PR(s)
   • openshift/velero #577 — Fix CVE-2026-84445
     https://github.com/openshift/velero/pull/577
   • openshift/hypershift-oadp-plugin #314 — Fix CVE-2026-84304, CVE-2026-84445
     https://github.com/openshift/hypershift-oadp-plugin/pull/314
 
 :construction: Waves needing attention:
-  • Wave 1 — Independent Dependencies (2/3)
   • Wave 2 — Velero Integration (0/1)
   • Wave 3 — Plugins and Operator (0/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (0/3)
 
 :memo: Open rebase PRs:
-  • oadp-vmdp #38 — Wave 1 (2026-09-21)
-    https://github.com/migtools/oadp-vmdp/pull/38
   • velero #577 — Wave 2 (2026-09-21)
     https://github.com/openshift/velero/pull/577
   • hypershift-oadp-plugin #314 — Wave 3 (2026-09-21)
