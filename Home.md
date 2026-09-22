@@ -58,13 +58,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 9 times, 52 opened prs, 51 merged prs
+3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 9 times, 52 opened prs, 52 merged prs
 
 :construction: Velero `v1.18.3` — 0/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
-:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-2)
+:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-1)
 
-> Latest PR: [velero #580](https://github.com/openshift/velero/pull/580) Wave 2 · **today**
+> Latest PR: [hypershift-oadp-plugin #314](https://github.com/openshift/hypershift-oadp-plugin/pull/314) Wave 3 · **1 day ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
@@ -73,7 +73,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 **Open rebase PRs:**
 
-- [velero #580](https://github.com/openshift/velero/pull/580) — Wave 2 (2026-09-22)
 - [hypershift-oadp-plugin #314](https://github.com/openshift/hypershift-oadp-plugin/pull/314) — Wave 3 (2026-09-21)
 
 <details>
@@ -81,11 +80,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 9 times, 52 opened prs, 51 merged prs
+3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 9 times, 52 opened prs, 52 merged prs
 :construction: Velero v1.18.3 — 0/14 repos aligned
-:shield: 2 open CVE fix PR(s)
-  • openshift/velero #580 — Fix CVE-2026-84445
-    https://github.com/openshift/velero/pull/580
+:shield: 1 open CVE fix PR(s)
   • openshift/hypershift-oadp-plugin #314 — Fix CVE-2026-84304, CVE-2026-84445
     https://github.com/openshift/hypershift-oadp-plugin/pull/314
 
@@ -96,8 +93,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 5 — Final Dependents (0/3)
 
 :memo: Open rebase PRs:
-  • velero #580 — Wave 2 (2026-09-22)
-    https://github.com/openshift/velero/pull/580
   • hypershift-oadp-plugin #314 — Wave 3 (2026-09-21)
     https://github.com/openshift/hypershift-oadp-plugin/pull/314
 

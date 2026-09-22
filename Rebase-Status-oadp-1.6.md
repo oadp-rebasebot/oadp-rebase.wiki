@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-22 22:08 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-22 22:34 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
@@ -8,7 +8,7 @@ _Generated 2026-09-22 22:08 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 0/14 repos at or after `v1.18.3` (`cd3fd10b093d`)
 
-Latest `openshift/velero` commit: `11fe4c58a7c0`
+Latest `openshift/velero` commit: `dcb44760285c`
 
 | Repo | Pinned Commit | Tag | Latest |
 | --- | --- | :---: | :---: |
@@ -28,11 +28,10 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
 | [openshift/velero-plugin-for-microsoft-azure](https://github.com/openshift/velero-plugin-for-microsoft-azure) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :x: | :x: |
 
 
-### :shield: Open CVE Fix PRs (2)
+### :shield: Open CVE Fix PRs (1)
 
 | Repo | PR | Opened |
 | --- | --- | --- |
-| [openshift/velero](https://github.com/openshift/velero) | [#580 Fix CVE-2026-84445](https://github.com/openshift/velero/pull/580) | 2026-09-22 |
 | [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [#314 Fix CVE-2026-84304, CVE-2026-84445](https://github.com/openshift/hypershift-oadp-plugin/pull/314) | 2026-09-21 |
 
 
@@ -49,7 +48,7 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
 
 | Component | Upstream | Rebase CI | PR | Rebase | Upstream | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.18.3](https://github.com/velero-io/velero/tree/v1.18.3) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6) | [#580](https://github.com/openshift/velero/pull/580) | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/openshift/velero/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 0/2 | ✅ | [2026-09-22](https://quay.io/repository/konveyor/velero?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.6/konflux.Dockerfile) |
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.18.3](https://github.com/velero-io/velero/tree/v1.18.3) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/openshift/velero/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 0/2 | ✅ | [2026-09-22](https://quay.io/repository/konveyor/velero?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.6/konflux.Dockerfile) |
 
 **velero**
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `9d3c597548ee` → `c880aae06643`
@@ -160,7 +159,7 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
 | [velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.3](https://github.com/velero-io/velero-plugin-for-gcp/tree/v1.14.3) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-gcp/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-gcp) | 0/1 | ✅ | [2026-09-22](https://quay.io/repository/konveyor/velero-plugin-for-gcp?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.6/konflux.Dockerfile) |
 
 **kubevirt-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -249,9 +248,11 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 
 **hypershift-oadp-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -340,9 +341,11 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 
 **oadp-operator**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -431,6 +434,8 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `9d3c597548ee` → `c880aae06643`
   - [`0b52052c9c27`](https://github.com/migtools/kopia/commit/0b52052c9c27065e99a959daf26d6dab7d30a6c4) UPSTREAM: <carry>: Introduce oadp-vmdp CLI (OADP VM Data Protection)
   - [`7a0e17b596c9`](https://github.com/migtools/kopia/commit/7a0e17b596c9a3b6785bc1666bfe4633bf1d124e) OADP-7565: bump Go toolchain to 1.25.8 and update dependencies
@@ -524,7 +529,7 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`c880aae06643`](https://github.com/migtools/kopia/commit/c880aae06643df934594bc0e8025b05193bbf225) Merge pull request #53 from oadp-rebasebot/cve-fix/oadp-1.6/20260921-1
 
 **velero-plugin-for-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -613,9 +618,11 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 
 **velero-plugin-for-legacy-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -704,9 +711,11 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 
 **velero-plugin-for-microsoft-azure**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -795,9 +804,11 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 
 **velero-plugin-for-gcp**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -886,6 +897,8 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 
 ## :construction: Wave 4 — Downstream Controllers (0/4)
 
@@ -907,7 +920,7 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`a304f0736c76`](https://github.com/openshift/oadp-operator/commit/a304f0736c76ecce09c8357e69cda8a892e94177) Merge pull request #2460 from openshift-cherrypick-robot/cherry-pick-2452-to-oadp-1.6
   - [`edffa5443b4a`](https://github.com/openshift/oadp-operator/commit/edffa5443b4a043f039ccbe1e207d012a50eddde) Merge pull request #2463 from openshift-cherrypick-robot/cherry-pick-2458-to-oadp-1.6
   - [`8d30cc9ad6b5`](https://github.com/openshift/oadp-operator/commit/8d30cc9ad6b5783e4a40b93562d10e1702bec30b) Merge pull request #2462 from oadp-rebasebot/cve-fix/oadp-1.6/20260921-1
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -996,6 +1009,8 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 
 **openshift-velero-plugin**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `8d30cc9ad6b5`
@@ -1008,7 +1023,7 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`a304f0736c76`](https://github.com/openshift/oadp-operator/commit/a304f0736c76ecce09c8357e69cda8a892e94177) Merge pull request #2460 from openshift-cherrypick-robot/cherry-pick-2452-to-oadp-1.6
   - [`edffa5443b4a`](https://github.com/openshift/oadp-operator/commit/edffa5443b4a043f039ccbe1e207d012a50eddde) Merge pull request #2463 from openshift-cherrypick-robot/cherry-pick-2458-to-oadp-1.6
   - [`8d30cc9ad6b5`](https://github.com/openshift/oadp-operator/commit/8d30cc9ad6b5783e4a40b93562d10e1702bec30b) Merge pull request #2462 from oadp-rebasebot/cve-fix/oadp-1.6/20260921-1
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -1097,9 +1112,11 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 
 **kubevirt-datamover-controller**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -1188,9 +1205,11 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 
 **oadp-vm-file-restore**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -1279,6 +1298,8 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 
 <a id="images-oadp-vm-file-restore"></a>
 - :white_check_mark: [oadp-vm-file-restore](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags): `:oadp-1.6` (2026-09-22)
@@ -1307,7 +1328,7 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`a304f0736c76`](https://github.com/openshift/oadp-operator/commit/a304f0736c76ecce09c8357e69cda8a892e94177) Merge pull request #2460 from openshift-cherrypick-robot/cherry-pick-2452-to-oadp-1.6
   - [`edffa5443b4a`](https://github.com/openshift/oadp-operator/commit/edffa5443b4a043f039ccbe1e207d012a50eddde) Merge pull request #2463 from openshift-cherrypick-robot/cherry-pick-2458-to-oadp-1.6
   - [`8d30cc9ad6b5`](https://github.com/openshift/oadp-operator/commit/8d30cc9ad6b5783e4a40b93562d10e1702bec30b) Merge pull request #2462 from oadp-rebasebot/cve-fix/oadp-1.6/20260921-1
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -1396,9 +1417,8 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `990719ca53f4` → `32bd46f3e62e`
-  - [`51c871e4ad17`](https://github.com/openshift/restic/commit/51c871e4ad174d53469afc39a2431f593759bdd8) Fix 5 CVEs
-  - [`32bd46f3e62e`](https://github.com/openshift/restic/commit/32bd46f3e62e6fc2e421f18816b32b9458c4ec83) Merge pull request #67 from oadp-rebasebot/cve-fix/oadp-1.6/20260921-1
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `9d3c597548ee` → `c880aae06643`
   - [`0b52052c9c27`](https://github.com/migtools/kopia/commit/0b52052c9c27065e99a959daf26d6dab7d30a6c4) UPSTREAM: <carry>: Introduce oadp-vmdp CLI (OADP VM Data Protection)
   - [`7a0e17b596c9`](https://github.com/migtools/kopia/commit/7a0e17b596c9a3b6785bc1666bfe4633bf1d124e) OADP-7565: bump Go toolchain to 1.25.8 and update dependencies
@@ -1490,7 +1510,7 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8b562ac7aa86`](https://github.com/migtools/kopia/commit/8b562ac7aa86e4f879d5be47d020f575eb3ccdd3) Merge branch 'oadp-1.6' into cve-fix/oadp-1.6/20260921-1
   - [`dfe4309f99c2`](https://github.com/migtools/kopia/commit/dfe4309f99c24ec8fefd431035d4871a00557d66) Merge branch 'oadp-1.6' into cve-fix/oadp-1.6/20260921-1
   - [`c880aae06643`](https://github.com/migtools/kopia/commit/c880aae06643df934594bc0e8025b05193bbf225) Merge pull request #53 from oadp-rebasebot/cve-fix/oadp-1.6/20260921-1
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -1579,6 +1599,11 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `990719ca53f4` → `32bd46f3e62e`
+  - [`51c871e4ad17`](https://github.com/openshift/restic/commit/51c871e4ad174d53469afc39a2431f593759bdd8) Fix 5 CVEs
+  - [`32bd46f3e62e`](https://github.com/openshift/restic/commit/32bd46f3e62e6fc2e421f18816b32b9458c4ec83) Merge pull request #67 from oadp-rebasebot/cve-fix/oadp-1.6/20260921-1
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `25e079bce7ab` → `24ca6dd477bd`
@@ -1594,7 +1619,7 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`a304f0736c76`](https://github.com/openshift/oadp-operator/commit/a304f0736c76ecce09c8357e69cda8a892e94177) Merge pull request #2460 from openshift-cherrypick-robot/cherry-pick-2452-to-oadp-1.6
   - [`edffa5443b4a`](https://github.com/openshift/oadp-operator/commit/edffa5443b4a043f039ccbe1e207d012a50eddde) Merge pull request #2463 from openshift-cherrypick-robot/cherry-pick-2458-to-oadp-1.6
   - [`8d30cc9ad6b5`](https://github.com/openshift/oadp-operator/commit/8d30cc9ad6b5783e4a40b93562d10e1702bec30b) Merge pull request #2462 from oadp-rebasebot/cve-fix/oadp-1.6/20260921-1
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -1683,6 +1708,8 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `9d3c597548ee` → `c880aae06643`
   - [`0b52052c9c27`](https://github.com/migtools/kopia/commit/0b52052c9c27065e99a959daf26d6dab7d30a6c4) UPSTREAM: <carry>: Introduce oadp-vmdp CLI (OADP VM Data Protection)
   - [`7a0e17b596c9`](https://github.com/migtools/kopia/commit/7a0e17b596c9a3b6785bc1666bfe4633bf1d124e) OADP-7565: bump Go toolchain to 1.25.8 and update dependencies
@@ -1779,7 +1806,7 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
 - :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `6c5691d303b6` → `6a1a241c63a2`
   - [`a41c0207c18b`](https://github.com/migtools/kubevirt-datamover-controller/commit/a41c0207c18bec1a6d783293e9abcce62bcf23fb) UPSTREAM: <drop>: Updating go modules
   - [`6a1a241c63a2`](https://github.com/migtools/kubevirt-datamover-controller/commit/6a1a241c63a240c5c6ed1b976bb05fa90a5ca370) Merge pull request #240 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `11fe4c58a7c0`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `dcb44760285c`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
   - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
@@ -1868,6 +1895,8 @@ Latest `openshift/velero` commit: `11fe4c58a7c0`
   - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
   - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
   - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
+  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
+  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
 
 ---
 
