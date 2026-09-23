@@ -1,5 +1,21 @@
 # Auto Rebase Log
 
+## 2026-09-23T11:47:30Z
+
+**Run:** [#86](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/35854708001)
+**Triggered by:** akarol (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `hypershift-oadp-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/hypershift-oadp-plugin/pull/315) |
+| `oadp-operator-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/oadp-operator/pull/2465) |
+| `velero-plugin-for-legacy-aws-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/86) |
+
+---
+
 ## 2026-09-23T08:11:32Z
 
 **Run:** [#85](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/35835309453)
