@@ -1,5 +1,21 @@
 # Auto Rebase Log
 
+## 2026-09-24T18:19:41Z
+
+**Run:** [#89](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/36039531680)
+**Triggered by:** Joeavaikath (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `oadp-must-gather-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/openshift/oadp-must-gather/pull/171) |
+| `oadp-cli-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/migtools/oadp-cli/pull/275) |
+| `kubevirt-datamover-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/migtools/kubevirt-datamover-plugin/pull/66) |
+
+---
+
 ## 2026-09-24T10:27:28Z
 
 **Run:** [#88](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/35986061336)
