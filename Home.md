@@ -58,38 +58,21 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-16/18 repos ready (88%) | 2 error(s) | :mailbox_with_mail: bot triggered 16 times, 67 opened prs, 65 merged prs
+18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 16 times, 67 opened prs, 67 merged prs
 
-:construction: Velero `v1.18.3` — 12/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
+:white_check_mark: Velero `v1.18.3` — all 14 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-must-gather #171](https://github.com/openshift/oadp-must-gather/pull/171) Wave 5 · **today**
-
-- :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-13)
-
-**Open rebase PRs:**
-
-- [oadp-must-gather #171](https://github.com/openshift/oadp-must-gather/pull/171) — Wave 5 (2026-09-24)
-- [kubevirt-datamover-plugin #66](https://github.com/migtools/kubevirt-datamover-plugin/pull/66) — Wave 5 (2026-09-24)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-16/18 repos ready (88%) | 2 error(s) | :mailbox_with_mail: bot triggered 16 times, 67 opened prs, 65 merged prs
-:construction: Velero v1.18.3 — 12/14 repos aligned
+18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 16 times, 67 opened prs, 67 merged prs
+:white_check_mark: Velero v1.18.3 — all 14 repos aligned
 :white_check_mark: No open CVE fix PRs
-
-:construction: Waves needing attention:
-  • Wave 5 — Final Dependents (1/3)
-
-:memo: Open rebase PRs:
-  • oadp-must-gather #171 — Wave 5 (2026-09-24)
-    https://github.com/openshift/oadp-must-gather/pull/171
-  • kubevirt-datamover-plugin #66 — Wave 5 (2026-09-24)
-    https://github.com/migtools/kubevirt-datamover-plugin/pull/66
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
@@ -192,6 +175,12 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 ---
 
 ## Completed Rebase Cycles
+
+### oadp-1.6
+
+| Date | Score | Triggered | Opened | Merged |
+|------|-------|-----------|--------|--------|
+| 2026-09-24 | 18/18 repos ready (100%) | 16 | 67 | 67 |
 
 ### oadp-1.5
 
