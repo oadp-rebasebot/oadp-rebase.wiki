@@ -58,25 +58,41 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-15/18 repos ready (83%) | 3 error(s) | :mailbox_with_mail: bot triggered 15 times, 64 opened prs, 64 merged prs
+15/18 repos ready (83%) | 3 error(s) | :mailbox_with_mail: bot triggered 16 times, 67 opened prs, 64 merged prs
 
 :construction: Velero `v1.18.3` — 11/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
 :white_check_mark: No open CVE fix PRs
 
+> Latest PR: [oadp-must-gather #171](https://github.com/openshift/oadp-must-gather/pull/171) Wave 5 · **today**
+
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
+
+**Open rebase PRs:**
+
+- [oadp-must-gather #171](https://github.com/openshift/oadp-must-gather/pull/171) — Wave 5 (2026-09-24)
+- [oadp-cli #275](https://github.com/migtools/oadp-cli/pull/275) — Wave 5 (2026-09-24)
+- [kubevirt-datamover-plugin #66](https://github.com/migtools/kubevirt-datamover-plugin/pull/66) — Wave 5 (2026-09-24)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-15/18 repos ready (83%) | 3 error(s) | :mailbox_with_mail: bot triggered 15 times, 64 opened prs, 64 merged prs
+15/18 repos ready (83%) | 3 error(s) | :mailbox_with_mail: bot triggered 16 times, 67 opened prs, 64 merged prs
 :construction: Velero v1.18.3 — 11/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 5 — Final Dependents (0/3)
+
+:memo: Open rebase PRs:
+  • oadp-must-gather #171 — Wave 5 (2026-09-24)
+    https://github.com/openshift/oadp-must-gather/pull/171
+  • oadp-cli #275 — Wave 5 (2026-09-24)
+    https://github.com/migtools/oadp-cli/pull/275
+  • kubevirt-datamover-plugin #66 — Wave 5 (2026-09-24)
+    https://github.com/migtools/kubevirt-datamover-plugin/pull/66
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
