@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-24 04:12 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-24 05:10 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **11/18 repos ready (61%)** | 7 errors
 
@@ -65,14 +65,18 @@ Latest `openshift/velero` commit: `4365110ccbf8`
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6) | [#387](https://github.com/migtools/oadp-non-admin/pull/387) | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-1.6) | — | [1.25.8](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-non-admin) | 0/2 | — | [2026-09-24](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6) | [#480](https://github.com/openshift/openshift-velero-plugin/pull/480) | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.6) | — | [1.25.8](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/2 | — | [2026-09-24](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6) | [#241](https://github.com/migtools/kubevirt-datamover-controller/pull/241) | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-1.6) | — | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-09-24](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/konflux.Dockerfile) |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | [#110](https://github.com/migtools/oadp-vm-file-restore/pull/110) | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | — | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-09-24](https://quay.io/repository/konveyor/oadp-vmfr-access-sshd?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | [#110](https://github.com/migtools/oadp-vm-file-restore/pull/110) | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | — | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-09-24](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `3af0f05beb58`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `c68880e533af`
   - [`b6e4028e29ff`](https://github.com/openshift/oadp-operator/commit/b6e4028e29ff3f335d8158319214bb68ec04c0ed) Grant VMFR controller PVC delete permission
   - [`9d80c2d13710`](https://github.com/openshift/oadp-operator/commit/9d80c2d137104f21d60d4d2059181293e6bbdb22) UPSTREAM: <drop>: Updating go modules
   - [`77e87f8b64d7`](https://github.com/openshift/oadp-operator/commit/77e87f8b64d74c6700606a4dd134bdaec434d232) fix(nodeagent): propagate PodConfig.PriorityClassName to node-agent ConfigMap
   - [`80ca36813bec`](https://github.com/openshift/oadp-operator/commit/80ca36813becaddd07befbfe84f0d735da323ab6) Merge pull request #2459 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`da8a7d59763b`](https://github.com/openshift/oadp-operator/commit/da8a7d59763bb9c001115a390ab822ed4ebb107a) OADP-6065: auto-detect AWS region for CloudStorage-backed BSLs
+  - [`e5f674a83ad8`](https://github.com/openshift/oadp-operator/commit/e5f674a83ad8832534d4cac0f80a60fb3ed0f3d7) Address CodeRabbit review on PR#2453
+  - [`42b932f82862`](https://github.com/openshift/oadp-operator/commit/42b932f82862770565953a2b045e0e8ccfb1d0c2) Always rebuild BSL config from CloudStorage CR, not conditionally
+  - [`ca9e5e1893fb`](https://github.com/openshift/oadp-operator/commit/ca9e5e1893fb0aaf460b3af7610c4102e6fd3097) Preserve nil BSL config when no source provides configuration
   - [`ab0db65a621b`](https://github.com/openshift/oadp-operator/commit/ab0db65a621bd7a68a0718f06c2f001becc558bd) Fix 2 CVEs
   - [`7edc1f553f68`](https://github.com/openshift/oadp-operator/commit/7edc1f553f68383098860edc7118d03cf99ea97a) OADP-8830: use correct selector for non-admin controller policy
   - [`acfe6acd0d61`](https://github.com/openshift/oadp-operator/commit/acfe6acd0d61ff5b4d64a06adf49fb3352139318) assert exact non-admin NetworkPolicy pod selector
@@ -92,6 +96,7 @@ Latest `openshift/velero` commit: `4365110ccbf8`
   - [`a92831677e98`](https://github.com/openshift/oadp-operator/commit/a92831677e98103a252495ba6f2c887b2ab8d81d) UPSTREAM: <drop>: Updating go modules
   - [`4f83c95fbf74`](https://github.com/openshift/oadp-operator/commit/4f83c95fbf7466c985eaaafd256313d493a72b8a) Merge pull request #2465 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`3af0f05beb58`](https://github.com/openshift/oadp-operator/commit/3af0f05beb58ebf7395fed3cdd046d241c8ee969) Merge pull request #2464 from openshift-cherrypick-robot/cherry-pick-2454-to-oadp-1.6
+  - [`c68880e533af`](https://github.com/openshift/oadp-operator/commit/c68880e533af8fe1c38c4cb0f62351ce660c3c61) Merge pull request #2461 from openshift-cherrypick-robot/cherry-pick-2453-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `4365110ccbf8`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
@@ -188,11 +193,15 @@ Latest `openshift/velero` commit: `4365110ccbf8`
   - [`4365110ccbf8`](https://github.com/openshift/velero/commit/4365110ccbf8c922796cf86b5f20976f559d59a9) Merge pull request #581 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **openshift-velero-plugin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `3af0f05beb58`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `c68880e533af`
   - [`b6e4028e29ff`](https://github.com/openshift/oadp-operator/commit/b6e4028e29ff3f335d8158319214bb68ec04c0ed) Grant VMFR controller PVC delete permission
   - [`9d80c2d13710`](https://github.com/openshift/oadp-operator/commit/9d80c2d137104f21d60d4d2059181293e6bbdb22) UPSTREAM: <drop>: Updating go modules
   - [`77e87f8b64d7`](https://github.com/openshift/oadp-operator/commit/77e87f8b64d74c6700606a4dd134bdaec434d232) fix(nodeagent): propagate PodConfig.PriorityClassName to node-agent ConfigMap
   - [`80ca36813bec`](https://github.com/openshift/oadp-operator/commit/80ca36813becaddd07befbfe84f0d735da323ab6) Merge pull request #2459 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`da8a7d59763b`](https://github.com/openshift/oadp-operator/commit/da8a7d59763bb9c001115a390ab822ed4ebb107a) OADP-6065: auto-detect AWS region for CloudStorage-backed BSLs
+  - [`e5f674a83ad8`](https://github.com/openshift/oadp-operator/commit/e5f674a83ad8832534d4cac0f80a60fb3ed0f3d7) Address CodeRabbit review on PR#2453
+  - [`42b932f82862`](https://github.com/openshift/oadp-operator/commit/42b932f82862770565953a2b045e0e8ccfb1d0c2) Always rebuild BSL config from CloudStorage CR, not conditionally
+  - [`ca9e5e1893fb`](https://github.com/openshift/oadp-operator/commit/ca9e5e1893fb0aaf460b3af7610c4102e6fd3097) Preserve nil BSL config when no source provides configuration
   - [`ab0db65a621b`](https://github.com/openshift/oadp-operator/commit/ab0db65a621bd7a68a0718f06c2f001becc558bd) Fix 2 CVEs
   - [`7edc1f553f68`](https://github.com/openshift/oadp-operator/commit/7edc1f553f68383098860edc7118d03cf99ea97a) OADP-8830: use correct selector for non-admin controller policy
   - [`acfe6acd0d61`](https://github.com/openshift/oadp-operator/commit/acfe6acd0d61ff5b4d64a06adf49fb3352139318) assert exact non-admin NetworkPolicy pod selector
@@ -212,6 +221,7 @@ Latest `openshift/velero` commit: `4365110ccbf8`
   - [`a92831677e98`](https://github.com/openshift/oadp-operator/commit/a92831677e98103a252495ba6f2c887b2ab8d81d) UPSTREAM: <drop>: Updating go modules
   - [`4f83c95fbf74`](https://github.com/openshift/oadp-operator/commit/4f83c95fbf7466c985eaaafd256313d493a72b8a) Merge pull request #2465 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`3af0f05beb58`](https://github.com/openshift/oadp-operator/commit/3af0f05beb58ebf7395fed3cdd046d241c8ee969) Merge pull request #2464 from openshift-cherrypick-robot/cherry-pick-2454-to-oadp-1.6
+  - [`c68880e533af`](https://github.com/openshift/oadp-operator/commit/c68880e533af8fe1c38c4cb0f62351ce660c3c61) Merge pull request #2461 from openshift-cherrypick-robot/cherry-pick-2453-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `4365110ccbf8`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
@@ -516,11 +526,15 @@ Latest `openshift/velero` commit: `4365110ccbf8`
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `25e079bce7ab` → `24ca6dd477bd`
   - [`7d322931e9d0`](https://github.com/migtools/oadp-non-admin/commit/7d322931e9d034d34bd512f560f480683f1ae584) UPSTREAM: <drop>: Updating go modules
   - [`24ca6dd477bd`](https://github.com/migtools/oadp-non-admin/commit/24ca6dd477bd922a4117a7df43266b10094f979e) Merge pull request #386 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `3af0f05beb58`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `c68880e533af`
   - [`b6e4028e29ff`](https://github.com/openshift/oadp-operator/commit/b6e4028e29ff3f335d8158319214bb68ec04c0ed) Grant VMFR controller PVC delete permission
   - [`9d80c2d13710`](https://github.com/openshift/oadp-operator/commit/9d80c2d137104f21d60d4d2059181293e6bbdb22) UPSTREAM: <drop>: Updating go modules
   - [`77e87f8b64d7`](https://github.com/openshift/oadp-operator/commit/77e87f8b64d74c6700606a4dd134bdaec434d232) fix(nodeagent): propagate PodConfig.PriorityClassName to node-agent ConfigMap
   - [`80ca36813bec`](https://github.com/openshift/oadp-operator/commit/80ca36813becaddd07befbfe84f0d735da323ab6) Merge pull request #2459 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`da8a7d59763b`](https://github.com/openshift/oadp-operator/commit/da8a7d59763bb9c001115a390ab822ed4ebb107a) OADP-6065: auto-detect AWS region for CloudStorage-backed BSLs
+  - [`e5f674a83ad8`](https://github.com/openshift/oadp-operator/commit/e5f674a83ad8832534d4cac0f80a60fb3ed0f3d7) Address CodeRabbit review on PR#2453
+  - [`42b932f82862`](https://github.com/openshift/oadp-operator/commit/42b932f82862770565953a2b045e0e8ccfb1d0c2) Always rebuild BSL config from CloudStorage CR, not conditionally
+  - [`ca9e5e1893fb`](https://github.com/openshift/oadp-operator/commit/ca9e5e1893fb0aaf460b3af7610c4102e6fd3097) Preserve nil BSL config when no source provides configuration
   - [`ab0db65a621b`](https://github.com/openshift/oadp-operator/commit/ab0db65a621bd7a68a0718f06c2f001becc558bd) Fix 2 CVEs
   - [`7edc1f553f68`](https://github.com/openshift/oadp-operator/commit/7edc1f553f68383098860edc7118d03cf99ea97a) OADP-8830: use correct selector for non-admin controller policy
   - [`acfe6acd0d61`](https://github.com/openshift/oadp-operator/commit/acfe6acd0d61ff5b4d64a06adf49fb3352139318) assert exact non-admin NetworkPolicy pod selector
@@ -540,6 +554,7 @@ Latest `openshift/velero` commit: `4365110ccbf8`
   - [`a92831677e98`](https://github.com/openshift/oadp-operator/commit/a92831677e98103a252495ba6f2c887b2ab8d81d) UPSTREAM: <drop>: Updating go modules
   - [`4f83c95fbf74`](https://github.com/openshift/oadp-operator/commit/4f83c95fbf7466c985eaaafd256313d493a72b8a) Merge pull request #2465 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`3af0f05beb58`](https://github.com/openshift/oadp-operator/commit/3af0f05beb58ebf7395fed3cdd046d241c8ee969) Merge pull request #2464 from openshift-cherrypick-robot/cherry-pick-2454-to-oadp-1.6
+  - [`c68880e533af`](https://github.com/openshift/oadp-operator/commit/c68880e533af8fe1c38c4cb0f62351ce660c3c61) Merge pull request #2461 from openshift-cherrypick-robot/cherry-pick-2453-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `4365110ccbf8`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
@@ -827,11 +842,15 @@ Latest `openshift/velero` commit: `4365110ccbf8`
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `25e079bce7ab` → `24ca6dd477bd`
   - [`7d322931e9d0`](https://github.com/migtools/oadp-non-admin/commit/7d322931e9d034d34bd512f560f480683f1ae584) UPSTREAM: <drop>: Updating go modules
   - [`24ca6dd477bd`](https://github.com/migtools/oadp-non-admin/commit/24ca6dd477bd922a4117a7df43266b10094f979e) Merge pull request #386 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `3af0f05beb58`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `c68880e533af`
   - [`b6e4028e29ff`](https://github.com/openshift/oadp-operator/commit/b6e4028e29ff3f335d8158319214bb68ec04c0ed) Grant VMFR controller PVC delete permission
   - [`9d80c2d13710`](https://github.com/openshift/oadp-operator/commit/9d80c2d137104f21d60d4d2059181293e6bbdb22) UPSTREAM: <drop>: Updating go modules
   - [`77e87f8b64d7`](https://github.com/openshift/oadp-operator/commit/77e87f8b64d74c6700606a4dd134bdaec434d232) fix(nodeagent): propagate PodConfig.PriorityClassName to node-agent ConfigMap
   - [`80ca36813bec`](https://github.com/openshift/oadp-operator/commit/80ca36813becaddd07befbfe84f0d735da323ab6) Merge pull request #2459 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`da8a7d59763b`](https://github.com/openshift/oadp-operator/commit/da8a7d59763bb9c001115a390ab822ed4ebb107a) OADP-6065: auto-detect AWS region for CloudStorage-backed BSLs
+  - [`e5f674a83ad8`](https://github.com/openshift/oadp-operator/commit/e5f674a83ad8832534d4cac0f80a60fb3ed0f3d7) Address CodeRabbit review on PR#2453
+  - [`42b932f82862`](https://github.com/openshift/oadp-operator/commit/42b932f82862770565953a2b045e0e8ccfb1d0c2) Always rebuild BSL config from CloudStorage CR, not conditionally
+  - [`ca9e5e1893fb`](https://github.com/openshift/oadp-operator/commit/ca9e5e1893fb0aaf460b3af7610c4102e6fd3097) Preserve nil BSL config when no source provides configuration
   - [`ab0db65a621b`](https://github.com/openshift/oadp-operator/commit/ab0db65a621bd7a68a0718f06c2f001becc558bd) Fix 2 CVEs
   - [`7edc1f553f68`](https://github.com/openshift/oadp-operator/commit/7edc1f553f68383098860edc7118d03cf99ea97a) OADP-8830: use correct selector for non-admin controller policy
   - [`acfe6acd0d61`](https://github.com/openshift/oadp-operator/commit/acfe6acd0d61ff5b4d64a06adf49fb3352139318) assert exact non-admin NetworkPolicy pod selector
@@ -851,6 +870,7 @@ Latest `openshift/velero` commit: `4365110ccbf8`
   - [`a92831677e98`](https://github.com/openshift/oadp-operator/commit/a92831677e98103a252495ba6f2c887b2ab8d81d) UPSTREAM: <drop>: Updating go modules
   - [`4f83c95fbf74`](https://github.com/openshift/oadp-operator/commit/4f83c95fbf7466c985eaaafd256313d493a72b8a) Merge pull request #2465 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`3af0f05beb58`](https://github.com/openshift/oadp-operator/commit/3af0f05beb58ebf7395fed3cdd046d241c8ee969) Merge pull request #2464 from openshift-cherrypick-robot/cherry-pick-2454-to-oadp-1.6
+  - [`c68880e533af`](https://github.com/openshift/oadp-operator/commit/c68880e533af8fe1c38c4cb0f62351ce660c3c61) Merge pull request #2461 from openshift-cherrypick-robot/cherry-pick-2453-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `4365110ccbf8`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
