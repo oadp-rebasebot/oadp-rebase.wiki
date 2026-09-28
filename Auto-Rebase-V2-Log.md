@@ -1,5 +1,21 @@
 # Auto Rebase Log
 
+## 2026-09-28T15:38:11Z
+
+**Run:** [#92](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/36444455595)
+**Triggered by:** akarol (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kopia-oadp-1.6` | oadp-1.6 | wave1-always | ✅ Success | — |
+| `filebrowser-oadp-1.6` | oadp-1.6 | wave1-always | ✅ Success | — |
+| `oadp-vmdp-oadp-1.6` | oadp-1.6 | wave1-always | ✅ Success | — |
+
+---
+
 ## 2026-09-28T07:09:53Z
 
 **Run:** [#91](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/36390103200)
