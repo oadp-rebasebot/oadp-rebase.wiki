@@ -1,5 +1,17 @@
 # Auto Rebase Log
 
+## 2026-09-28T07:09:53Z
+
+**Run:** [#91](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/36390103200)
+**Triggered by:** akarol (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** false
+**Overall result:** skipped
+
+_No rebase targets found._
+
+---
+
 ## 2026-09-25T06:51:55Z
 
 **Run:** [#90](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/36104772416)
