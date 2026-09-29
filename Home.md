@@ -58,13 +58,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-3/18 repos ready (16%) | 18 error(s) | :mailbox_with_mail: bot triggered 6 times, 9 opened prs, 1 merged prs
+3/18 repos ready (16%) | 18 error(s) | :mailbox_with_mail: bot triggered 7 times, 13 opened prs, 1 merged prs
 
 :construction: Velero `v1.18.4` — 0/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [velero-plugin-for-legacy-aws #116](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/116) Wave 3 · **today**
+> Latest PR: [oadp-vm-file-restore #113](https://github.com/migtools/oadp-vm-file-restore/pull/113) Wave 4 · **today**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
@@ -81,13 +81,17 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 - [velero-plugin-for-legacy-aws #116](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/116) — Wave 3 (2026-09-29)
 - [velero-plugin-for-microsoft-azure #176](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/176) — Wave 3 (2026-09-28)
 - [velero-plugin-for-gcp #176](https://github.com/openshift/velero-plugin-for-gcp/pull/176) — Wave 3 (2026-09-28)
+- [oadp-non-admin #388](https://github.com/migtools/oadp-non-admin/pull/388) — Wave 4 (2026-09-29)
+- [openshift-velero-plugin #484](https://github.com/openshift/openshift-velero-plugin/pull/484) — Wave 4 (2026-09-29)
+- [kubevirt-datamover-controller #242](https://github.com/migtools/kubevirt-datamover-controller/pull/242) — Wave 4 (2026-09-29)
+- [oadp-vm-file-restore #113](https://github.com/migtools/oadp-vm-file-restore/pull/113) — Wave 4 (2026-09-29)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-3/18 repos ready (16%) | 18 error(s) | :mailbox_with_mail: bot triggered 6 times, 9 opened prs, 1 merged prs
+3/18 repos ready (16%) | 18 error(s) | :mailbox_with_mail: bot triggered 7 times, 13 opened prs, 1 merged prs
 :construction: Velero v1.18.4 — 0/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -114,6 +118,14 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/176
   • velero-plugin-for-gcp #176 — Wave 3 (2026-09-28)
     https://github.com/openshift/velero-plugin-for-gcp/pull/176
+  • oadp-non-admin #388 — Wave 4 (2026-09-29)
+    https://github.com/migtools/oadp-non-admin/pull/388
+  • openshift-velero-plugin #484 — Wave 4 (2026-09-29)
+    https://github.com/openshift/openshift-velero-plugin/pull/484
+  • kubevirt-datamover-controller #242 — Wave 4 (2026-09-29)
+    https://github.com/migtools/kubevirt-datamover-controller/pull/242
+  • oadp-vm-file-restore #113 — Wave 4 (2026-09-29)
+    https://github.com/migtools/oadp-vm-file-restore/pull/113
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
