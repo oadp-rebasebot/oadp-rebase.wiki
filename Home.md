@@ -64,7 +64,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-must-gather #172](https://github.com/openshift/oadp-must-gather/pull/172) Wave 5 · **today**
+> Latest PR: [oadp-must-gather #172](https://github.com/openshift/oadp-must-gather/pull/172) Wave 5 · **1 day ago**
 
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
