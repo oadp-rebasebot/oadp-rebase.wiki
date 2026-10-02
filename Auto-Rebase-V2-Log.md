@@ -1,5 +1,19 @@
 # Auto Rebase Log
 
+## 2026-10-02T09:18:58Z
+
+**Run:** [#108](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/36988434679)
+**Triggered by:** akarol (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** true
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `oadp-operator-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | — |
+
+---
+
 ## 2026-10-02T09:10:17Z
 
 **Run:** [#107](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/36988178808)
