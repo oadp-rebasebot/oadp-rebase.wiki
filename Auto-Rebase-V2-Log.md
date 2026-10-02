@@ -1,5 +1,19 @@
 # Auto Rebase Log
 
+## 2026-10-02T16:33:00Z
+
+**Run:** [#111](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/37033826526)
+**Triggered by:** weshayutin (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kubevirt-datamover-controller-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | [link](https://github.com/migtools/kubevirt-datamover-controller/pull/243) |
+
+---
+
 ## 2026-10-02T14:06:59Z
 
 **Run:** [#110](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/37016063307)
