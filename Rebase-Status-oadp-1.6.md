@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-10-13 15:07 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-10-13 15:47 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **13/18 repos ready (72%)** | 5 errors
 
@@ -46,11 +46,11 @@ Latest `openshift/velero` commit: `0e0b11d9e114`
 
 **oadp-vmdp**
 - :chart_with_downwards_trend: `golang.org/x/mod`: `v0.40.0` → `v0.41.0`
+- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.47.0` → `v0.48.0`
+- :chart_with_downwards_trend: `golang.org/x/sync`: `v0.22.0` → `v0.23.0`
 - :chart_with_downwards_trend: `golang.org/x/term`: `v0.45.0` → `v0.46.0`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.41.0` → `v0.42.0`
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.55.0` → `v0.57.0`
-- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.47.0` → `v0.48.0`
-- :chart_with_downwards_trend: `golang.org/x/sync`: `v0.22.0` → `v0.23.0`
 - :chart_with_downwards_trend: `golang.org/x/net`: `v0.58.0` → `v0.60.0`
 - :x: 7 direct deps downgraded vs upstream
 

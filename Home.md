@@ -124,29 +124,43 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-2/11 repos ready (18%) | 9 error(s) | :mailbox_with_mail: bot triggered 1 times, 0 opened prs, 0 merged prs
+2/11 repos ready (18%) | 9 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 0 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
-:white_check_mark: No open CVE fix PRs
+:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-2)
+
+> Latest PR: [kopia #57](https://github.com/migtools/kopia/pull/57) Wave 1 · **today**
 
 - :construction: [Wave 3 — Plugins and Operator (0/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-06)
 - :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-01)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-02)
+
+**Open rebase PRs:**
+
+- [kopia #57](https://github.com/migtools/kopia/pull/57) — Wave 1 (2026-10-13)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.4*
-2/11 repos ready (18%) | 9 error(s) | :mailbox_with_mail: bot triggered 1 times, 0 opened prs, 0 merged prs
+2/11 repos ready (18%) | 9 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 0 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
-:white_check_mark: No open CVE fix PRs
+:shield: 2 open CVE fix PR(s)
+  • migtools/kopia #57 — Fix 10 CVEs (CVE-2026-34986, CVE-2026-56854, CVE-2026-56864, ...)
+    https://github.com/migtools/kopia/pull/57
+  • openshift/restic #72 — Fix 7 CVEs (CVE-2025-65637, CVE-2026-56854, CVE-2026-78669, ...)
+    https://github.com/openshift/restic/pull/72
 
 :construction: Waves needing attention:
   • Wave 3 — Plugins and Operator (0/6)
   • Wave 4 — Downstream Controllers (0/1)
   • Wave 5 — Final Dependents (0/2)
+
+:memo: Open rebase PRs:
+  • kopia #57 — Wave 1 (2026-10-13)
+    https://github.com/migtools/kopia/pull/57
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
