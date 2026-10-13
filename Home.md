@@ -58,33 +58,39 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-13/18 repos ready (72%) | 5 error(s) | :mailbox_with_mail: bot triggered 0 times, 3 opened prs, 3 merged prs
+14/18 repos ready (77%) | 4 error(s) | :mailbox_with_mail: bot triggered 1 times, 4 opened prs, 3 merged prs
 
 :white_check_mark: Velero `v1.18.4` — all 14 repos aligned
 
-:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-1)
+:white_check_mark: No open CVE fix PRs
 
-- :construction: [Wave 1 — Independent Dependencies (2/3)](Rebase-Status-oadp-1.6#construction-wave-1--independent-dependencies-23)
+> Latest PR: [velero #589](https://github.com/openshift/velero/pull/589) Wave 2 · **today**
+
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
 - :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-13)
+
+**Open rebase PRs:**
+
+- [velero #589](https://github.com/openshift/velero/pull/589) — Wave 2 (2026-10-13)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-13/18 repos ready (72%) | 5 error(s) | :mailbox_with_mail: bot triggered 0 times, 3 opened prs, 3 merged prs
+14/18 repos ready (77%) | 4 error(s) | :mailbox_with_mail: bot triggered 1 times, 4 opened prs, 3 merged prs
 :white_check_mark: Velero v1.18.4 — all 14 repos aligned
-:shield: 1 open CVE fix PR(s)
-  • migtools/oadp-vmdp #41 — CVE fix/oadp vmdp/oadp 1.6/CVE 2026 78669
-    https://github.com/migtools/oadp-vmdp/pull/41
+:white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
-  • Wave 1 — Independent Dependencies (2/3)
   • Wave 2 — Velero Integration (0/1)
   • Wave 3 — Plugins and Operator (6/7)
   • Wave 5 — Final Dependents (1/3)
+
+:memo: Open rebase PRs:
+  • velero #589 — Wave 2 (2026-10-13)
+    https://github.com/openshift/velero/pull/589
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
