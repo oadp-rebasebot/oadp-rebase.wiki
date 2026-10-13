@@ -8,7 +8,7 @@
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [udistribution #186](https://github.com/migtools/udistribution/pull/186) Wave 1 · **42 days ago**
+> Latest PR: [udistribution #186](https://github.com/migtools/udistribution/pull/186) Wave 1 · **43 days ago**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
@@ -58,40 +58,33 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 3 opened prs, 0 merged prs
+13/18 repos ready (72%) | 5 error(s) | :mailbox_with_mail: bot triggered 0 times, 3 opened prs, 3 merged prs
 
 :white_check_mark: Velero `v1.18.4` — all 14 repos aligned
 
-:shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-3)
+:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-1)
 
-> Latest PR: [filebrowser #46](https://github.com/migtools/filebrowser/pull/46) Wave 1 · **today**
-
-
-**Open rebase PRs:**
-
-- [kopia #56](https://github.com/migtools/kopia/pull/56) — Wave 1 (2026-10-12)
-- [filebrowser #46](https://github.com/migtools/filebrowser/pull/46) — Wave 1 (2026-10-12)
+- :construction: [Wave 1 — Independent Dependencies (2/3)](Rebase-Status-oadp-1.6#construction-wave-1--independent-dependencies-23)
+- :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
+- :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
+- :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-13)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 3 opened prs, 0 merged prs
+13/18 repos ready (72%) | 5 error(s) | :mailbox_with_mail: bot triggered 0 times, 3 opened prs, 3 merged prs
 :white_check_mark: Velero v1.18.4 — all 14 repos aligned
-:shield: 3 open CVE fix PR(s)
-  • migtools/kopia #56 — Fix CVE-2026-78669
-    https://github.com/migtools/kopia/pull/56
-  • openshift/restic #71 — Fix CVE-2026-78669
-    https://github.com/openshift/restic/pull/71
-  • migtools/filebrowser #46 — Fix CVE-2026-78669
-    https://github.com/migtools/filebrowser/pull/46
+:shield: 1 open CVE fix PR(s)
+  • migtools/oadp-vmdp #41 — CVE fix/oadp vmdp/oadp 1.6/CVE 2026 78669
+    https://github.com/migtools/oadp-vmdp/pull/41
 
-:memo: Open rebase PRs:
-  • kopia #56 — Wave 1 (2026-10-12)
-    https://github.com/migtools/kopia/pull/56
-  • filebrowser #46 — Wave 1 (2026-10-12)
-    https://github.com/migtools/filebrowser/pull/46
+:construction: Waves needing attention:
+  • Wave 1 — Independent Dependencies (2/3)
+  • Wave 2 — Velero Integration (0/1)
+  • Wave 3 — Plugins and Operator (6/7)
+  • Wave 5 — Final Dependents (1/3)
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
