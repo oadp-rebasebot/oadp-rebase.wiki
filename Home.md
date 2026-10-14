@@ -58,41 +58,21 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-15/18 repos ready (83%) | 3 error(s) | :mailbox_with_mail: bot triggered 4 times, 18 opened prs, 15 merged prs
+18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 4 times, 18 opened prs, 18 merged prs
 
 :white_check_mark: Velero `v1.18.4` — all 14 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [kubevirt-datamover-plugin #71](https://github.com/migtools/kubevirt-datamover-plugin/pull/71) Wave 5 · **today**
-
-- :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
-
-**Open rebase PRs:**
-
-- [oadp-must-gather #176](https://github.com/openshift/oadp-must-gather/pull/176) — Wave 5 (2026-10-14)
-- [oadp-cli #279](https://github.com/migtools/oadp-cli/pull/279) — Wave 5 (2026-10-14)
-- [kubevirt-datamover-plugin #71](https://github.com/migtools/kubevirt-datamover-plugin/pull/71) — Wave 5 (2026-10-14)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-15/18 repos ready (83%) | 3 error(s) | :mailbox_with_mail: bot triggered 4 times, 18 opened prs, 15 merged prs
+18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 4 times, 18 opened prs, 18 merged prs
 :white_check_mark: Velero v1.18.4 — all 14 repos aligned
 :white_check_mark: No open CVE fix PRs
-
-:construction: Waves needing attention:
-  • Wave 5 — Final Dependents (0/3)
-
-:memo: Open rebase PRs:
-  • oadp-must-gather #176 — Wave 5 (2026-10-14)
-    https://github.com/openshift/oadp-must-gather/pull/176
-  • oadp-cli #279 — Wave 5 (2026-10-14)
-    https://github.com/migtools/oadp-cli/pull/279
-  • kubevirt-datamover-plugin #71 — Wave 5 (2026-10-14)
-    https://github.com/migtools/kubevirt-datamover-plugin/pull/71
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
@@ -214,6 +194,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 | Date | Score | Triggered | Opened | Merged |
 |------|-------|-----------|--------|--------|
+| 2026-10-14 | 18/18 repos ready (100%) | 4 | 18 | 18 |
 | 2026-10-12 | 18/18 repos ready (100%) | 1 | 0 | 0 |
 | 2026-10-03 | 18/18 repos ready (100%) | 5 | 14 | 14 |
 | 2026-10-01 | 18/18 repos ready (100%) | 12 | 25 | 25 |
