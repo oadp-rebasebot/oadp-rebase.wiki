@@ -8,7 +8,7 @@
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [udistribution #186](https://github.com/migtools/udistribution/pull/186) Wave 1 · **45 days ago**
+> Latest PR: [udistribution #186](https://github.com/migtools/udistribution/pull/186) Wave 1 · **46 days ago**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
@@ -118,7 +118,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [velero #590](https://github.com/openshift/velero/pull/590) Wave 2 · **today**
+> Latest PR: [velero #590](https://github.com/openshift/velero/pull/590) Wave 2 · **1 day ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.4#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-06)
