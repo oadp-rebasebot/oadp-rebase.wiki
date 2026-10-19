@@ -58,21 +58,40 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+14/18 repos ready (77%) | 4 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 0 merged prs
 
 :white_check_mark: Velero `v1.18.4` — all 14 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
+> Latest PR: [openshift-velero-plugin #491](https://github.com/openshift/openshift-velero-plugin/pull/491) Wave 4 · **today**
+
+- :construction: [Wave 4 — Downstream Controllers (2/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-24)
+- :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-13)
+
+**Open rebase PRs:**
+
+- [oadp-non-admin #392](https://github.com/migtools/oadp-non-admin/pull/392) — Wave 4 (2026-10-19)
+- [openshift-velero-plugin #491](https://github.com/openshift/openshift-velero-plugin/pull/491) — Wave 4 (2026-10-19)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+14/18 repos ready (77%) | 4 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 0 merged prs
 :white_check_mark: Velero v1.18.4 — all 14 repos aligned
 :white_check_mark: No open CVE fix PRs
+
+:construction: Waves needing attention:
+  • Wave 4 — Downstream Controllers (2/4)
+  • Wave 5 — Final Dependents (1/3)
+
+:memo: Open rebase PRs:
+  • oadp-non-admin #392 — Wave 4 (2026-10-19)
+    https://github.com/migtools/oadp-non-admin/pull/392
+  • openshift-velero-plugin #491 — Wave 4 (2026-10-19)
+    https://github.com/openshift/openshift-velero-plugin/pull/491
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
