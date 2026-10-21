@@ -112,20 +112,22 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-8/11 repos ready (72%) | 3 error(s) | :mailbox_with_mail: bot triggered 6 times, 12 opened prs, 9 merged prs
+6/11 repos ready (54%) | 5 error(s) | :mailbox_with_mail: bot triggered 7 times, 13 opened prs, 11 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
-:shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-3)
+:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-1)
 
-> Latest PR: [kopia #59](https://github.com/migtools/kopia/pull/59) Wave 1 · **today**
+> Latest PR: [velero #598](https://github.com/openshift/velero/pull/598) Wave 2 · **today**
 
+- :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.4#construction-wave-2--velero-integration-01)
+- :construction: [Wave 3 — Plugins and Operator (5/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-56)
 - :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-01)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-02)
 
 **Open rebase PRs:**
 
-- [kopia #59](https://github.com/migtools/kopia/pull/59) — Wave 1 (2026-10-21)
+- [velero #598](https://github.com/openshift/velero/pull/598) — Wave 2 (2026-10-21)
 - [oadp-operator #2503](https://github.com/openshift/oadp-operator/pull/2503) — Wave 3 (2026-10-21)
 
 <details>
@@ -133,23 +135,21 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-8/11 repos ready (72%) | 3 error(s) | :mailbox_with_mail: bot triggered 6 times, 12 opened prs, 9 merged prs
+6/11 repos ready (54%) | 5 error(s) | :mailbox_with_mail: bot triggered 7 times, 13 opened prs, 11 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
-:shield: 3 open CVE fix PR(s)
-  • migtools/kopia #59 — Fix CVE-2026-63209
-    https://github.com/migtools/kopia/pull/59
-  • openshift/restic #73 — Fix CVE-2026-63209
-    https://github.com/openshift/restic/pull/73
+:shield: 1 open CVE fix PR(s)
   • openshift/oadp-operator #2503 — Fix CVE-2026-63209
     https://github.com/openshift/oadp-operator/pull/2503
 
 :construction: Waves needing attention:
+  • Wave 2 — Velero Integration (0/1)
+  • Wave 3 — Plugins and Operator (5/6)
   • Wave 4 — Downstream Controllers (0/1)
   • Wave 5 — Final Dependents (0/2)
 
 :memo: Open rebase PRs:
-  • kopia #59 — Wave 1 (2026-10-21)
-    https://github.com/migtools/kopia/pull/59
+  • velero #598 — Wave 2 (2026-10-21)
+    https://github.com/openshift/velero/pull/598
   • oadp-operator #2503 — Wave 3 (2026-10-21)
     https://github.com/openshift/oadp-operator/pull/2503
 
