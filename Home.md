@@ -112,19 +112,20 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-8/11 repos ready (72%) | 3 error(s) | :mailbox_with_mail: bot triggered 6 times, 10 opened prs, 9 merged prs
+8/11 repos ready (72%) | 3 error(s) | :mailbox_with_mail: bot triggered 6 times, 12 opened prs, 9 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
-:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-1)
+:shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-3)
 
-> Latest PR: [oadp-operator #2503](https://github.com/openshift/oadp-operator/pull/2503) Wave 3 · **today**
+> Latest PR: [kopia #59](https://github.com/migtools/kopia/pull/59) Wave 1 · **today**
 
 - :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-01)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-02)
 
 **Open rebase PRs:**
 
+- [kopia #59](https://github.com/migtools/kopia/pull/59) — Wave 1 (2026-10-21)
 - [oadp-operator #2503](https://github.com/openshift/oadp-operator/pull/2503) — Wave 3 (2026-10-21)
 
 <details>
@@ -132,9 +133,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-8/11 repos ready (72%) | 3 error(s) | :mailbox_with_mail: bot triggered 6 times, 10 opened prs, 9 merged prs
+8/11 repos ready (72%) | 3 error(s) | :mailbox_with_mail: bot triggered 6 times, 12 opened prs, 9 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
-:shield: 1 open CVE fix PR(s)
+:shield: 3 open CVE fix PR(s)
+  • migtools/kopia #59 — Fix CVE-2026-63209
+    https://github.com/migtools/kopia/pull/59
+  • openshift/restic #73 — Fix CVE-2026-63209
+    https://github.com/openshift/restic/pull/73
   • openshift/oadp-operator #2503 — Fix CVE-2026-63209
     https://github.com/openshift/oadp-operator/pull/2503
 
@@ -143,6 +148,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 5 — Final Dependents (0/2)
 
 :memo: Open rebase PRs:
+  • kopia #59 — Wave 1 (2026-10-21)
+    https://github.com/migtools/kopia/pull/59
   • oadp-operator #2503 — Wave 3 (2026-10-21)
     https://github.com/openshift/oadp-operator/pull/2503
 
