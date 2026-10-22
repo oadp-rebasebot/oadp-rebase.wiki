@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-10-22 05:30 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-10-22 05:32 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **1/11 repos ready (9%)** | 10 errors
 
@@ -202,6 +202,14 @@ Latest `openshift/velero` commit: `5674777677b5`
   - [`d50a59dcb177`](https://github.com/migtools/kopia/commit/d50a59dcb1773d36a8b7752ad82ef2f0de541887) ci: disable upstream-only license-check and code-coverage workflows
   - [`79289ad3a4f0`](https://github.com/migtools/kopia/commit/79289ad3a4f01c390b26115a042454accbb42058) fix(test): repair internal/epoch test build broken by Go 1.25.8 bump
   - [`cac232fd9119`](https://github.com/migtools/kopia/commit/cac232fd9119a5de442b874f39e0a3b08719adf1) Merge pull request #63 from migtools/ci/disable-upstream-workflows-1.4
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `8c9b4fe2502c` → `cac232fd9119`
+  - [`cadf48e89453`](https://github.com/migtools/kopia/commit/cadf48e89453b18694e7744beeb3d283c22ceeb9) Fix 10 CVEs
+  - [`5df37bbf94f9`](https://github.com/migtools/kopia/commit/5df37bbf94f9f3af22a8aaa9aa7471fe5d342197) Merge pull request #57 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261013-1
+  - [`41f157b1cf6d`](https://github.com/migtools/kopia/commit/41f157b1cf6d67c5f84b76a02997c255adf9a1bd) Fix 1 CVEs
+  - [`32202dc3afcd`](https://github.com/migtools/kopia/commit/32202dc3afcde63d2885c42905273c7b294ad391) Merge pull request #59 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261021-1
+  - [`d50a59dcb177`](https://github.com/migtools/kopia/commit/d50a59dcb1773d36a8b7752ad82ef2f0de541887) ci: disable upstream-only license-check and code-coverage workflows
+  - [`79289ad3a4f0`](https://github.com/migtools/kopia/commit/79289ad3a4f01c390b26115a042454accbb42058) fix(test): repair internal/epoch test build broken by Go 1.25.8 bump
+  - [`cac232fd9119`](https://github.com/migtools/kopia/commit/cac232fd9119a5de442b874f39e0a3b08719adf1) Merge pull request #63 from migtools/ci/disable-upstream-workflows-1.4
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.4): `739af56b30cb` → `b8772004fb30`
   - [`07e7ea541c0d`](https://github.com/openshift/restic/commit/07e7ea541c0d0866eed29b712b2fe9ca51355d6c) Fix 7 CVEs
   - [`4c28891344ef`](https://github.com/openshift/restic/commit/4c28891344efe989d8f9a47542e9e380eecc3dd6) Merge pull request #72 from oadp-rebasebot/cve-fix/restic/oadp-1.4/20261013-1
@@ -226,14 +234,6 @@ Latest `openshift/velero` commit: `5674777677b5`
   - [`95f0016887d9`](https://github.com/openshift/velero/commit/95f0016887d978d028c1391b8a59985c77638b08) Merge pull request #598 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`b7c72078ead2`](https://github.com/openshift/velero/commit/b7c72078ead296bd7a34824494b417bd3345291a) Merge pull request #595 from redhat-chai-bot/add-akarol-owners-oadp-1.4
   - [`5674777677b5`](https://github.com/openshift/velero/commit/5674777677b58280161ca5ad599f54f176d19916) Merge pull request #591 from redhat-chai-bot/fix/bump-golangci-lint-v2.14.0
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `8c9b4fe2502c` → `cac232fd9119`
-  - [`cadf48e89453`](https://github.com/migtools/kopia/commit/cadf48e89453b18694e7744beeb3d283c22ceeb9) Fix 10 CVEs
-  - [`5df37bbf94f9`](https://github.com/migtools/kopia/commit/5df37bbf94f9f3af22a8aaa9aa7471fe5d342197) Merge pull request #57 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261013-1
-  - [`41f157b1cf6d`](https://github.com/migtools/kopia/commit/41f157b1cf6d67c5f84b76a02997c255adf9a1bd) Fix 1 CVEs
-  - [`32202dc3afcd`](https://github.com/migtools/kopia/commit/32202dc3afcde63d2885c42905273c7b294ad391) Merge pull request #59 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261021-1
-  - [`d50a59dcb177`](https://github.com/migtools/kopia/commit/d50a59dcb1773d36a8b7752ad82ef2f0de541887) ci: disable upstream-only license-check and code-coverage workflows
-  - [`79289ad3a4f0`](https://github.com/migtools/kopia/commit/79289ad3a4f01c390b26115a042454accbb42058) fix(test): repair internal/epoch test build broken by Go 1.25.8 bump
-  - [`cac232fd9119`](https://github.com/migtools/kopia/commit/cac232fd9119a5de442b874f39e0a3b08719adf1) Merge pull request #63 from migtools/ci/disable-upstream-workflows-1.4
 
 **oadp-cli**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `2945c62545ba` → `5674777677b5`
