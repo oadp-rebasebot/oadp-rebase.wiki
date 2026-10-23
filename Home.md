@@ -124,37 +124,38 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-9/11 repos ready (81%) | 2 error(s) | :mailbox_with_mail: bot triggered 16 times, 36 opened prs, 33 merged prs
+9/11 repos ready (81%) | 2 error(s) | :mailbox_with_mail: bot triggered 17 times, 38 opened prs, 34 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
-:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-1)
+:white_check_mark: No open CVE fix PRs
 
-> Latest PR: [openshift-velero-plugin #503](https://github.com/openshift/openshift-velero-plugin/pull/503) Wave 4 · **today**
+> Latest PR: [oadp-must-gather #182](https://github.com/openshift/oadp-must-gather/pull/182) Wave 5 · **today**
 
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-02)
 
 **Open rebase PRs:**
 
-- [openshift-velero-plugin #503](https://github.com/openshift/openshift-velero-plugin/pull/503) — Wave 4 (2026-10-23)
+- [oadp-must-gather #182](https://github.com/openshift/oadp-must-gather/pull/182) — Wave 5 (2026-10-23)
+- [oadp-cli #285](https://github.com/migtools/oadp-cli/pull/285) — Wave 5 (2026-10-23)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.4*
-9/11 repos ready (81%) | 2 error(s) | :mailbox_with_mail: bot triggered 16 times, 36 opened prs, 33 merged prs
+9/11 repos ready (81%) | 2 error(s) | :mailbox_with_mail: bot triggered 17 times, 38 opened prs, 34 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
-:shield: 1 open CVE fix PR(s)
-  • openshift/openshift-velero-plugin #503 — Fix 5 CVEs (CVE-2024-41110, CVE-2026-34986, CVE-2025-66506, ...)
-    https://github.com/openshift/openshift-velero-plugin/pull/503
+:white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 5 — Final Dependents (0/2)
 
 :memo: Open rebase PRs:
-  • openshift-velero-plugin #503 — Wave 4 (2026-10-23)
-    https://github.com/openshift/openshift-velero-plugin/pull/503
+  • oadp-must-gather #182 — Wave 5 (2026-10-23)
+    https://github.com/openshift/oadp-must-gather/pull/182
+  • oadp-cli #285 — Wave 5 (2026-10-23)
+    https://github.com/migtools/oadp-cli/pull/285
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
