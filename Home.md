@@ -124,39 +124,25 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-8/11 repos ready (72%) | 3 error(s) | :mailbox_with_mail: bot triggered 16 times, 35 opened prs, 32 merged prs
+9/11 repos ready (81%) | 2 error(s) | :mailbox_with_mail: bot triggered 16 times, 35 opened prs, 33 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
-:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-1)
+:white_check_mark: No open CVE fix PRs
 
-> Latest PR: [openshift-velero-plugin #502](https://github.com/openshift/openshift-velero-plugin/pull/502) Wave 4 · **today**
-
-- :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-01)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-02)
-
-**Open rebase PRs:**
-
-- [openshift-velero-plugin #502](https://github.com/openshift/openshift-velero-plugin/pull/502) — Wave 4 (2026-10-23)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.4*
-8/11 repos ready (72%) | 3 error(s) | :mailbox_with_mail: bot triggered 16 times, 35 opened prs, 32 merged prs
+9/11 repos ready (81%) | 2 error(s) | :mailbox_with_mail: bot triggered 16 times, 35 opened prs, 33 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
-:shield: 1 open CVE fix PR(s)
-  • openshift/openshift-velero-plugin #501 — Fix 5 CVEs (CVE-2024-41110, CVE-2026-34986, CVE-2025-66506, ...)
-    https://github.com/openshift/openshift-velero-plugin/pull/501
+:white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
-  • Wave 4 — Downstream Controllers (0/1)
   • Wave 5 — Final Dependents (0/2)
-
-:memo: Open rebase PRs:
-  • openshift-velero-plugin #502 — Wave 4 (2026-10-23)
-    https://github.com/openshift/openshift-velero-plugin/pull/502
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
