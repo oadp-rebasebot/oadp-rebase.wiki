@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-10-27 16:17 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-10-27 16:50 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **1/13 repos ready (7%)** | 13 errors
 
@@ -8,7 +8,7 @@ _Generated 2026-10-27 16:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 All 11 repos pinned at or after `v1.16.2` (`a60808256d36`)
 
-Latest `openshift/velero` commit: `a48122a5773e`
+Latest `openshift/velero` commit: `99ef9f01fce3`
 
 | Repo | Pinned Commit | Tag | Latest |
 | --- | --- | :---: | :---: |
@@ -59,7 +59,9 @@ Latest `openshift/velero` commit: `a48122a5773e`
 | [velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.12.2](https://github.com/velero-io/velero-plugin-for-gcp/tree/v1.12.2) | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-gcp/tree/rebase-bot-oadp-1.5) | ✅ | [1.25.0](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-gcp) | 0/1 | ✅ | [2026-10-27](https://quay.io/repository/konveyor/velero-plugin-for-gcp?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.5/konflux.Dockerfile) |
 
 **kubevirt-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `a48122a5773e`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+  - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
+  - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
   - [`256486499cd3`](https://github.com/openshift/velero/commit/256486499cd30022d2654cd0e99a99823acc3f67) ci: pin Bitnami MinIO build in the e2e workflow on oadp-1.5
   - [`169d41bb4bed`](https://github.com/openshift/velero/commit/169d41bb4bed6debc4d0dc742b990919f74a8e97) ci: replace unmaintained engineerd/setup-kind with helm/kind-action in e2e workflow
@@ -67,10 +69,14 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`31d41dff6dc7`](https://github.com/openshift/velero/commit/31d41dff6dc7a6b751eff1b66b3978c3751f6d31) Merge pull request #567 from kaovilai/workflow-skip-on-forks-oadp-1.5
   - [`12946909f3cf`](https://github.com/openshift/velero/commit/12946909f3cfcbb7128cf73137fd46b8d6a45d2a) Add akarol and PrasadJoshi12 to OWNERS
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
+  - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
+  - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
 - :x: upstream https://github.com/kubevirt/kubevirt-velero-plugin:release-v0.8 has commits not in migtools/kubevirt-velero-plugin:oadp-1.5
 
 **hypershift-oadp-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `a48122a5773e`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+  - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
+  - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
   - [`256486499cd3`](https://github.com/openshift/velero/commit/256486499cd30022d2654cd0e99a99823acc3f67) ci: pin Bitnami MinIO build in the e2e workflow on oadp-1.5
   - [`169d41bb4bed`](https://github.com/openshift/velero/commit/169d41bb4bed6debc4d0dc742b990919f74a8e97) ci: replace unmaintained engineerd/setup-kind with helm/kind-action in e2e workflow
@@ -78,9 +84,13 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`31d41dff6dc7`](https://github.com/openshift/velero/commit/31d41dff6dc7a6b751eff1b66b3978c3751f6d31) Merge pull request #567 from kaovilai/workflow-skip-on-forks-oadp-1.5
   - [`12946909f3cf`](https://github.com/openshift/velero/commit/12946909f3cfcbb7128cf73137fd46b8d6a45d2a) Add akarol and PrasadJoshi12 to OWNERS
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
+  - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
+  - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
 
 **oadp-operator**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `a48122a5773e`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+  - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
+  - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
   - [`256486499cd3`](https://github.com/openshift/velero/commit/256486499cd30022d2654cd0e99a99823acc3f67) ci: pin Bitnami MinIO build in the e2e workflow on oadp-1.5
   - [`169d41bb4bed`](https://github.com/openshift/velero/commit/169d41bb4bed6debc4d0dc742b990919f74a8e97) ci: replace unmaintained engineerd/setup-kind with helm/kind-action in e2e workflow
@@ -88,9 +98,13 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`31d41dff6dc7`](https://github.com/openshift/velero/commit/31d41dff6dc7a6b751eff1b66b3978c3751f6d31) Merge pull request #567 from kaovilai/workflow-skip-on-forks-oadp-1.5
   - [`12946909f3cf`](https://github.com/openshift/velero/commit/12946909f3cfcbb7128cf73137fd46b8d6a45d2a) Add akarol and PrasadJoshi12 to OWNERS
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
+  - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
+  - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
 
 **velero-plugin-for-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `a48122a5773e`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+  - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
+  - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
   - [`256486499cd3`](https://github.com/openshift/velero/commit/256486499cd30022d2654cd0e99a99823acc3f67) ci: pin Bitnami MinIO build in the e2e workflow on oadp-1.5
   - [`169d41bb4bed`](https://github.com/openshift/velero/commit/169d41bb4bed6debc4d0dc742b990919f74a8e97) ci: replace unmaintained engineerd/setup-kind with helm/kind-action in e2e workflow
@@ -98,9 +112,13 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`31d41dff6dc7`](https://github.com/openshift/velero/commit/31d41dff6dc7a6b751eff1b66b3978c3751f6d31) Merge pull request #567 from kaovilai/workflow-skip-on-forks-oadp-1.5
   - [`12946909f3cf`](https://github.com/openshift/velero/commit/12946909f3cfcbb7128cf73137fd46b8d6a45d2a) Add akarol and PrasadJoshi12 to OWNERS
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
+  - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
+  - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
 
 **velero-plugin-for-legacy-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `a48122a5773e`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+  - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
+  - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
   - [`256486499cd3`](https://github.com/openshift/velero/commit/256486499cd30022d2654cd0e99a99823acc3f67) ci: pin Bitnami MinIO build in the e2e workflow on oadp-1.5
   - [`169d41bb4bed`](https://github.com/openshift/velero/commit/169d41bb4bed6debc4d0dc742b990919f74a8e97) ci: replace unmaintained engineerd/setup-kind with helm/kind-action in e2e workflow
@@ -108,9 +126,13 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`31d41dff6dc7`](https://github.com/openshift/velero/commit/31d41dff6dc7a6b751eff1b66b3978c3751f6d31) Merge pull request #567 from kaovilai/workflow-skip-on-forks-oadp-1.5
   - [`12946909f3cf`](https://github.com/openshift/velero/commit/12946909f3cfcbb7128cf73137fd46b8d6a45d2a) Add akarol and PrasadJoshi12 to OWNERS
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
+  - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
+  - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
 
 **velero-plugin-for-microsoft-azure**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `a48122a5773e`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+  - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
+  - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
   - [`256486499cd3`](https://github.com/openshift/velero/commit/256486499cd30022d2654cd0e99a99823acc3f67) ci: pin Bitnami MinIO build in the e2e workflow on oadp-1.5
   - [`169d41bb4bed`](https://github.com/openshift/velero/commit/169d41bb4bed6debc4d0dc742b990919f74a8e97) ci: replace unmaintained engineerd/setup-kind with helm/kind-action in e2e workflow
@@ -118,9 +140,13 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`31d41dff6dc7`](https://github.com/openshift/velero/commit/31d41dff6dc7a6b751eff1b66b3978c3751f6d31) Merge pull request #567 from kaovilai/workflow-skip-on-forks-oadp-1.5
   - [`12946909f3cf`](https://github.com/openshift/velero/commit/12946909f3cfcbb7128cf73137fd46b8d6a45d2a) Add akarol and PrasadJoshi12 to OWNERS
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
+  - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
+  - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
 
 **velero-plugin-for-gcp**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `a48122a5773e`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+  - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
+  - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
   - [`256486499cd3`](https://github.com/openshift/velero/commit/256486499cd30022d2654cd0e99a99823acc3f67) ci: pin Bitnami MinIO build in the e2e workflow on oadp-1.5
   - [`169d41bb4bed`](https://github.com/openshift/velero/commit/169d41bb4bed6debc4d0dc742b990919f74a8e97) ci: replace unmaintained engineerd/setup-kind with helm/kind-action in e2e workflow
@@ -128,6 +154,8 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`31d41dff6dc7`](https://github.com/openshift/velero/commit/31d41dff6dc7a6b751eff1b66b3978c3751f6d31) Merge pull request #567 from kaovilai/workflow-skip-on-forks-oadp-1.5
   - [`12946909f3cf`](https://github.com/openshift/velero/commit/12946909f3cfcbb7128cf73137fd46b8d6a45d2a) Add akarol and PrasadJoshi12 to OWNERS
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
+  - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
+  - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
 
 ## :construction: Wave 4 — Downstream Controllers (0/2)
 
@@ -142,7 +170,9 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`8d205f2a2d7e`](https://github.com/openshift/oadp-operator/commit/8d205f2a2d7ed059c0afdc9a5c8f9e6b76630500) Merge pull request #2446 from kaovilai/cherry-pick-2234-to-oadp-1.5
   - [`969bac44daf8`](https://github.com/openshift/oadp-operator/commit/969bac44daf82364775d93a13ee569b6ca15717b) Add akarol and PrasadJoshi12 to OWNERS
   - [`e83159fcbcef`](https://github.com/openshift/oadp-operator/commit/e83159fcbcefb31be563ac34b6175482387967ab) Merge pull request #2506 from redhat-chai-bot/add-akarol-owners-oadp-1.5
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `a48122a5773e`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+  - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
+  - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
   - [`256486499cd3`](https://github.com/openshift/velero/commit/256486499cd30022d2654cd0e99a99823acc3f67) ci: pin Bitnami MinIO build in the e2e workflow on oadp-1.5
   - [`169d41bb4bed`](https://github.com/openshift/velero/commit/169d41bb4bed6debc4d0dc742b990919f74a8e97) ci: replace unmaintained engineerd/setup-kind with helm/kind-action in e2e workflow
@@ -150,6 +180,8 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`31d41dff6dc7`](https://github.com/openshift/velero/commit/31d41dff6dc7a6b751eff1b66b3978c3751f6d31) Merge pull request #567 from kaovilai/workflow-skip-on-forks-oadp-1.5
   - [`12946909f3cf`](https://github.com/openshift/velero/commit/12946909f3cfcbb7128cf73137fd46b8d6a45d2a) Add akarol and PrasadJoshi12 to OWNERS
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
+  - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
+  - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
 
 **openshift-velero-plugin**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `bdb91bda180e` → `e83159fcbcef`
@@ -157,7 +189,9 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`8d205f2a2d7e`](https://github.com/openshift/oadp-operator/commit/8d205f2a2d7ed059c0afdc9a5c8f9e6b76630500) Merge pull request #2446 from kaovilai/cherry-pick-2234-to-oadp-1.5
   - [`969bac44daf8`](https://github.com/openshift/oadp-operator/commit/969bac44daf82364775d93a13ee569b6ca15717b) Add akarol and PrasadJoshi12 to OWNERS
   - [`e83159fcbcef`](https://github.com/openshift/oadp-operator/commit/e83159fcbcefb31be563ac34b6175482387967ab) Merge pull request #2506 from redhat-chai-bot/add-akarol-owners-oadp-1.5
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `a48122a5773e`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+  - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
+  - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
   - [`256486499cd3`](https://github.com/openshift/velero/commit/256486499cd30022d2654cd0e99a99823acc3f67) ci: pin Bitnami MinIO build in the e2e workflow on oadp-1.5
   - [`169d41bb4bed`](https://github.com/openshift/velero/commit/169d41bb4bed6debc4d0dc742b990919f74a8e97) ci: replace unmaintained engineerd/setup-kind with helm/kind-action in e2e workflow
@@ -165,6 +199,8 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`31d41dff6dc7`](https://github.com/openshift/velero/commit/31d41dff6dc7a6b751eff1b66b3978c3751f6d31) Merge pull request #567 from kaovilai/workflow-skip-on-forks-oadp-1.5
   - [`12946909f3cf`](https://github.com/openshift/velero/commit/12946909f3cfcbb7128cf73137fd46b8d6a45d2a) Add akarol and PrasadJoshi12 to OWNERS
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
+  - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
+  - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
 
 ## :construction: Wave 5 — Final Dependents (0/2)
 
@@ -183,7 +219,9 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`8d205f2a2d7e`](https://github.com/openshift/oadp-operator/commit/8d205f2a2d7ed059c0afdc9a5c8f9e6b76630500) Merge pull request #2446 from kaovilai/cherry-pick-2234-to-oadp-1.5
   - [`969bac44daf8`](https://github.com/openshift/oadp-operator/commit/969bac44daf82364775d93a13ee569b6ca15717b) Add akarol and PrasadJoshi12 to OWNERS
   - [`e83159fcbcef`](https://github.com/openshift/oadp-operator/commit/e83159fcbcefb31be563ac34b6175482387967ab) Merge pull request #2506 from redhat-chai-bot/add-akarol-owners-oadp-1.5
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `a48122a5773e`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+  - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
+  - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
   - [`256486499cd3`](https://github.com/openshift/velero/commit/256486499cd30022d2654cd0e99a99823acc3f67) ci: pin Bitnami MinIO build in the e2e workflow on oadp-1.5
   - [`169d41bb4bed`](https://github.com/openshift/velero/commit/169d41bb4bed6debc4d0dc742b990919f74a8e97) ci: replace unmaintained engineerd/setup-kind with helm/kind-action in e2e workflow
@@ -191,7 +229,11 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`31d41dff6dc7`](https://github.com/openshift/velero/commit/31d41dff6dc7a6b751eff1b66b3978c3751f6d31) Merge pull request #567 from kaovilai/workflow-skip-on-forks-oadp-1.5
   - [`12946909f3cf`](https://github.com/openshift/velero/commit/12946909f3cfcbb7128cf73137fd46b8d6a45d2a) Add akarol and PrasadJoshi12 to OWNERS
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `a48122a5773e`
+  - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
+  - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+  - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
+  - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
   - [`256486499cd3`](https://github.com/openshift/velero/commit/256486499cd30022d2654cd0e99a99823acc3f67) ci: pin Bitnami MinIO build in the e2e workflow on oadp-1.5
   - [`169d41bb4bed`](https://github.com/openshift/velero/commit/169d41bb4bed6debc4d0dc742b990919f74a8e97) ci: replace unmaintained engineerd/setup-kind with helm/kind-action in e2e workflow
@@ -199,6 +241,8 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`31d41dff6dc7`](https://github.com/openshift/velero/commit/31d41dff6dc7a6b751eff1b66b3978c3751f6d31) Merge pull request #567 from kaovilai/workflow-skip-on-forks-oadp-1.5
   - [`12946909f3cf`](https://github.com/openshift/velero/commit/12946909f3cfcbb7128cf73137fd46b8d6a45d2a) Add akarol and PrasadJoshi12 to OWNERS
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
+  - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
+  - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.5): `d10a6abd3b92` → `f8e3bb0418ec`
   - [`2902a88620bd`](https://github.com/openshift/restic/commit/2902a88620bd75a481ea481bd63b8aa933981201) ci: disable upstream tests workflow
   - [`f8e3bb0418ec`](https://github.com/openshift/restic/commit/f8e3bb0418ec8b1e897abd6ae049a4227501a9db) Merge pull request #75 from kaovilai/ci/disable-tests-workflow-oadp-1.5
@@ -213,7 +257,9 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`8d205f2a2d7e`](https://github.com/openshift/oadp-operator/commit/8d205f2a2d7ed059c0afdc9a5c8f9e6b76630500) Merge pull request #2446 from kaovilai/cherry-pick-2234-to-oadp-1.5
   - [`969bac44daf8`](https://github.com/openshift/oadp-operator/commit/969bac44daf82364775d93a13ee569b6ca15717b) Add akarol and PrasadJoshi12 to OWNERS
   - [`e83159fcbcef`](https://github.com/openshift/oadp-operator/commit/e83159fcbcefb31be563ac34b6175482387967ab) Merge pull request #2506 from redhat-chai-bot/add-akarol-owners-oadp-1.5
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `a48122a5773e`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+  - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
+  - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
   - [`256486499cd3`](https://github.com/openshift/velero/commit/256486499cd30022d2654cd0e99a99823acc3f67) ci: pin Bitnami MinIO build in the e2e workflow on oadp-1.5
   - [`169d41bb4bed`](https://github.com/openshift/velero/commit/169d41bb4bed6debc4d0dc742b990919f74a8e97) ci: replace unmaintained engineerd/setup-kind with helm/kind-action in e2e workflow
@@ -221,6 +267,8 @@ Latest `openshift/velero` commit: `a48122a5773e`
   - [`31d41dff6dc7`](https://github.com/openshift/velero/commit/31d41dff6dc7a6b751eff1b66b3978c3751f6d31) Merge pull request #567 from kaovilai/workflow-skip-on-forks-oadp-1.5
   - [`12946909f3cf`](https://github.com/openshift/velero/commit/12946909f3cfcbb7128cf73137fd46b8d6a45d2a) Add akarol and PrasadJoshi12 to OWNERS
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
+  - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
+  - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
 
 ---
 
