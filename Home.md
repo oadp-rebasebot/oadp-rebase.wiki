@@ -91,11 +91,11 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-1/13 repos ready (7%) | 13 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 1 merged prs
+1/13 repos ready (7%) | 13 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 2 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
-:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
+:white_check_mark: No open CVE fix PRs
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
@@ -107,11 +107,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.5*
-1/13 repos ready (7%) | 13 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 1 merged prs
+1/13 repos ready (7%) | 13 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 2 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
-:shield: 1 open CVE fix PR(s)
-  • openshift/restic #78 — Fix CVE-2026-63209, CVE-2026-78669, CVE-2026-84445
-    https://github.com/openshift/restic/pull/78
+:white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 2 — Velero Integration (0/1)
