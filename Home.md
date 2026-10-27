@@ -91,33 +91,25 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-1/13 repos ready (7%) | 13 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 0 merged prs
+1/13 repos ready (7%) | 13 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 1 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
-:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-2)
-
-> Latest PR: [kopia #64](https://github.com/migtools/kopia/pull/64) Wave 1 · **today**
+:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.5#construction-wave-5--final-dependents-02)
 
-**Open rebase PRs:**
-
-- [kopia #64](https://github.com/migtools/kopia/pull/64) — Wave 1 (2026-10-27)
-
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.5*
-1/13 repos ready (7%) | 13 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 0 merged prs
+1/13 repos ready (7%) | 13 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 1 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
-:shield: 2 open CVE fix PR(s)
-  • migtools/kopia #64 — Fix CVE-2026-63209, CVE-2026-78669, CVE-2026-84445
-    https://github.com/migtools/kopia/pull/64
+:shield: 1 open CVE fix PR(s)
   • openshift/restic #78 — Fix CVE-2026-63209, CVE-2026-78669, CVE-2026-84445
     https://github.com/openshift/restic/pull/78
 
@@ -126,10 +118,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 3 — Plugins and Operator (0/7)
   • Wave 4 — Downstream Controllers (0/2)
   • Wave 5 — Final Dependents (0/2)
-
-:memo: Open rebase PRs:
-  • kopia #64 — Wave 1 (2026-10-27)
-    https://github.com/migtools/kopia/pull/64
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5
 ```
