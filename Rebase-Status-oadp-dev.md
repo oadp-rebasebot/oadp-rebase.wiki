@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-10-29 19:12 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-10-29 20:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/19 repos ready (21%)** | 23 errors | 2 warnings
 
@@ -21,10 +21,10 @@ _Generated 2026-10-29 19:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :warning: could not compare upstream https://github.com/project-velero/kopia:$UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO: GitHub API /repos/project-velero/kopia/compare/$UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO...migtools:oadp-dev returned 404
 
 **filebrowser**
-- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
-- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
+- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
+- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
 - :x: upstream https://github.com/filebrowser/filebrowser:master has commits not in migtools/filebrowser:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
@@ -43,15 +43,15 @@ _Generated 2026-10-29 19:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-dev): `21e781dec020` → `a4f8eef617b9`
   - [`06ef7dbbd8d4`](https://github.com/openshift/restic/commit/06ef7dbbd8d41c0c3340fb344a6e6df77241055d) ci: disable upstream tests workflow
   - [`a4f8eef617b9`](https://github.com/openshift/restic/commit/a4f8eef617b9d278d6fa6ab011bbeca30044282f) Merge pull request #77 from kaovilai/ci/disable-tests-workflow-oadp-dev
-- :chart_with_downwards_trend: `golang.org/x/mod`: `v0.36.0` → `v0.40.0`
-- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.46.0` → `v0.47.0`
 - :chart_with_downwards_trend: `github.com/kubernetes-csi/external-snapshotter/client/v8`: `v8.4.0` → `v8.6.0`
+- :chart_with_downwards_trend: `k8s.io/api`: `v0.36.0` → `v0.36.1`
 - :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.36.1`
+- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.46.0` → `v0.47.0`
 - :chart_with_downwards_trend: `k8s.io/client-go`: `v0.36.0` → `v0.36.1`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.37.0` → `v0.41.0`
+- :chart_with_downwards_trend: `golang.org/x/mod`: `v0.36.0` → `v0.40.0`
 - :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.82.1` → `v1.83.2`
 - :chart_with_downwards_trend: `google.golang.org/protobuf`: `v1.36.12-0.20260120151049-f2248ac996af` → `v1.36.12`
-- :chart_with_downwards_trend: `k8s.io/api`: `v0.36.0` → `v0.36.1`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.37.0` → `v0.41.0`
 - :x: upstream https://github.com/velero-io/velero:main has commits not in openshift/velero:oadp-dev
 - :x: 9 direct deps downgraded vs upstream
 
