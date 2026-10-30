@@ -4,11 +4,11 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-4/19 repos ready (21%) | 23 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 7 times, 14 opened prs, 18 merged prs
+4/19 repos ready (21%) | 23 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 7 times, 16 opened prs, 18 merged prs
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [udistribution #186](https://github.com/migtools/udistribution/pull/186) Wave 1 · **60 days ago**
+> Latest PR: [oadp-vmdp #47](https://github.com/migtools/oadp-vmdp/pull/47) Wave 1 · **today**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
@@ -19,6 +19,7 @@
 **Open rebase PRs:**
 
 - [udistribution #186](https://github.com/migtools/udistribution/pull/186) — Wave 1 (2026-08-31)
+- [oadp-vmdp #47](https://github.com/migtools/oadp-vmdp/pull/47) — Wave 1 (2026-10-30)
 - [velero-plugin-for-legacy-aws #68](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/68) — Wave 3 (2026-07-16)
 - [velero-plugin-for-gcp #163](https://github.com/openshift/velero-plugin-for-gcp/pull/163) — Wave 3 (2026-08-13)
 - [oadp-must-gather #81](https://github.com/openshift/oadp-must-gather/pull/81) — Wave 5 (2026-03-10)
@@ -29,7 +30,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-4/19 repos ready (21%) | 23 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 7 times, 14 opened prs, 18 merged prs
+4/19 repos ready (21%) | 23 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 7 times, 16 opened prs, 18 merged prs
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
@@ -42,6 +43,8 @@
 :memo: Open rebase PRs:
   • udistribution #186 — Wave 1 (2026-08-31)
     https://github.com/migtools/udistribution/pull/186
+  • oadp-vmdp #47 — Wave 1 (2026-10-30)
+    https://github.com/migtools/oadp-vmdp/pull/47
   • velero-plugin-for-legacy-aws #68 — Wave 3 (2026-07-16)
     https://github.com/openshift/velero-plugin-for-legacy-aws/pull/68
   • velero-plugin-for-gcp #163 — Wave 3 (2026-08-13)
