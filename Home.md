@@ -6,7 +6,7 @@
 
 4/19 repos ready (21%) | 26 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 7 times, 16 opened prs, 19 merged prs
 
-:shield: 6 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-6)
+:shield: 5 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-5)
 
 > Latest PR: [velero-plugin-for-gcp #163](https://github.com/openshift/velero-plugin-for-gcp/pull/163) Wave 3 · **84 days ago**
 
@@ -29,11 +29,9 @@
 ```
 *OADP Rebase Status: oadp-dev*
 4/19 repos ready (21%) | 26 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 7 times, 16 opened prs, 19 merged prs
-:shield: 6 open CVE fix PR(s)
+:shield: 5 open CVE fix PR(s)
   • openshift/oadp-operator #2539 — fix(CVE-2026-116591): upgrade github.com/klauspost/compress v1.18.6 -> v1.20.2
     https://github.com/openshift/oadp-operator/pull/2539
-  • openshift/oadp-operator #2538 — fix(CVE-2026-84445): upgrade google.golang.org/grpc v1.82.1 -> v1.82.2
-    https://github.com/openshift/oadp-operator/pull/2538
   • openshift/oadp-operator #2536 — fix(CVE-2026-84303): upgrade google.golang.org/grpc v1.82.1 -> v1.83.1
     https://github.com/openshift/oadp-operator/pull/2536
   • openshift/oadp-operator #2535 — fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0
