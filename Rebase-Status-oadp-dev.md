@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-11-10 02:17 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-11-10 03:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/19 repos ready (21%)** | 26 errors | 2 warnings
 
@@ -30,8 +30,8 @@ _Generated 2026-11-10 02:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 **filebrowser**
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :x: upstream https://github.com/filebrowser/filebrowser:master has commits not in migtools/filebrowser:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
@@ -51,15 +51,15 @@ _Generated 2026-11-10 02:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-dev): `21e781dec020` → `a4f8eef617b9`
   - [`06ef7dbbd8d4`](https://github.com/openshift/restic/commit/06ef7dbbd8d41c0c3340fb344a6e6df77241055d) ci: disable upstream tests workflow
   - [`a4f8eef617b9`](https://github.com/openshift/restic/commit/a4f8eef617b9d278d6fa6ab011bbeca30044282f) Merge pull request #77 from kaovilai/ci/disable-tests-workflow-oadp-dev
-- :chart_with_downwards_trend: `google.golang.org/protobuf`: `v1.36.12-0.20260120151049-f2248ac996af` → `v1.36.12`
+- :chart_with_downwards_trend: `k8s.io/api`: `v0.36.0` → `v0.36.1`
+- :chart_with_downwards_trend: `k8s.io/client-go`: `v0.36.0` → `v0.36.1`
+- :chart_with_downwards_trend: `github.com/kubernetes-csi/external-snapshotter/client/v8`: `v8.4.0` → `v8.6.0`
 - :chart_with_downwards_trend: `golang.org/x/mod`: `v0.36.0` → `v0.41.0`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.37.0` → `v0.43.0`
-- :chart_with_downwards_trend: `k8s.io/api`: `v0.36.0` → `v0.36.1`
+- :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.36.1`
 - :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.82.1` → `v1.83.2`
 - :chart_with_downwards_trend: `golang.org/x/sys`: `v0.46.0` → `v0.49.0`
-- :chart_with_downwards_trend: `github.com/kubernetes-csi/external-snapshotter/client/v8`: `v8.4.0` → `v8.6.0`
-- :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.36.1`
-- :chart_with_downwards_trend: `k8s.io/client-go`: `v0.36.0` → `v0.36.1`
+- :chart_with_downwards_trend: `google.golang.org/protobuf`: `v1.36.12-0.20260120151049-f2248ac996af` → `v1.36.12`
 - :x: upstream https://github.com/velero-io/velero:main has commits not in openshift/velero:oadp-dev
 - :x: 9 direct deps downgraded vs upstream
 
@@ -1825,10 +1825,10 @@ _Generated 2026-11-10 02:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-dev) | — | [1.26.0](https://github.com/migtools/oadp-non-admin/blob/oadp-dev/go.mod) | ❌ | 0/2 | — | [2026-11-10](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-dev/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-dev) | — | [1.26.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/1 | — | [2026-11-10](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [golang-builder-v1.26-rhel9](https://github.com/openshift/openshift-velero-plugin/blob/oadp-dev/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-dev) | — | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-11-10](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | [golang-builder-v1.26-rhel9](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-dev/konflux.Dockerfile) |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | — | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-11-10](https://quay.io/repository/konveyor/oadp-vmfr-access-sshd?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | — | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-11-10](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `110aad0fbb45` → `4714c7989672`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `110aad0fbb45` → `d3b131afe767`
   - [`63b25d8c364d`](https://github.com/openshift/oadp-operator/commit/63b25d8c364d177374b4f4074ff2d4b037f6cec5) Add uploader-type argument to Velero deployment configuration when configuration.args is used.
   - [`d17bb5840e0a`](https://github.com/openshift/oadp-operator/commit/d17bb5840e0ac99b341d9768997f6c16ad39c50d) add some basic doc re: kopia incremental backup sizes
   - [`6daf24d003f0`](https://github.com/openshift/oadp-operator/commit/6daf24d003f0a798edc53d837a79ff7d94bc0a51) need an install path for latest openshift-virt in upstream
@@ -2051,12 +2051,14 @@ _Generated 2026-11-10 02:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`d6fe0ce8a2e2`](https://github.com/openshift/oadp-operator/commit/d6fe0ce8a2e233fe0e6052ffd6aef4d9c39d8357) Clarify NonAdminSchedule child cleanup after schedule deletion
   - [`30bf2db39b21`](https://github.com/openshift/oadp-operator/commit/30bf2db39b21bcee85aaa2487c3fdc4a70c2d5c9) Add NonAdminSchedule naming convention examples
   - [`9b2ad37f30ff`](https://github.com/openshift/oadp-operator/commit/9b2ad37f30ffbf4959ac4995855e6b60dfd8b851) Align NonAdminSchedule design with skipImmediately and deleteBackup semantics
+  - [`4a94b4695b32`](https://github.com/openshift/oadp-operator/commit/4a94b4695b3261c84d10fd4c70991d7c33a96e48) Bug: fix CreateNamespace race when namespace is Terminating
   - [`29d17b339f75`](https://github.com/openshift/oadp-operator/commit/29d17b339f75d746af98f37f13bff0392789d68d) Merge pull request #2522 from shubham-pampattiwar/nonadmin-schedule-design
   - [`51dac1b7e648`](https://github.com/openshift/oadp-operator/commit/51dac1b7e6488b129cc37c46f717f7a699167eb9) fix(e2e): read VMB backup type from status.includedVolumes[].type
   - [`a77cc3c71023`](https://github.com/openshift/oadp-operator/commit/a77cc3c710234a8241d489dc89980ee7943dfe54) fix(e2e): reject unknown VMB included-volume types
   - [`0f9ac65fc92e`](https://github.com/openshift/oadp-operator/commit/0f9ac65fc92eb16b295859fb361ce9b9cae60b7b) fix(e2e): treat mixed-type VMBs as incremental, matching the controller
   - [`625bd21c4ce4`](https://github.com/openshift/oadp-operator/commit/625bd21c4ce47af678723717618c6efb06e4aaf6) Merge pull request #2531 from kaovilai/fix-e2e-vmb-backup-type-included-volumes
   - [`4714c7989672`](https://github.com/openshift/oadp-operator/commit/4714c79896728caa3c9fa04e48e6e1cf4a98c3b3) Merge pull request #2482 from kaovilai/kdm-deployment-sizing-2481
+  - [`d3b131afe767`](https://github.com/openshift/oadp-operator/commit/d3b131afe7671ecc82fda44f72a1bf634f8bc96a) Merge pull request #2527 from redhat-chai-bot/fix/cacert-namespace-terminating-race
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `2091b09b93bb` → `f60a1ecba7e5`
   - [`c676fdd03e5c`](https://github.com/openshift/velero/commit/c676fdd03e5c2e3f7a38c1fc3e6169f3dd242720) Merge pull request #10000 from shubham-pampattiwar/fix/cleanup-stale-backup-metrics
   - [`564d213e6b75`](https://github.com/openshift/velero/commit/564d213e6b7541925978107c589d97e845262a85) Merge pull request #10035 from HajimohammadiNet/fix-install-plugin-spacing
@@ -3121,9 +3123,7 @@ _Generated 2026-11-10 02:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`924e93be7f1e`](https://github.com/migtools/oadp-non-admin/commit/924e93be7f1ede4894ca8b174f4d9c164aedb543) Merge pull request #380 from redhat-chai-bot/add-PrasadJoshi12-owners
   - [`e60f798ca099`](https://github.com/migtools/oadp-non-admin/commit/e60f798ca099df9ea6a52159aac896fc8175ba0c) Add AGENTS.md and AI tool configurations for agentic development readiness
   - [`3921af3620e4`](https://github.com/migtools/oadp-non-admin/commit/3921af3620e40dfeecf1a7361f5fa55e5d830ecc) Merge pull request #390 from redhat-chai-bot/ai-readiness/add-agents-md
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d68148204751` → `4714c7989672`
-  - [`0ad7e5ed0f4d`](https://github.com/openshift/oadp-operator/commit/0ad7e5ed0f4daae107496f94c371a9f737a923fd) docs: fix examples links, add deprecation notes, and correct timelines
-  - [`fca479d811ba`](https://github.com/openshift/oadp-operator/commit/fca479d811ba7feb20e3184292498bd25fe63c97) docs: add deprecation and context headers to blog posts
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d68148204751` → `d3b131afe767`
   - [`d56d3d7a2aa6`](https://github.com/openshift/oadp-operator/commit/d56d3d7a2aa6af2ca8da5704980f39a5df23542e) docs: remove obsolete documentation files
   - [`1d59f9503d0b`](https://github.com/openshift/oadp-operator/commit/1d59f9503d0b8df09c97e46189ea9ff861ac1b23) Merge branch 'docs/fix-developer' into docs/fix-links-and-typos
   - [`d36061d1d66c`](https://github.com/openshift/oadp-operator/commit/d36061d1d66c39d91bad3deb5373a99d11a6379d) Merge pull request #2333 from redhat-chai-bot/docs/fix-blogs
@@ -3366,12 +3366,14 @@ _Generated 2026-11-10 02:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`d6fe0ce8a2e2`](https://github.com/openshift/oadp-operator/commit/d6fe0ce8a2e233fe0e6052ffd6aef4d9c39d8357) Clarify NonAdminSchedule child cleanup after schedule deletion
   - [`30bf2db39b21`](https://github.com/openshift/oadp-operator/commit/30bf2db39b21bcee85aaa2487c3fdc4a70c2d5c9) Add NonAdminSchedule naming convention examples
   - [`9b2ad37f30ff`](https://github.com/openshift/oadp-operator/commit/9b2ad37f30ffbf4959ac4995855e6b60dfd8b851) Align NonAdminSchedule design with skipImmediately and deleteBackup semantics
+  - [`4a94b4695b32`](https://github.com/openshift/oadp-operator/commit/4a94b4695b3261c84d10fd4c70991d7c33a96e48) Bug: fix CreateNamespace race when namespace is Terminating
   - [`29d17b339f75`](https://github.com/openshift/oadp-operator/commit/29d17b339f75d746af98f37f13bff0392789d68d) Merge pull request #2522 from shubham-pampattiwar/nonadmin-schedule-design
   - [`51dac1b7e648`](https://github.com/openshift/oadp-operator/commit/51dac1b7e6488b129cc37c46f717f7a699167eb9) fix(e2e): read VMB backup type from status.includedVolumes[].type
   - [`a77cc3c71023`](https://github.com/openshift/oadp-operator/commit/a77cc3c710234a8241d489dc89980ee7943dfe54) fix(e2e): reject unknown VMB included-volume types
   - [`0f9ac65fc92e`](https://github.com/openshift/oadp-operator/commit/0f9ac65fc92eb16b295859fb361ce9b9cae60b7b) fix(e2e): treat mixed-type VMBs as incremental, matching the controller
   - [`625bd21c4ce4`](https://github.com/openshift/oadp-operator/commit/625bd21c4ce47af678723717618c6efb06e4aaf6) Merge pull request #2531 from kaovilai/fix-e2e-vmb-backup-type-included-volumes
   - [`4714c7989672`](https://github.com/openshift/oadp-operator/commit/4714c79896728caa3c9fa04e48e6e1cf4a98c3b3) Merge pull request #2482 from kaovilai/kdm-deployment-sizing-2481
+  - [`d3b131afe767`](https://github.com/openshift/oadp-operator/commit/d3b131afe7671ecc82fda44f72a1bf634f8bc96a) Merge pull request #2527 from redhat-chai-bot/fix/cacert-namespace-terminating-race
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `584cf1148a74` → `f60a1ecba7e5`
   - [`5ecf38b5d7fd`](https://github.com/openshift/velero/commit/5ecf38b5d7fdcd081aa7b64f4777eab74e350de1) Derive dev-tool CLI versions from go.mod (ginkgo, protoc-gen-go, goimports) (#10024)
   - [`92f636ca528e`](https://github.com/openshift/velero/commit/92f636ca528e98e70fcf8986a544b3c598f0678c) Bump google.golang.org/grpc from 1.81.1 to 1.82.1 (#10058)
@@ -3884,7 +3886,7 @@ _Generated 2026-11-10 02:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`924e93be7f1e`](https://github.com/migtools/oadp-non-admin/commit/924e93be7f1ede4894ca8b174f4d9c164aedb543) Merge pull request #380 from redhat-chai-bot/add-PrasadJoshi12-owners
   - [`e60f798ca099`](https://github.com/migtools/oadp-non-admin/commit/e60f798ca099df9ea6a52159aac896fc8175ba0c) Add AGENTS.md and AI tool configurations for agentic development readiness
   - [`3921af3620e4`](https://github.com/migtools/oadp-non-admin/commit/3921af3620e40dfeecf1a7361f5fa55e5d830ecc) Merge pull request #390 from redhat-chai-bot/ai-readiness/add-agents-md
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `110aad0fbb45` → `4714c7989672`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `110aad0fbb45` → `d3b131afe767`
   - [`63b25d8c364d`](https://github.com/openshift/oadp-operator/commit/63b25d8c364d177374b4f4074ff2d4b037f6cec5) Add uploader-type argument to Velero deployment configuration when configuration.args is used.
   - [`d17bb5840e0a`](https://github.com/openshift/oadp-operator/commit/d17bb5840e0ac99b341d9768997f6c16ad39c50d) add some basic doc re: kopia incremental backup sizes
   - [`6daf24d003f0`](https://github.com/openshift/oadp-operator/commit/6daf24d003f0a798edc53d837a79ff7d94bc0a51) need an install path for latest openshift-virt in upstream
@@ -4107,12 +4109,14 @@ _Generated 2026-11-10 02:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`d6fe0ce8a2e2`](https://github.com/openshift/oadp-operator/commit/d6fe0ce8a2e233fe0e6052ffd6aef4d9c39d8357) Clarify NonAdminSchedule child cleanup after schedule deletion
   - [`30bf2db39b21`](https://github.com/openshift/oadp-operator/commit/30bf2db39b21bcee85aaa2487c3fdc4a70c2d5c9) Add NonAdminSchedule naming convention examples
   - [`9b2ad37f30ff`](https://github.com/openshift/oadp-operator/commit/9b2ad37f30ffbf4959ac4995855e6b60dfd8b851) Align NonAdminSchedule design with skipImmediately and deleteBackup semantics
+  - [`4a94b4695b32`](https://github.com/openshift/oadp-operator/commit/4a94b4695b3261c84d10fd4c70991d7c33a96e48) Bug: fix CreateNamespace race when namespace is Terminating
   - [`29d17b339f75`](https://github.com/openshift/oadp-operator/commit/29d17b339f75d746af98f37f13bff0392789d68d) Merge pull request #2522 from shubham-pampattiwar/nonadmin-schedule-design
   - [`51dac1b7e648`](https://github.com/openshift/oadp-operator/commit/51dac1b7e6488b129cc37c46f717f7a699167eb9) fix(e2e): read VMB backup type from status.includedVolumes[].type
   - [`a77cc3c71023`](https://github.com/openshift/oadp-operator/commit/a77cc3c710234a8241d489dc89980ee7943dfe54) fix(e2e): reject unknown VMB included-volume types
   - [`0f9ac65fc92e`](https://github.com/openshift/oadp-operator/commit/0f9ac65fc92eb16b295859fb361ce9b9cae60b7b) fix(e2e): treat mixed-type VMBs as incremental, matching the controller
   - [`625bd21c4ce4`](https://github.com/openshift/oadp-operator/commit/625bd21c4ce47af678723717618c6efb06e4aaf6) Merge pull request #2531 from kaovilai/fix-e2e-vmb-backup-type-included-volumes
   - [`4714c7989672`](https://github.com/openshift/oadp-operator/commit/4714c79896728caa3c9fa04e48e6e1cf4a98c3b3) Merge pull request #2482 from kaovilai/kdm-deployment-sizing-2481
+  - [`d3b131afe767`](https://github.com/openshift/oadp-operator/commit/d3b131afe7671ecc82fda44f72a1bf634f8bc96a) Merge pull request #2527 from redhat-chai-bot/fix/cacert-namespace-terminating-race
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `2091b09b93bb` → `f60a1ecba7e5`
   - [`c676fdd03e5c`](https://github.com/openshift/velero/commit/c676fdd03e5c2e3f7a38c1fc3e6169f3dd242720) Merge pull request #10000 from shubham-pampattiwar/fix/cleanup-stale-backup-metrics
   - [`564d213e6b75`](https://github.com/openshift/velero/commit/564d213e6b7541925978107c589d97e845262a85) Merge pull request #10035 from HajimohammadiNet/fix-install-plugin-spacing
