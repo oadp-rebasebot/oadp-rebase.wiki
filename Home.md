@@ -6,7 +6,7 @@
 
 4/19 repos ready (21%) | 26 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 7 times, 16 opened prs, 19 merged prs
 
-:shield: 5 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-5)
+:shield: 4 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-4)
 
 > Latest PR: [velero-plugin-for-gcp #163](https://github.com/openshift/velero-plugin-for-gcp/pull/163) Wave 3 · **89 days ago**
 
@@ -29,7 +29,7 @@
 ```
 *OADP Rebase Status: oadp-dev*
 4/19 repos ready (21%) | 26 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 7 times, 16 opened prs, 19 merged prs
-:shield: 5 open CVE fix PR(s)
+:shield: 4 open CVE fix PR(s)
   • openshift/oadp-operator #2539 — fix(CVE-2026-116591): upgrade github.com/klauspost/compress v1.18.6 -> v1.20.2
     https://github.com/openshift/oadp-operator/pull/2539
   • openshift/oadp-operator #2536 — fix(CVE-2026-84303): upgrade google.golang.org/grpc v1.82.1 -> v1.83.1
@@ -38,8 +38,6 @@
     https://github.com/openshift/oadp-operator/pull/2535
   • openshift/oadp-operator #2534 — fix(CVE-2026-78662): upgrade golang.org/x/crypto v0.52.0 -> v0.56.0
     https://github.com/openshift/oadp-operator/pull/2534
-  • openshift/oadp-operator #2533 — fix(CVE-2026-116585): upgrade github.com/go-jose/go-jose/v4 v4.1.4 -> v4.1.5
-    https://github.com/openshift/oadp-operator/pull/2533
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (3/4)
