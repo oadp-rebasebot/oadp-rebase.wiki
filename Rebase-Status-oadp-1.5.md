@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-11-13 16:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-11-13 17:11 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **1/13 repos ready (7%)** | 13 errors
 
@@ -254,6 +254,11 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.5): `d10a6abd3b92` → `66e0cbf4cc22`
+  - [`2902a88620bd`](https://github.com/openshift/restic/commit/2902a88620bd75a481ea481bd63b8aa933981201) ci: disable upstream tests workflow
+  - [`f8e3bb0418ec`](https://github.com/openshift/restic/commit/f8e3bb0418ec8b1e897abd6ae049a4227501a9db) Merge pull request #75 from kaovilai/ci/disable-tests-workflow-oadp-1.5
+  - [`c722a776217e`](https://github.com/openshift/restic/commit/c722a776217ea4ec1d85f56de06dd2fec123a0d0) Fix 3 CVEs
+  - [`66e0cbf4cc22`](https://github.com/openshift/restic/commit/66e0cbf4cc22c48c3a997f83b99163825b511e01) Merge pull request #78 from oadp-rebasebot/cve-fix/restic/oadp-1.5/20261027-1
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `e46a7a65c7a4` → `b122a22d5339`
   - [`7d86f3b42b5e`](https://github.com/migtools/kopia/commit/7d86f3b42b5ee60023a9f99967d5c2700d33232b) Fix 3 CVEs
   - [`b122a22d5339`](https://github.com/migtools/kopia/commit/b122a22d53392dec5e45853c71c2f88d94d7311f) Merge pull request #64 from oadp-rebasebot/cve-fix/kopia/oadp-1.5/20261027-1
@@ -269,11 +274,6 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.5): `d10a6abd3b92` → `66e0cbf4cc22`
-  - [`2902a88620bd`](https://github.com/openshift/restic/commit/2902a88620bd75a481ea481bd63b8aa933981201) ci: disable upstream tests workflow
-  - [`f8e3bb0418ec`](https://github.com/openshift/restic/commit/f8e3bb0418ec8b1e897abd6ae049a4227501a9db) Merge pull request #75 from kaovilai/ci/disable-tests-workflow-oadp-1.5
-  - [`c722a776217e`](https://github.com/openshift/restic/commit/c722a776217ea4ec1d85f56de06dd2fec123a0d0) Fix 3 CVEs
-  - [`66e0cbf4cc22`](https://github.com/openshift/restic/commit/66e0cbf4cc22c48c3a997f83b99163825b511e01) Merge pull request #78 from oadp-rebasebot/cve-fix/restic/oadp-1.5/20261027-1
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.5): `21d8f9bf01a3` → `25707a3a6be3`
