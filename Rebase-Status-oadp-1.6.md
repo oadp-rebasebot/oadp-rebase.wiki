@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-11-16 14:27 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-11-16 15:20 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
@@ -125,16 +125,18 @@ Latest `openshift/velero` commit: `6ec33ac9e956`
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-1.6) | — | [1.26.0](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-non-admin) | 0/2 | — | [2026-11-16](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.6) | — | [1.26.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/2 | — | [2026-11-16](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-1.6) | — | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-11-16](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/konflux.Dockerfile) |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | — | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-11-16](https://quay.io/repository/konveyor/oadp-vmfr-access-sshd?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.26](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | — | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-11-16](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.26](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `80486a9860cc`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `cdde9ffc744b`
   - [`af03780db438`](https://github.com/openshift/oadp-operator/commit/af03780db438efc2f3c0fb472d2f1628813b3a11) Add akarol to OWNERS
   - [`483de5e05055`](https://github.com/openshift/oadp-operator/commit/483de5e05055352af7500c46bf40f5b9b447ddb8) Merge pull request #2507 from redhat-chai-bot/add-akarol-owners-oadp-1.6
+  - [`73ba48cbe4e9`](https://github.com/openshift/oadp-operator/commit/73ba48cbe4e9ad397e7ceb26f97a468427d0f32a) Fall back to pinned HCO release on clusters too old for nightly
   - [`e4f370a52492`](https://github.com/openshift/oadp-operator/commit/e4f370a5249221fcc8a58f32b66a8aca9d63e63f) fix(virt-kdm-e2e): detect event-only kubevirt flake in VMB backup-type polls
   - [`1e77c8061b46`](https://github.com/openshift/oadp-operator/commit/1e77c8061b46fc7c4f639a4d8657a7e9fb7194c5) fix(e2e): read VMB backup type from status.includedVolumes[].type
   - [`492ca2b2fee1`](https://github.com/openshift/oadp-operator/commit/492ca2b2fee1618c8b56ac743ddc024a6114a752) test(virt-kdm-e2e): pend max-limit fallback spec on oadp-1.6 until KDM #256
   - [`80486a9860cc`](https://github.com/openshift/oadp-operator/commit/80486a9860cc3fea5e1582a907dfcec83301514f) Merge pull request #2547 from kaovilai/t3/flake-detection-events-1.6
+  - [`cdde9ffc744b`](https://github.com/openshift/oadp-operator/commit/cdde9ffc744bed2874f385dbf5d5adef8b0d4d3f) Merge pull request #2542 from kaovilai/hco-nightly-min-kube-fallback-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
@@ -142,13 +144,15 @@ Latest `openshift/velero` commit: `6ec33ac9e956`
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 
 **openshift-velero-plugin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `80486a9860cc`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `cdde9ffc744b`
   - [`af03780db438`](https://github.com/openshift/oadp-operator/commit/af03780db438efc2f3c0fb472d2f1628813b3a11) Add akarol to OWNERS
   - [`483de5e05055`](https://github.com/openshift/oadp-operator/commit/483de5e05055352af7500c46bf40f5b9b447ddb8) Merge pull request #2507 from redhat-chai-bot/add-akarol-owners-oadp-1.6
+  - [`73ba48cbe4e9`](https://github.com/openshift/oadp-operator/commit/73ba48cbe4e9ad397e7ceb26f97a468427d0f32a) Fall back to pinned HCO release on clusters too old for nightly
   - [`e4f370a52492`](https://github.com/openshift/oadp-operator/commit/e4f370a5249221fcc8a58f32b66a8aca9d63e63f) fix(virt-kdm-e2e): detect event-only kubevirt flake in VMB backup-type polls
   - [`1e77c8061b46`](https://github.com/openshift/oadp-operator/commit/1e77c8061b46fc7c4f639a4d8657a7e9fb7194c5) fix(e2e): read VMB backup type from status.includedVolumes[].type
   - [`492ca2b2fee1`](https://github.com/openshift/oadp-operator/commit/492ca2b2fee1618c8b56ac743ddc024a6114a752) test(virt-kdm-e2e): pend max-limit fallback spec on oadp-1.6 until KDM #256
   - [`80486a9860cc`](https://github.com/openshift/oadp-operator/commit/80486a9860cc3fea5e1582a907dfcec83301514f) Merge pull request #2547 from kaovilai/t3/flake-detection-events-1.6
+  - [`cdde9ffc744b`](https://github.com/openshift/oadp-operator/commit/cdde9ffc744bed2874f385dbf5d5adef8b0d4d3f) Merge pull request #2542 from kaovilai/hco-nightly-min-kube-fallback-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
@@ -183,13 +187,15 @@ Latest `openshift/velero` commit: `6ec33ac9e956`
 | [kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-plugin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-plugin/tree/rebase-bot-oadp-1.6) | — | [1.26.0](https://github.com/migtools/kubevirt-datamover-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-plugin) | 1/2 | — | [2026-11-16](https://quay.io/repository/konveyor/kubevirt-datamover-plugin?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/kubevirt-datamover-plugin/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-must-gather**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `80486a9860cc`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `cdde9ffc744b`
   - [`af03780db438`](https://github.com/openshift/oadp-operator/commit/af03780db438efc2f3c0fb472d2f1628813b3a11) Add akarol to OWNERS
   - [`483de5e05055`](https://github.com/openshift/oadp-operator/commit/483de5e05055352af7500c46bf40f5b9b447ddb8) Merge pull request #2507 from redhat-chai-bot/add-akarol-owners-oadp-1.6
+  - [`73ba48cbe4e9`](https://github.com/openshift/oadp-operator/commit/73ba48cbe4e9ad397e7ceb26f97a468427d0f32a) Fall back to pinned HCO release on clusters too old for nightly
   - [`e4f370a52492`](https://github.com/openshift/oadp-operator/commit/e4f370a5249221fcc8a58f32b66a8aca9d63e63f) fix(virt-kdm-e2e): detect event-only kubevirt flake in VMB backup-type polls
   - [`1e77c8061b46`](https://github.com/openshift/oadp-operator/commit/1e77c8061b46fc7c4f639a4d8657a7e9fb7194c5) fix(e2e): read VMB backup type from status.includedVolumes[].type
   - [`492ca2b2fee1`](https://github.com/openshift/oadp-operator/commit/492ca2b2fee1618c8b56ac743ddc024a6114a752) test(virt-kdm-e2e): pend max-limit fallback spec on oadp-1.6 until KDM #256
   - [`80486a9860cc`](https://github.com/openshift/oadp-operator/commit/80486a9860cc3fea5e1582a907dfcec83301514f) Merge pull request #2547 from kaovilai/t3/flake-detection-events-1.6
+  - [`cdde9ffc744b`](https://github.com/openshift/oadp-operator/commit/cdde9ffc744bed2874f385dbf5d5adef8b0d4d3f) Merge pull request #2542 from kaovilai/hco-nightly-min-kube-fallback-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
@@ -208,13 +214,15 @@ Latest `openshift/velero` commit: `6ec33ac9e956`
   - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6
 
 **oadp-cli**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `80486a9860cc`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `cdde9ffc744b`
   - [`af03780db438`](https://github.com/openshift/oadp-operator/commit/af03780db438efc2f3c0fb472d2f1628813b3a11) Add akarol to OWNERS
   - [`483de5e05055`](https://github.com/openshift/oadp-operator/commit/483de5e05055352af7500c46bf40f5b9b447ddb8) Merge pull request #2507 from redhat-chai-bot/add-akarol-owners-oadp-1.6
+  - [`73ba48cbe4e9`](https://github.com/openshift/oadp-operator/commit/73ba48cbe4e9ad397e7ceb26f97a468427d0f32a) Fall back to pinned HCO release on clusters too old for nightly
   - [`e4f370a52492`](https://github.com/openshift/oadp-operator/commit/e4f370a5249221fcc8a58f32b66a8aca9d63e63f) fix(virt-kdm-e2e): detect event-only kubevirt flake in VMB backup-type polls
   - [`1e77c8061b46`](https://github.com/openshift/oadp-operator/commit/1e77c8061b46fc7c4f639a4d8657a7e9fb7194c5) fix(e2e): read VMB backup type from status.includedVolumes[].type
   - [`492ca2b2fee1`](https://github.com/openshift/oadp-operator/commit/492ca2b2fee1618c8b56ac743ddc024a6114a752) test(virt-kdm-e2e): pend max-limit fallback spec on oadp-1.6 until KDM #256
   - [`80486a9860cc`](https://github.com/openshift/oadp-operator/commit/80486a9860cc3fea5e1582a907dfcec83301514f) Merge pull request #2547 from kaovilai/t3/flake-detection-events-1.6
+  - [`cdde9ffc744b`](https://github.com/openshift/oadp-operator/commit/cdde9ffc744bed2874f385dbf5d5adef8b0d4d3f) Merge pull request #2542 from kaovilai/hco-nightly-min-kube-fallback-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
