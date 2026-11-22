@@ -8,7 +8,7 @@
 
 :shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-3)
 
-> Latest PR: [velero-plugin-for-gcp #163](https://github.com/openshift/velero-plugin-for-gcp/pull/163) Wave 3 · **99 days ago**
+> Latest PR: [velero-plugin-for-gcp #163](https://github.com/openshift/velero-plugin-for-gcp/pull/163) Wave 3 · **100 days ago**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
@@ -100,7 +100,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-2)
 
-> Latest PR: [kopia #65](https://github.com/migtools/kopia/pull/65) Wave 1 · **1 day ago**
+> Latest PR: [kopia #65](https://github.com/migtools/kopia/pull/65) Wave 1 · **2 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
