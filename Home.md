@@ -6,7 +6,7 @@
 
 4/19 repos ready (21%) | 26 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 7 times, 16 opened prs, 19 merged prs
 
-:shield: 4 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-4)
+:shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-3)
 
 > Latest PR: [velero-plugin-for-gcp #163](https://github.com/openshift/velero-plugin-for-gcp/pull/163) Wave 3 · **101 days ago**
 
@@ -29,9 +29,7 @@
 ```
 *OADP Rebase Status: oadp-dev*
 4/19 repos ready (21%) | 26 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 7 times, 16 opened prs, 19 merged prs
-:shield: 4 open CVE fix PR(s)
-  • migtools/kopia #66 — cve-bot: auto-approve rebasebot-app PRs
-    https://github.com/migtools/kopia/pull/66
+:shield: 3 open CVE fix PR(s)
   • openshift/oadp-operator #2539 — fix(CVE-2026-116591): upgrade github.com/klauspost/compress v1.18.6 -> v1.20.2
     https://github.com/openshift/oadp-operator/pull/2539
   • openshift/oadp-operator #2536 — fix(CVE-2026-84303): upgrade google.golang.org/grpc v1.82.1 -> v1.83.1
