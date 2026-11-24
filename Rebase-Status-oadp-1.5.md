@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-11-24 14:13 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-11-24 14:38 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **1/13 repos ready (7%)** | 13 errors
 
@@ -8,7 +8,7 @@ _Generated 2026-11-24 14:13 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 All 11 repos pinned at or after `v1.16.2` (`a60808256d36`)
 
-Latest `openshift/velero` commit: `99ef9f01fce3`
+Latest `openshift/velero` commit: `6ea4441e2a05`
 
 | Repo | Pinned Commit | Tag | Latest |
 | --- | --- | :---: | :---: |
@@ -68,7 +68,7 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
 | [velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.12.2](https://github.com/velero-io/velero-plugin-for-gcp/tree/v1.12.2) | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-gcp/tree/rebase-bot-oadp-1.5) | ✅ | [1.25.0](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-gcp) | 0/1 | ✅ | [2026-11-24](https://quay.io/repository/konveyor/velero-plugin-for-gcp?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.5/konflux.Dockerfile) |
 
 **kubevirt-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `6ea4441e2a05`
   - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
   - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
@@ -80,10 +80,13 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
+  - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
+  - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
+  - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
 - :x: upstream https://github.com/kubevirt/kubevirt-velero-plugin:release-v0.8 has commits not in migtools/kubevirt-velero-plugin:oadp-1.5
 
 **hypershift-oadp-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `6ea4441e2a05`
   - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
   - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
@@ -95,9 +98,12 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
+  - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
+  - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
+  - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
 
 **oadp-operator**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `6ea4441e2a05`
   - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
   - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
@@ -109,9 +115,12 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
+  - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
+  - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
+  - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
 
 **velero-plugin-for-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `6ea4441e2a05`
   - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
   - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
@@ -123,9 +132,12 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
+  - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
+  - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
+  - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
 
 **velero-plugin-for-legacy-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `6ea4441e2a05`
   - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
   - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
@@ -137,9 +149,12 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
+  - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
+  - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
+  - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
 
 **velero-plugin-for-microsoft-azure**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `6ea4441e2a05`
   - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
   - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
@@ -151,9 +166,12 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
+  - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
+  - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
+  - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
 
 **velero-plugin-for-gcp**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `6ea4441e2a05`
   - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
   - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
@@ -165,6 +183,9 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
+  - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
+  - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
+  - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
 
 ## :construction: Wave 4 — Downstream Controllers (0/2)
 
@@ -185,7 +206,7 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`fccf41269bd9`](https://github.com/openshift/oadp-operator/commit/fccf41269bd93b03cae546ba7a8d23fefcae0332) Bump CSV metadata to v1.5.9
   - [`229be981000e`](https://github.com/openshift/oadp-operator/commit/229be981000e5e50db14638e543456cc94a94943) Merge pull request #2530 from akarol/bump-csv-1.5.9
   - [`27afc60656dc`](https://github.com/openshift/oadp-operator/commit/27afc60656dc1c7014ab1ba15b663b30caeeb8ef) Merge pull request #2207 from kaovilai/OADP-7943-fix-annotation-reconcile-1.5
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `6ea4441e2a05`
   - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
   - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
@@ -197,6 +218,9 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
+  - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
+  - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
+  - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
 
 **openshift-velero-plugin**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `bdb91bda180e` → `27afc60656dc`
@@ -210,7 +234,7 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`fccf41269bd9`](https://github.com/openshift/oadp-operator/commit/fccf41269bd93b03cae546ba7a8d23fefcae0332) Bump CSV metadata to v1.5.9
   - [`229be981000e`](https://github.com/openshift/oadp-operator/commit/229be981000e5e50db14638e543456cc94a94943) Merge pull request #2530 from akarol/bump-csv-1.5.9
   - [`27afc60656dc`](https://github.com/openshift/oadp-operator/commit/27afc60656dc1c7014ab1ba15b663b30caeeb8ef) Merge pull request #2207 from kaovilai/OADP-7943-fix-annotation-reconcile-1.5
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `6ea4441e2a05`
   - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
   - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
@@ -222,6 +246,9 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
+  - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
+  - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
+  - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
 
 ## :construction: Wave 5 — Final Dependents (0/2)
 
@@ -246,7 +273,7 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`fccf41269bd9`](https://github.com/openshift/oadp-operator/commit/fccf41269bd93b03cae546ba7a8d23fefcae0332) Bump CSV metadata to v1.5.9
   - [`229be981000e`](https://github.com/openshift/oadp-operator/commit/229be981000e5e50db14638e543456cc94a94943) Merge pull request #2530 from akarol/bump-csv-1.5.9
   - [`27afc60656dc`](https://github.com/openshift/oadp-operator/commit/27afc60656dc1c7014ab1ba15b663b30caeeb8ef) Merge pull request #2207 from kaovilai/OADP-7943-fix-annotation-reconcile-1.5
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `6ea4441e2a05`
   - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
   - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
@@ -258,12 +285,10 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `e46a7a65c7a4` → `d5ed1a45a415`
-  - [`7d86f3b42b5e`](https://github.com/migtools/kopia/commit/7d86f3b42b5ee60023a9f99967d5c2700d33232b) Fix 3 CVEs
-  - [`b122a22d5339`](https://github.com/migtools/kopia/commit/b122a22d53392dec5e45853c71c2f88d94d7311f) Merge pull request #64 from oadp-rebasebot/cve-fix/kopia/oadp-1.5/20261027-1
-  - [`489589c7b03a`](https://github.com/migtools/kopia/commit/489589c7b03a76b866ddfe0acf8b8e52d0661802) Fix 2 CVEs
-  - [`d5ed1a45a415`](https://github.com/migtools/kopia/commit/d5ed1a45a415982383f29c0ce289187ff4f63430) Merge pull request #65 from oadp-rebasebot/cve-fix/kopia/oadp-1.5/20261119-1
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+  - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
+  - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
+  - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `6ea4441e2a05`
   - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
   - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
@@ -275,6 +300,9 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
+  - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
+  - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
+  - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.5): `d10a6abd3b92` → `be96c6f6e608`
   - [`2902a88620bd`](https://github.com/openshift/restic/commit/2902a88620bd75a481ea481bd63b8aa933981201) ci: disable upstream tests workflow
   - [`f8e3bb0418ec`](https://github.com/openshift/restic/commit/f8e3bb0418ec8b1e897abd6ae049a4227501a9db) Merge pull request #75 from kaovilai/ci/disable-tests-workflow-oadp-1.5
@@ -282,6 +310,11 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`66e0cbf4cc22`](https://github.com/openshift/restic/commit/66e0cbf4cc22c48c3a997f83b99163825b511e01) Merge pull request #78 from oadp-rebasebot/cve-fix/restic/oadp-1.5/20261027-1
   - [`48e64816abab`](https://github.com/openshift/restic/commit/48e64816abab325ff992ae42b34db98523e87abe) Fix 2 CVEs
   - [`be96c6f6e608`](https://github.com/openshift/restic/commit/be96c6f6e6084412b2d25014532c6649d9b39f1a) Merge pull request #79 from oadp-rebasebot/cve-fix/restic/oadp-1.5/20261119-1
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `e46a7a65c7a4` → `d5ed1a45a415`
+  - [`7d86f3b42b5e`](https://github.com/migtools/kopia/commit/7d86f3b42b5ee60023a9f99967d5c2700d33232b) Fix 3 CVEs
+  - [`b122a22d5339`](https://github.com/migtools/kopia/commit/b122a22d53392dec5e45853c71c2f88d94d7311f) Merge pull request #64 from oadp-rebasebot/cve-fix/kopia/oadp-1.5/20261027-1
+  - [`489589c7b03a`](https://github.com/migtools/kopia/commit/489589c7b03a76b866ddfe0acf8b8e52d0661802) Fix 2 CVEs
+  - [`d5ed1a45a415`](https://github.com/migtools/kopia/commit/d5ed1a45a415982383f29c0ce289187ff4f63430) Merge pull request #65 from oadp-rebasebot/cve-fix/kopia/oadp-1.5/20261119-1
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.5): `21d8f9bf01a3` → `25707a3a6be3`
@@ -299,7 +332,7 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`fccf41269bd9`](https://github.com/openshift/oadp-operator/commit/fccf41269bd93b03cae546ba7a8d23fefcae0332) Bump CSV metadata to v1.5.9
   - [`229be981000e`](https://github.com/openshift/oadp-operator/commit/229be981000e5e50db14638e543456cc94a94943) Merge pull request #2530 from akarol/bump-csv-1.5.9
   - [`27afc60656dc`](https://github.com/openshift/oadp-operator/commit/27afc60656dc1c7014ab1ba15b663b30caeeb8ef) Merge pull request #2207 from kaovilai/OADP-7943-fix-annotation-reconcile-1.5
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `99ef9f01fce3`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `3fd503971caa` → `6ea4441e2a05`
   - [`ae19c4def263`](https://github.com/openshift/velero/commit/ae19c4def263640b18fa818733aaa8e44b920819) Add ConfigMap support for keepLatestMaintenanceJobs
   - [`62a0eea7aef4`](https://github.com/openshift/velero/commit/62a0eea7aef46b295efb76535f42cdfe1cb24d31) Fix corev1api alias in maintenance_test.go for oadp-1.5
   - [`107a3dd4ad24`](https://github.com/openshift/velero/commit/107a3dd4ad248fb9324f7750083b58d09b63ab8d) Skip upstream-only workflows on forks
@@ -311,6 +344,9 @@ Latest `openshift/velero` commit: `99ef9f01fce3`
   - [`a48122a5773e`](https://github.com/openshift/velero/commit/a48122a5773ef87308491828469c096c3cf6d777) Merge pull request #596 from redhat-chai-bot/add-akarol-owners-oadp-1.5
   - [`e42d690b0caa`](https://github.com/openshift/velero/commit/e42d690b0caa7c6a4210189c73e5db9877308b85) Fix compile failures in backup repository controller test backport
   - [`99ef9f01fce3`](https://github.com/openshift/velero/commit/99ef9f01fce38ffa9ccd05df43afceb211ef1677) Merge pull request #593 from Joeavaikath/backport-9135-keepLatestMaintenanceJobs-oadp-1.5
+  - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
+  - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
+  - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `e46a7a65c7a4` → `d5ed1a45a415`
   - [`7d86f3b42b5e`](https://github.com/migtools/kopia/commit/7d86f3b42b5ee60023a9f99967d5c2700d33232b) Fix 3 CVEs
   - [`b122a22d5339`](https://github.com/migtools/kopia/commit/b122a22d53392dec5e45853c71c2f88d94d7311f) Merge pull request #64 from oadp-rebasebot/cve-fix/kopia/oadp-1.5/20261027-1
