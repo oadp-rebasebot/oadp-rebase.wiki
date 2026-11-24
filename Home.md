@@ -6,7 +6,7 @@
 
 4/19 repos ready (21%) | 26 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 7 times, 16 opened prs, 19 merged prs
 
-:shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-3)
+:shield: 8 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-8)
 
 > Latest PR: [velero-plugin-for-gcp #163](https://github.com/openshift/velero-plugin-for-gcp/pull/163) Wave 3 · **102 days ago**
 
@@ -29,7 +29,17 @@
 ```
 *OADP Rebase Status: oadp-dev*
 4/19 repos ready (21%) | 26 error(s) | 2 warning(s) | :mailbox_with_mail: bot triggered 7 times, 16 opened prs, 19 merged prs
-:shield: 3 open CVE fix PR(s)
+:shield: 8 open CVE fix PR(s)
+  • migtools/kopia #66 — oadp-bot: auto-approve scoped CVE fix PRs (rebases stay human-reviewed)
+    https://github.com/migtools/kopia/pull/66
+  • openshift/restic #80 — oadp-bot: auto-approve scoped CVE fix PRs (rebases stay human-reviewed)
+    https://github.com/openshift/restic/pull/80
+  • migtools/filebrowser #53 — oadp-bot: auto-approve scoped CVE fix PRs (rebases stay human-reviewed)
+    https://github.com/migtools/filebrowser/pull/53
+  • migtools/udistribution #202 — oadp-bot: auto-approve scoped CVE fix PRs (rebases stay human-reviewed)
+    https://github.com/migtools/udistribution/pull/202
+  • migtools/oadp-vmdp #48 — oadp-bot: auto-approve scoped CVE fix PRs (rebases stay human-reviewed)
+    https://github.com/migtools/oadp-vmdp/pull/48
   • openshift/oadp-operator #2539 — fix(CVE-2026-116591): upgrade github.com/klauspost/compress v1.18.6 -> v1.20.2
     https://github.com/openshift/oadp-operator/pull/2539
   • openshift/oadp-operator #2536 — fix(CVE-2026-84303): upgrade google.golang.org/grpc v1.82.1 -> v1.83.1
