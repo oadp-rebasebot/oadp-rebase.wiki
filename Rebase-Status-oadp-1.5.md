@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-11-24 14:51 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-11-24 15:13 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **1/13 repos ready (7%)** | 13 errors
 
@@ -288,13 +288,6 @@ Latest `openshift/velero` commit: `6ea4441e2a05`
   - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
   - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
   - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.5): `d10a6abd3b92` → `be96c6f6e608`
-  - [`2902a88620bd`](https://github.com/openshift/restic/commit/2902a88620bd75a481ea481bd63b8aa933981201) ci: disable upstream tests workflow
-  - [`f8e3bb0418ec`](https://github.com/openshift/restic/commit/f8e3bb0418ec8b1e897abd6ae049a4227501a9db) Merge pull request #75 from kaovilai/ci/disable-tests-workflow-oadp-1.5
-  - [`c722a776217e`](https://github.com/openshift/restic/commit/c722a776217ea4ec1d85f56de06dd2fec123a0d0) Fix 3 CVEs
-  - [`66e0cbf4cc22`](https://github.com/openshift/restic/commit/66e0cbf4cc22c48c3a997f83b99163825b511e01) Merge pull request #78 from oadp-rebasebot/cve-fix/restic/oadp-1.5/20261027-1
-  - [`48e64816abab`](https://github.com/openshift/restic/commit/48e64816abab325ff992ae42b34db98523e87abe) Fix 2 CVEs
-  - [`be96c6f6e608`](https://github.com/openshift/restic/commit/be96c6f6e6084412b2d25014532c6649d9b39f1a) Merge pull request #79 from oadp-rebasebot/cve-fix/restic/oadp-1.5/20261119-1
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `e46a7a65c7a4` → `d5ed1a45a415`
   - [`7d86f3b42b5e`](https://github.com/migtools/kopia/commit/7d86f3b42b5ee60023a9f99967d5c2700d33232b) Fix 3 CVEs
   - [`b122a22d5339`](https://github.com/migtools/kopia/commit/b122a22d53392dec5e45853c71c2f88d94d7311f) Merge pull request #64 from oadp-rebasebot/cve-fix/kopia/oadp-1.5/20261027-1
@@ -315,6 +308,13 @@ Latest `openshift/velero` commit: `6ea4441e2a05`
   - [`0d5c8975ba01`](https://github.com/openshift/velero/commit/0d5c8975ba0159c0ff38398fd30f8478e2dc78c7) ci: bump Go 1.25 → 1.26 in Dockerfiles and golangci-lint to v2.15.0
   - [`0c2b05bbb484`](https://github.com/openshift/velero/commit/0c2b05bbb48434af6bde5dc2cf93181416601040) ci: fix golangci-lint checksum mismatch and disable inline govet analyzer
   - [`6ea4441e2a05`](https://github.com/openshift/velero/commit/6ea4441e2a053caf16937b83a8172a252c414b84) Merge pull request #608 from redhat-chai-bot/velero-bump-go-1.26-oadp-1.5
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.5): `d10a6abd3b92` → `be96c6f6e608`
+  - [`2902a88620bd`](https://github.com/openshift/restic/commit/2902a88620bd75a481ea481bd63b8aa933981201) ci: disable upstream tests workflow
+  - [`f8e3bb0418ec`](https://github.com/openshift/restic/commit/f8e3bb0418ec8b1e897abd6ae049a4227501a9db) Merge pull request #75 from kaovilai/ci/disable-tests-workflow-oadp-1.5
+  - [`c722a776217e`](https://github.com/openshift/restic/commit/c722a776217ea4ec1d85f56de06dd2fec123a0d0) Fix 3 CVEs
+  - [`66e0cbf4cc22`](https://github.com/openshift/restic/commit/66e0cbf4cc22c48c3a997f83b99163825b511e01) Merge pull request #78 from oadp-rebasebot/cve-fix/restic/oadp-1.5/20261027-1
+  - [`48e64816abab`](https://github.com/openshift/restic/commit/48e64816abab325ff992ae42b34db98523e87abe) Fix 2 CVEs
+  - [`be96c6f6e608`](https://github.com/openshift/restic/commit/be96c6f6e6084412b2d25014532c6649d9b39f1a) Merge pull request #79 from oadp-rebasebot/cve-fix/restic/oadp-1.5/20261119-1
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.5): `21d8f9bf01a3` → `25707a3a6be3`
