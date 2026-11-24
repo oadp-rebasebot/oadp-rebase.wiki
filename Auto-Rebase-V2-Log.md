@@ -1,5 +1,19 @@
 # Auto Rebase Log
 
+## 2026-11-24T14:37:40Z
+
+**Run:** [#150](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/45415998249)
+**Triggered by:** akarol (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** false
+**Overall result:** cancelled
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `velero-oadp-1.6` | oadp-1.6 | deps-changed | ⚠️ No result | — |
+
+---
+
 ## 2026-11-24T05:31:58Z
 
 **Run:** [#149](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/45332847872)
