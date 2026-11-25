@@ -94,13 +94,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-8/13 repos ready (61%) | 6 error(s) | :mailbox_with_mail: bot triggered 8 times, 13 opened prs, 11 merged prs
+8/13 repos ready (61%) | 6 error(s) | :mailbox_with_mail: bot triggered 8 times, 13 opened prs, 12 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [hypershift-oadp-plugin #343](https://github.com/openshift/hypershift-oadp-plugin/pull/343) Wave 3 · **today**
+> Latest PR: [kubevirt-velero-plugin #112](https://github.com/migtools/kubevirt-velero-plugin/pull/112) Wave 3 · **today**
 
 - :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-67)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
@@ -109,14 +109,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 **Open rebase PRs:**
 
 - [kubevirt-velero-plugin #112](https://github.com/migtools/kubevirt-velero-plugin/pull/112) — Wave 3 (2026-11-24)
-- [hypershift-oadp-plugin #343](https://github.com/openshift/hypershift-oadp-plugin/pull/343) — Wave 3 (2026-11-25)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.5*
-8/13 repos ready (61%) | 6 error(s) | :mailbox_with_mail: bot triggered 8 times, 13 opened prs, 11 merged prs
+8/13 repos ready (61%) | 6 error(s) | :mailbox_with_mail: bot triggered 8 times, 13 opened prs, 12 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -128,8 +127,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 :memo: Open rebase PRs:
   • kubevirt-velero-plugin #112 — Wave 3 (2026-11-24)
     https://github.com/migtools/kubevirt-velero-plugin/pull/112
-  • hypershift-oadp-plugin #343 — Wave 3 (2026-11-25)
-    https://github.com/openshift/hypershift-oadp-plugin/pull/343
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5
 ```
