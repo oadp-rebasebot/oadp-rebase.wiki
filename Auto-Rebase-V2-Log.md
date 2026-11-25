@@ -1,5 +1,20 @@
 # Auto Rebase Log
 
+## 2026-11-25T19:11:10Z
+
+**Run:** [#157](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/45681532072)
+**Triggered by:** github-actions[bot] (workflow_dispatch)
+**Branches:** `oadp-1.5`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `oadp-must-gather-oadp-1.5` | oadp-1.5 | deps-changed | ✅ Success | — |
+| `oadp-cli-oadp-1.5` | oadp-1.5 | deps-changed | ✅ Success | — |
+
+---
+
 ## 2026-11-25T17:41:48Z
 
 **Run:** [#156](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/45666039301)
