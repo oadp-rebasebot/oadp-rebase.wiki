@@ -1,17 +1,18 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-11-25 14:27 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-11-25 14:59 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
-### :white_check_mark: Velero Tag Alignment
+### :construction: Velero Tag Alignment
 
-All 14 repos pinned at or after `v1.18.4` (`4ee1e79a7aed`)
+13/14 repos at or after `v1.18.4` (`4ee1e79a7aed`)
 
 Latest `openshift/velero` commit: `6ec33ac9e956`
 
 | Repo | Pinned Commit | Tag | Latest |
 | --- | --- | :---: | :---: |
+| [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
 | [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 | [migtools/kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 | [migtools/kubevirt-velero-plugin](https://github.com/migtools/kubevirt-velero-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
@@ -20,7 +21,6 @@ Latest `openshift/velero` commit: `6ec33ac9e956`
 | [migtools/oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 | [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 | [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 | [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 | [openshift/velero-plugin-for-aws](https://github.com/openshift/velero-plugin-for-aws) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 | [openshift/velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
