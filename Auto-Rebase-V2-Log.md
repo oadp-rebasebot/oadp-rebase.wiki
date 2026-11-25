@@ -1,5 +1,20 @@
 # Auto Rebase Log
 
+## 2026-11-25T14:58:32Z
+
+**Run:** [#155](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/45638339585)
+**Triggered by:** akarol (workflow_dispatch)
+**Branches:** `oadp-1.5`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `oadp-non-admin-oadp-1.5` | oadp-1.5 | deps-changed | ✅ Success | [link](https://github.com/migtools/oadp-non-admin/pull/399) |
+| `openshift-velero-plugin-oadp-1.5` | oadp-1.5 | deps-changed | ✅ Success | [link](https://github.com/openshift/openshift-velero-plugin/pull/512) |
+
+---
+
 ## 2026-11-25T07:51:55Z
 
 **Run:** [#154](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/45570236445)
