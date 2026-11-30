@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-11-30 22:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-11-30 23:12 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
@@ -222,6 +222,9 @@ Latest `openshift/velero` commit: `6ec33ac9e956`
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `47fc4a34751a` → `f83e62070a5d`
+  - [`c698479f7fda`](https://github.com/migtools/kopia/commit/c698479f7fdaedcd0f884769bf1193e83bf1591d) ci: disable quay binaries push workflow
+  - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
@@ -230,9 +233,6 @@ Latest `openshift/velero` commit: `6ec33ac9e956`
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `616512f2dee8` → `e808d4d5a3b2`
   - [`31e761b3436d`](https://github.com/openshift/restic/commit/31e761b3436d1627e607df3d46dace9e9bd15382) ci: disable upstream tests workflow
   - [`e808d4d5a3b2`](https://github.com/openshift/restic/commit/e808d4d5a3b2033a4163cf7b9b97717fc61c0c2a) Merge pull request #76 from kaovilai/ci/disable-tests-workflow-oadp-1.6
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `47fc4a34751a` → `f83e62070a5d`
-  - [`c698479f7fda`](https://github.com/migtools/kopia/commit/c698479f7fdaedcd0f884769bf1193e83bf1591d) ci: disable quay binaries push workflow
-  - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6
 
 **oadp-cli**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `6e285898ccac`
