@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.3
 
-_Generated 2026-12-01 22:17 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-01 23:15 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **2/10 repos ready (20%)** | 8 errors
 
@@ -36,7 +36,7 @@ Latest `openshift/velero` commit: `87f7d6012474`
 
 | Component | Upstream | Rebase CI | PR | Rebase | Upstream | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.12.4](https://github.com/velero-io/velero/tree/v1.12.4) | [![oadp-1.3](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-3)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-3) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.3) | ✅ | [1.25.8](https://github.com/openshift/velero/blob/oadp-1.3/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 2/2 | ✅ | [2026-12-01](https://quay.io/repository/konveyor/velero-restore-helper?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.3/konflux.Dockerfile) |
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.12.4](https://github.com/velero-io/velero/tree/v1.12.4) | [![oadp-1.3](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-3)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-3) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.3) | ✅ | [1.25.8](https://github.com/openshift/velero/blob/oadp-1.3/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 2/2 | ✅ | [2026-12-01](https://quay.io/repository/konveyor/velero?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.3/konflux.Dockerfile) |
 
 **velero**
 
@@ -104,20 +104,6 @@ Latest `openshift/velero` commit: `87f7d6012474`
 
 **oadp-must-gather**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.3): `5000c2e2a196` → `0386a6553100`
-  - [`e1f6ef19d9fa`](https://github.com/openshift/oadp-operator/commit/e1f6ef19d9fa261aa49bad570c9e3cfde17fe424) update go.mod
-  - [`c5756737f1e0`](https://github.com/openshift/oadp-operator/commit/c5756737f1e0fca55fa660da877375d0969cebb5) Merge pull request #2303 from weshayutin/oadp-13-modupdate
-  - [`0ac8a8f33d8b`](https://github.com/openshift/oadp-operator/commit/0ac8a8f33d8b06f81b5353a4c4cc08900d6e82b6) add readiness probes and service accounts to CLI download server
-  - [`117cffed8dd9`](https://github.com/openshift/oadp-operator/commit/117cffed8dd962e3433727ae5298de8ca742e069) Merge pull request #2310 from NicholasYancey/backport-probes-sa-1.3
-  - [`76c871f09905`](https://github.com/openshift/oadp-operator/commit/76c871f0990517e6246ab9ea98c53c660e98eddc) Add startup probe to CLI download server
-  - [`669f0dfd962c`](https://github.com/openshift/oadp-operator/commit/669f0dfd962ce61a14784706cb4e1d36fedff0bd) Merge pull request #2317 from NicholasYancey/add-startup-probe-1.3
-  - [`b81af64fcd38`](https://github.com/openshift/oadp-operator/commit/b81af64fcd38b8ddf0814c004cfa6c700ef048af) reconciling the ServiceAccount
-  - [`d911a14ec15c`](https://github.com/openshift/oadp-operator/commit/d911a14ec15c17e78c7c4fda1000b3fca49681de) Merge pull request #2323 from NicholasYancey/backport-service-account-reconcile-1.3
-  - [`7694c45160c2`](https://github.com/openshift/oadp-operator/commit/7694c45160c2104c2f60df044cb68e76fa772fb2) Added backfill to startup probe
-  - [`14c44e5e84aa`](https://github.com/openshift/oadp-operator/commit/14c44e5e84aadb33b26dc21987cb2e9fa3435bf3) Merge pull request #2326 from NicholasYancey/fix-startup-probe-backfill-1.3
-  - [`0643f418fbe4`](https://github.com/openshift/oadp-operator/commit/0643f418fbe48cd873fa8de5cb7368ac8f04a420) Remove inactive users from OWNERS
-  - [`b62bbe2656a4`](https://github.com/openshift/oadp-operator/commit/b62bbe2656a4681961a31d4e16c7863ee354cd59) Merge pull request #2339 from redhat-chai-bot/remove-inactive-owners-oadp-1.3
-  - [`12c189adf34f`](https://github.com/openshift/oadp-operator/commit/12c189adf34f7eafbd0f8c694d5a045acd1842db) Add akarol to OWNERS
-  - [`0386a6553100`](https://github.com/openshift/oadp-operator/commit/0386a65531002ba9bbc74ca86b9499a8ab25d6a2) Merge pull request #2504 from redhat-chai-bot/add-akarol-owners-oadp-1.3
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.3): `49b763b1d6f3` → `87f7d6012474`
   - [`78335d53ffc3`](https://github.com/openshift/velero/commit/78335d53ffc3a6c8e1cc9bd75d95dbde393f1ec3) Remove inactive users from OWNERS
   - [`87f7d6012474`](https://github.com/openshift/velero/commit/87f7d601247495ba91e9c610a7d3465b4712b75f) Merge pull request #559 from redhat-chai-bot/remove-inactive-owners-oadp-1.3
