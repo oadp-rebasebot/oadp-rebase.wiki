@@ -1,5 +1,17 @@
 # Auto Rebase Log
 
+## 2026-12-02T06:18:25Z
+
+**Run:** [#158](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/46823539920)
+**Triggered by:** github-actions[bot] (workflow_dispatch)
+**Branches:** `oadp-1.5`
+**Dry run:** true
+**Overall result:** skipped
+
+_No rebase targets found._
+
+---
+
 ## 2026-11-25T19:11:10Z
 
 **Run:** [#157](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/45681532072)
