@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-0/19 repos ready (0%) | 19 error(s) | 89 warning(s)
+0/19 repos ready (0%) | 19 error(s) | 89 warning(s) | :mailbox_with_mail: bot triggered 7 times, 16 opened prs, 19 merged prs
 
 :white_check_mark: No open CVE fix PRs
 
@@ -19,7 +19,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-0/19 repos ready (0%) | 19 error(s) | 89 warning(s)
+0/19 repos ready (0%) | 19 error(s) | 89 warning(s) | :mailbox_with_mail: bot triggered 7 times, 16 opened prs, 19 merged prs
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
@@ -36,7 +36,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-0/18 repos ready (0%) | 18 error(s) | 86 warning(s)
+0/18 repos ready (0%) | 18 error(s) | 86 warning(s) | :mailbox_with_mail: bot triggered 1 times, 0 opened prs, 0 merged prs
 
 :white_check_mark: No open CVE fix PRs
 
@@ -51,7 +51,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-0/18 repos ready (0%) | 18 error(s) | 86 warning(s)
+0/18 repos ready (0%) | 18 error(s) | 86 warning(s) | :mailbox_with_mail: bot triggered 1 times, 0 opened prs, 0 merged prs
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
@@ -68,7 +68,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-0/13 repos ready (0%) | 13 error(s) | 62 warning(s)
+0/13 repos ready (0%) | 13 error(s) | 62 warning(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
 
 :white_check_mark: No open CVE fix PRs
 
@@ -83,7 +83,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.5*
-0/13 repos ready (0%) | 13 error(s) | 62 warning(s)
+0/13 repos ready (0%) | 13 error(s) | 62 warning(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
