@@ -1,5 +1,22 @@
 # Auto Rebase Log
 
+## 2026-12-02T21:05:54Z
+
+**Run:** [#171](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/46969420720)
+**Triggered by:** Joeavaikath (workflow_dispatch)
+**Branches:** `oadp-dev`
+**Dry run:** false
+**Overall result:** failure
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kopia-oadp-dev` | oadp-dev | wave1-always | ✅ Success | — |
+| `filebrowser-oadp-dev` | oadp-dev | wave1-always | ❌ Failed (rc=75) | — |
+| `udistribution-main` | oadp-dev | wave1-always | ✅ Success | — |
+| `oadp-vmdp-oadp-dev` | oadp-dev | wave1-always | ✅ Success | — |
+
+---
+
 ## 2026-12-02T19:41:14Z
 
 **Run:** [#166](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/46954048023)
