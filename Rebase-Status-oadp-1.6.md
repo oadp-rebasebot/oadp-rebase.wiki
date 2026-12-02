@@ -1,22 +1,22 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-12-02 05:17 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-02 06:19 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
-### :white_check_mark: Velero Tag Alignment
+### :construction: Velero Tag Alignment
 
-All 14 repos pinned at or after `v1.18.4` (`4ee1e79a7aed`)
+13/14 repos at or after `v1.18.4` (`4ee1e79a7aed`)
 
 Latest `openshift/velero` commit: `6ec33ac9e956`
 
 | Repo | Pinned Commit | Tag | Latest |
 | --- | --- | :---: | :---: |
+| [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
 | [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 | [migtools/kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 | [migtools/kubevirt-velero-plugin](https://github.com/migtools/kubevirt-velero-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 | [migtools/oadp-cli](https://github.com/migtools/oadp-cli) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 | [migtools/oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 | [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 | [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
