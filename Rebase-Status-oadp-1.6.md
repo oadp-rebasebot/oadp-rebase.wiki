@@ -1,31 +1,31 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-12-02 06:28 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-02 07:01 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
-### :white_check_mark: Velero Tag Alignment
+### :construction: Velero Tag Alignment
 
-All 14 repos pinned at or after `v1.18.4` (`4ee1e79a7aed`)
+0/14 repos at or after `v1.18.4` (`4ee1e79a7aed`)
 
 Latest `openshift/velero` commit: `6ec33ac9e956`
 
 | Repo | Pinned Commit | Tag | Latest |
 | --- | --- | :---: | :---: |
-| [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [migtools/kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [migtools/kubevirt-velero-plugin](https://github.com/migtools/kubevirt-velero-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [migtools/oadp-cli](https://github.com/migtools/oadp-cli) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [migtools/oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [openshift/velero-plugin-for-aws](https://github.com/openshift/velero-plugin-for-aws) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [openshift/velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [openshift/velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
-| [openshift/velero-plugin-for-microsoft-azure](https://github.com/openshift/velero-plugin-for-microsoft-azure) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
+| [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
+| [migtools/kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
+| [migtools/kubevirt-velero-plugin](https://github.com/migtools/kubevirt-velero-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
+| [migtools/oadp-cli](https://github.com/migtools/oadp-cli) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
+| [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
+| [migtools/oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
+| [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
+| [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
+| [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
+| [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
+| [openshift/velero-plugin-for-aws](https://github.com/openshift/velero-plugin-for-aws) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
+| [openshift/velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
+| [openshift/velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
+| [openshift/velero-plugin-for-microsoft-azure](https://github.com/openshift/velero-plugin-for-microsoft-azure) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :warning: err | :x: |
 
 
 ### :white_check_mark: No open CVE fix PRs
@@ -48,11 +48,7 @@ Latest `openshift/velero` commit: `6ec33ac9e956`
 
 **velero**
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `47fc4a34751a` → `f83e62070a5d`
-  - [`c698479f7fda`](https://github.com/migtools/kopia/commit/c698479f7fdaedcd0f884769bf1193e83bf1591d) ci: disable quay binaries push workflow
-  - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `616512f2dee8` → `e808d4d5a3b2`
-  - [`31e761b3436d`](https://github.com/openshift/restic/commit/31e761b3436d1627e607df3d46dace9e9bd15382) ci: disable upstream tests workflow
-  - [`e808d4d5a3b2`](https://github.com/openshift/restic/commit/e808d4d5a3b2033a4163cf7b9b97717fc61c0c2a) Merge pull request #76 from kaovilai/ci/disable-tests-workflow-oadp-1.6
 
 ## :construction: Wave 3 — Plugins and Operator (0/7)
 
@@ -68,55 +64,25 @@ Latest `openshift/velero` commit: `6ec33ac9e956`
 
 **kubevirt-velero-plugin**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 
 **hypershift-oadp-plugin**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 
 **oadp-operator**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `47fc4a34751a` → `f83e62070a5d`
-  - [`c698479f7fda`](https://github.com/migtools/kopia/commit/c698479f7fdaedcd0f884769bf1193e83bf1591d) ci: disable quay binaries push workflow
-  - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6
 
 **velero-plugin-for-aws**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 
 **velero-plugin-for-legacy-aws**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 
 **velero-plugin-for-microsoft-azure**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 
 **velero-plugin-for-gcp**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 
 ## :construction: Wave 4 — Downstream Controllers (0/4)
 
@@ -129,63 +95,17 @@ Latest `openshift/velero` commit: `6ec33ac9e956`
 
 **oadp-non-admin**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `6e285898ccac`
-  - [`af03780db438`](https://github.com/openshift/oadp-operator/commit/af03780db438efc2f3c0fb472d2f1628813b3a11) Add akarol to OWNERS
-  - [`483de5e05055`](https://github.com/openshift/oadp-operator/commit/483de5e05055352af7500c46bf40f5b9b447ddb8) Merge pull request #2507 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`73ba48cbe4e9`](https://github.com/openshift/oadp-operator/commit/73ba48cbe4e9ad397e7ceb26f97a468427d0f32a) Fall back to pinned HCO release on clusters too old for nightly
-  - [`a60ab5c312f9`](https://github.com/openshift/oadp-operator/commit/a60ab5c312f983d67f7777f599357a569609f336) fix: retry AWS bucket region discovery on transient S3 errors
-  - [`b67bfef0008c`](https://github.com/openshift/oadp-operator/commit/b67bfef0008c4e00460296ced413c6911aa925b0) fix: bound each AWS bucket region lookup attempt with a timeout
-  - [`e4f370a52492`](https://github.com/openshift/oadp-operator/commit/e4f370a5249221fcc8a58f32b66a8aca9d63e63f) fix(virt-kdm-e2e): detect event-only kubevirt flake in VMB backup-type polls
-  - [`1e77c8061b46`](https://github.com/openshift/oadp-operator/commit/1e77c8061b46fc7c4f639a4d8657a7e9fb7194c5) fix(e2e): read VMB backup type from status.includedVolumes[].type
-  - [`492ca2b2fee1`](https://github.com/openshift/oadp-operator/commit/492ca2b2fee1618c8b56ac743ddc024a6114a752) test(virt-kdm-e2e): pend max-limit fallback spec on oadp-1.6 until KDM #256
-  - [`80486a9860cc`](https://github.com/openshift/oadp-operator/commit/80486a9860cc3fea5e1582a907dfcec83301514f) Merge pull request #2547 from kaovilai/t3/flake-detection-events-1.6
-  - [`cdde9ffc744b`](https://github.com/openshift/oadp-operator/commit/cdde9ffc744bed2874f385dbf5d5adef8b0d4d3f) Merge pull request #2542 from kaovilai/hco-nightly-min-kube-fallback-1.6
-  - [`4ea44ff5c238`](https://github.com/openshift/oadp-operator/commit/4ea44ff5c2383b76343c3e9d68efbe89e1d35d5e) revert(e2e): read VMB backup type from status.type, not status.includedVolumes
-  - [`760768182fc9`](https://github.com/openshift/oadp-operator/commit/760768182fc93c04f9c79b2208393cc6e9b9e00b) tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test
-  - [`cbf45e0d89e5`](https://github.com/openshift/oadp-operator/commit/cbf45e0d89e5a833ee0aaa81d61946bf38039bb9) Merge pull request #2552 from redhat-chai-bot/oadp-operator-revert-includedvolumes-1.6
-  - [`e72af83c135e`](https://github.com/openshift/oadp-operator/commit/e72af83c135e58b5a41af28964bda1be5c5dc9ef) Merge pull request #2553 from openshift-cherrypick-robot/cherry-pick-2550-to-oadp-1.6
-  - [`6e285898ccac`](https://github.com/openshift/oadp-operator/commit/6e285898ccac281c1b211e960d59c626fb2f1add) Merge pull request #2545 from kaovilai/cherry-pick-2515-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 
 **openshift-velero-plugin**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `6e285898ccac`
-  - [`af03780db438`](https://github.com/openshift/oadp-operator/commit/af03780db438efc2f3c0fb472d2f1628813b3a11) Add akarol to OWNERS
-  - [`483de5e05055`](https://github.com/openshift/oadp-operator/commit/483de5e05055352af7500c46bf40f5b9b447ddb8) Merge pull request #2507 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`73ba48cbe4e9`](https://github.com/openshift/oadp-operator/commit/73ba48cbe4e9ad397e7ceb26f97a468427d0f32a) Fall back to pinned HCO release on clusters too old for nightly
-  - [`a60ab5c312f9`](https://github.com/openshift/oadp-operator/commit/a60ab5c312f983d67f7777f599357a569609f336) fix: retry AWS bucket region discovery on transient S3 errors
-  - [`b67bfef0008c`](https://github.com/openshift/oadp-operator/commit/b67bfef0008c4e00460296ced413c6911aa925b0) fix: bound each AWS bucket region lookup attempt with a timeout
-  - [`e4f370a52492`](https://github.com/openshift/oadp-operator/commit/e4f370a5249221fcc8a58f32b66a8aca9d63e63f) fix(virt-kdm-e2e): detect event-only kubevirt flake in VMB backup-type polls
-  - [`1e77c8061b46`](https://github.com/openshift/oadp-operator/commit/1e77c8061b46fc7c4f639a4d8657a7e9fb7194c5) fix(e2e): read VMB backup type from status.includedVolumes[].type
-  - [`492ca2b2fee1`](https://github.com/openshift/oadp-operator/commit/492ca2b2fee1618c8b56ac743ddc024a6114a752) test(virt-kdm-e2e): pend max-limit fallback spec on oadp-1.6 until KDM #256
-  - [`80486a9860cc`](https://github.com/openshift/oadp-operator/commit/80486a9860cc3fea5e1582a907dfcec83301514f) Merge pull request #2547 from kaovilai/t3/flake-detection-events-1.6
-  - [`cdde9ffc744b`](https://github.com/openshift/oadp-operator/commit/cdde9ffc744bed2874f385dbf5d5adef8b0d4d3f) Merge pull request #2542 from kaovilai/hco-nightly-min-kube-fallback-1.6
-  - [`4ea44ff5c238`](https://github.com/openshift/oadp-operator/commit/4ea44ff5c2383b76343c3e9d68efbe89e1d35d5e) revert(e2e): read VMB backup type from status.type, not status.includedVolumes
-  - [`760768182fc9`](https://github.com/openshift/oadp-operator/commit/760768182fc93c04f9c79b2208393cc6e9b9e00b) tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test
-  - [`cbf45e0d89e5`](https://github.com/openshift/oadp-operator/commit/cbf45e0d89e5a833ee0aaa81d61946bf38039bb9) Merge pull request #2552 from redhat-chai-bot/oadp-operator-revert-includedvolumes-1.6
-  - [`e72af83c135e`](https://github.com/openshift/oadp-operator/commit/e72af83c135e58b5a41af28964bda1be5c5dc9ef) Merge pull request #2553 from openshift-cherrypick-robot/cherry-pick-2550-to-oadp-1.6
-  - [`6e285898ccac`](https://github.com/openshift/oadp-operator/commit/6e285898ccac281c1b211e960d59c626fb2f1add) Merge pull request #2545 from kaovilai/cherry-pick-2515-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 
 **kubevirt-datamover-controller**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 
 **oadp-vm-file-restore**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 
 <a id="images-oadp-vm-file-restore"></a>
 - :white_check_mark: [oadp-vm-file-restore](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags): `:oadp-1.6` (2026-12-02)
@@ -202,70 +122,18 @@ Latest `openshift/velero` commit: `6ec33ac9e956`
 
 **oadp-must-gather**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `6e285898ccac`
-  - [`af03780db438`](https://github.com/openshift/oadp-operator/commit/af03780db438efc2f3c0fb472d2f1628813b3a11) Add akarol to OWNERS
-  - [`483de5e05055`](https://github.com/openshift/oadp-operator/commit/483de5e05055352af7500c46bf40f5b9b447ddb8) Merge pull request #2507 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`73ba48cbe4e9`](https://github.com/openshift/oadp-operator/commit/73ba48cbe4e9ad397e7ceb26f97a468427d0f32a) Fall back to pinned HCO release on clusters too old for nightly
-  - [`a60ab5c312f9`](https://github.com/openshift/oadp-operator/commit/a60ab5c312f983d67f7777f599357a569609f336) fix: retry AWS bucket region discovery on transient S3 errors
-  - [`b67bfef0008c`](https://github.com/openshift/oadp-operator/commit/b67bfef0008c4e00460296ced413c6911aa925b0) fix: bound each AWS bucket region lookup attempt with a timeout
-  - [`e4f370a52492`](https://github.com/openshift/oadp-operator/commit/e4f370a5249221fcc8a58f32b66a8aca9d63e63f) fix(virt-kdm-e2e): detect event-only kubevirt flake in VMB backup-type polls
-  - [`1e77c8061b46`](https://github.com/openshift/oadp-operator/commit/1e77c8061b46fc7c4f639a4d8657a7e9fb7194c5) fix(e2e): read VMB backup type from status.includedVolumes[].type
-  - [`492ca2b2fee1`](https://github.com/openshift/oadp-operator/commit/492ca2b2fee1618c8b56ac743ddc024a6114a752) test(virt-kdm-e2e): pend max-limit fallback spec on oadp-1.6 until KDM #256
-  - [`80486a9860cc`](https://github.com/openshift/oadp-operator/commit/80486a9860cc3fea5e1582a907dfcec83301514f) Merge pull request #2547 from kaovilai/t3/flake-detection-events-1.6
-  - [`cdde9ffc744b`](https://github.com/openshift/oadp-operator/commit/cdde9ffc744bed2874f385dbf5d5adef8b0d4d3f) Merge pull request #2542 from kaovilai/hco-nightly-min-kube-fallback-1.6
-  - [`4ea44ff5c238`](https://github.com/openshift/oadp-operator/commit/4ea44ff5c2383b76343c3e9d68efbe89e1d35d5e) revert(e2e): read VMB backup type from status.type, not status.includedVolumes
-  - [`760768182fc9`](https://github.com/openshift/oadp-operator/commit/760768182fc93c04f9c79b2208393cc6e9b9e00b) tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test
-  - [`cbf45e0d89e5`](https://github.com/openshift/oadp-operator/commit/cbf45e0d89e5a833ee0aaa81d61946bf38039bb9) Merge pull request #2552 from redhat-chai-bot/oadp-operator-revert-includedvolumes-1.6
-  - [`e72af83c135e`](https://github.com/openshift/oadp-operator/commit/e72af83c135e58b5a41af28964bda1be5c5dc9ef) Merge pull request #2553 from openshift-cherrypick-robot/cherry-pick-2550-to-oadp-1.6
-  - [`6e285898ccac`](https://github.com/openshift/oadp-operator/commit/6e285898ccac281c1b211e960d59c626fb2f1add) Merge pull request #2545 from kaovilai/cherry-pick-2515-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `616512f2dee8` → `e808d4d5a3b2`
-  - [`31e761b3436d`](https://github.com/openshift/restic/commit/31e761b3436d1627e607df3d46dace9e9bd15382) ci: disable upstream tests workflow
-  - [`e808d4d5a3b2`](https://github.com/openshift/restic/commit/e808d4d5a3b2033a4163cf7b9b97717fc61c0c2a) Merge pull request #76 from kaovilai/ci/disable-tests-workflow-oadp-1.6
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `47fc4a34751a` → `f83e62070a5d`
-  - [`c698479f7fda`](https://github.com/migtools/kopia/commit/c698479f7fdaedcd0f884769bf1193e83bf1591d) ci: disable quay binaries push workflow
-  - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6
 
 **oadp-cli**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `6e285898ccac`
-  - [`af03780db438`](https://github.com/openshift/oadp-operator/commit/af03780db438efc2f3c0fb472d2f1628813b3a11) Add akarol to OWNERS
-  - [`483de5e05055`](https://github.com/openshift/oadp-operator/commit/483de5e05055352af7500c46bf40f5b9b447ddb8) Merge pull request #2507 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`73ba48cbe4e9`](https://github.com/openshift/oadp-operator/commit/73ba48cbe4e9ad397e7ceb26f97a468427d0f32a) Fall back to pinned HCO release on clusters too old for nightly
-  - [`a60ab5c312f9`](https://github.com/openshift/oadp-operator/commit/a60ab5c312f983d67f7777f599357a569609f336) fix: retry AWS bucket region discovery on transient S3 errors
-  - [`b67bfef0008c`](https://github.com/openshift/oadp-operator/commit/b67bfef0008c4e00460296ced413c6911aa925b0) fix: bound each AWS bucket region lookup attempt with a timeout
-  - [`e4f370a52492`](https://github.com/openshift/oadp-operator/commit/e4f370a5249221fcc8a58f32b66a8aca9d63e63f) fix(virt-kdm-e2e): detect event-only kubevirt flake in VMB backup-type polls
-  - [`1e77c8061b46`](https://github.com/openshift/oadp-operator/commit/1e77c8061b46fc7c4f639a4d8657a7e9fb7194c5) fix(e2e): read VMB backup type from status.includedVolumes[].type
-  - [`492ca2b2fee1`](https://github.com/openshift/oadp-operator/commit/492ca2b2fee1618c8b56ac743ddc024a6114a752) test(virt-kdm-e2e): pend max-limit fallback spec on oadp-1.6 until KDM #256
-  - [`80486a9860cc`](https://github.com/openshift/oadp-operator/commit/80486a9860cc3fea5e1582a907dfcec83301514f) Merge pull request #2547 from kaovilai/t3/flake-detection-events-1.6
-  - [`cdde9ffc744b`](https://github.com/openshift/oadp-operator/commit/cdde9ffc744bed2874f385dbf5d5adef8b0d4d3f) Merge pull request #2542 from kaovilai/hco-nightly-min-kube-fallback-1.6
-  - [`4ea44ff5c238`](https://github.com/openshift/oadp-operator/commit/4ea44ff5c2383b76343c3e9d68efbe89e1d35d5e) revert(e2e): read VMB backup type from status.type, not status.includedVolumes
-  - [`760768182fc9`](https://github.com/openshift/oadp-operator/commit/760768182fc93c04f9c79b2208393cc6e9b9e00b) tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test
-  - [`cbf45e0d89e5`](https://github.com/openshift/oadp-operator/commit/cbf45e0d89e5a833ee0aaa81d61946bf38039bb9) Merge pull request #2552 from redhat-chai-bot/oadp-operator-revert-includedvolumes-1.6
-  - [`e72af83c135e`](https://github.com/openshift/oadp-operator/commit/e72af83c135e58b5a41af28964bda1be5c5dc9ef) Merge pull request #2553 from openshift-cherrypick-robot/cherry-pick-2550-to-oadp-1.6
-  - [`6e285898ccac`](https://github.com/openshift/oadp-operator/commit/6e285898ccac281c1b211e960d59c626fb2f1add) Merge pull request #2545 from kaovilai/cherry-pick-2515-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `47fc4a34751a` → `f83e62070a5d`
-  - [`c698479f7fda`](https://github.com/migtools/kopia/commit/c698479f7fdaedcd0f884769bf1193e83bf1591d) ci: disable quay binaries push workflow
-  - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6
 
 **kubevirt-datamover-plugin**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `6ec33ac9e956`
-  - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
-  - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
-  - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
-  - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
 
 ---
 
