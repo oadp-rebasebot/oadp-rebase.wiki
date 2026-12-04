@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-12-04 15:12 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-04 16:15 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/19 repos ready (21%)** | 26 errors | 1 warnings
 
@@ -24,8 +24,8 @@ _Generated 2026-12-04 15:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-dev](https://github.com/migtools/kopia/tree/oadp-dev) | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-dev) | ✅ | [1.26.0](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | ✅ | [2026-12-04](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/konflux.Dockerfile) |
 
 **filebrowser**
-- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
 - :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
+- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
 - :x: upstream https://github.com/filebrowser/filebrowser:master has commits not in migtools/filebrowser:oadp-dev
@@ -46,24 +46,24 @@ _Generated 2026-12-04 15:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-dev): `21e781dec020` → `a4f8eef617b9`
   - [`06ef7dbbd8d4`](https://github.com/openshift/restic/commit/06ef7dbbd8d41c0c3340fb344a6e6df77241055d) ci: disable upstream tests workflow
   - [`a4f8eef617b9`](https://github.com/openshift/restic/commit/a4f8eef617b9d278d6fa6ab011bbeca30044282f) Merge pull request #77 from kaovilai/ci/disable-tests-workflow-oadp-dev
-- :chart_with_downwards_trend: `github.com/kubernetes-csi/external-snapshot-metadata`: `v1.0.0` → `v1.2.0`
-- :chart_with_downwards_trend: `go.yaml.in/yaml/v3`: `v3.0.4` → `v3.0.6`
-- :chart_with_downwards_trend: `golang.org/x/mod`: `v0.36.0` → `v0.41.0`
-- :chart_with_downwards_trend: `k8s.io/client-go`: `v0.36.0` → `v0.37.2`
-- :chart_with_downwards_trend: `golang.org/x/oauth2`: `v0.36.0` → `v0.38.0`
-- :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.37.2`
-- :chart_with_downwards_trend: `github.com/prometheus/client_model`: `v0.6.2` → `v0.6.3`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.37.0` → `v0.43.0`
-- :chart_with_downwards_trend: `k8s.io/apiextensions-apiserver`: `v0.36.0` → `v0.37.2`
-- :chart_with_downwards_trend: `github.com/kubernetes-csi/external-snapshotter/client/v8`: `v8.4.0` → `v8.7.0`
-- :chart_with_downwards_trend: `google.golang.org/protobuf`: `v1.36.12-0.20260120151049-f2248ac996af` → `v1.36.12`
 - :chart_with_downwards_trend: `k8s.io/api`: `v0.36.0` → `v0.37.2`
 - :chart_with_downwards_trend: `github.com/prometheus/client_golang`: `v1.23.2` → `v1.25.0`
-- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.46.0` → `v0.49.0`
-- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.82.1` → `v1.85.0`
+- :chart_with_downwards_trend: `k8s.io/client-go`: `v0.36.0` → `v0.37.2`
+- :chart_with_downwards_trend: `go.yaml.in/yaml/v3`: `v3.0.4` → `v3.0.6`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.37.0` → `v0.43.0`
 - :chart_with_downwards_trend: `k8s.io/utils`: `v0.0.0-20260210185600-b8788abfbbc2` → `v0.0.0-20260707023825-cf1189d6abe3`
 - :chart_with_downwards_trend: `github.com/spf13/pflag`: `v1.0.10` → `v1.1.0`
 - :chart_with_downwards_trend: `github.com/stretchr/testify`: `v1.11.1` → `v1.12.1`
+- :chart_with_downwards_trend: `google.golang.org/protobuf`: `v1.36.12-0.20260120151049-f2248ac996af` → `v1.36.12`
+- :chart_with_downwards_trend: `k8s.io/apiextensions-apiserver`: `v0.36.0` → `v0.37.2`
+- :chart_with_downwards_trend: `golang.org/x/oauth2`: `v0.36.0` → `v0.38.0`
+- :chart_with_downwards_trend: `github.com/prometheus/client_model`: `v0.6.2` → `v0.6.3`
+- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.46.0` → `v0.49.0`
+- :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.37.2`
+- :chart_with_downwards_trend: `github.com/kubernetes-csi/external-snapshot-metadata`: `v1.0.0` → `v1.2.0`
+- :chart_with_downwards_trend: `github.com/kubernetes-csi/external-snapshotter/client/v8`: `v8.4.0` → `v8.7.0`
+- :chart_with_downwards_trend: `golang.org/x/mod`: `v0.36.0` → `v0.41.0`
+- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.82.1` → `v1.85.0`
 - :x: upstream https://github.com/velero-io/velero:main has commits not in openshift/velero:oadp-dev
 - :x: 18 direct deps downgraded vs upstream
 
@@ -1049,9 +1049,9 @@ _Generated 2026-12-04 15:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`1285d17de46c`](https://github.com/openshift/velero/commit/1285d17de46c807e3cd7fe430cf02855a7d39c75) Merge pull request #583 from redhat-chai-bot/remove-bz-merge-workflow
   - [`ead1fd81e912`](https://github.com/openshift/velero/commit/ead1fd81e9122123a031f54f6668b0f0938d0272) Add AGENTS.md and AI tool configurations for agentic development readiness
   - [`f60a1ecba7e5`](https://github.com/openshift/velero/commit/f60a1ecba7e5d9b4c77692f33495975416bdb6e0) Merge pull request #588 from redhat-chai-bot/ai-readiness/add-agents-md
+- :chart_with_downwards_trend: `k8s.io/client-go`: `v0.36.0` → `v0.36.1`
 - :chart_with_downwards_trend: `k8s.io/api`: `v0.36.0` → `v0.36.1`
 - :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.36.1`
-- :chart_with_downwards_trend: `k8s.io/client-go`: `v0.36.0` → `v0.36.1`
 - :x: upstream https://github.com/velero-io/velero-plugin-for-aws:main has commits not in openshift/velero-plugin-for-aws:oadp-dev
 - :x: 3 direct deps downgraded vs upstream
 
@@ -1817,8 +1817,8 @@ _Generated 2026-12-04 15:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`1285d17de46c`](https://github.com/openshift/velero/commit/1285d17de46c807e3cd7fe430cf02855a7d39c75) Merge pull request #583 from redhat-chai-bot/remove-bz-merge-workflow
   - [`ead1fd81e912`](https://github.com/openshift/velero/commit/ead1fd81e9122123a031f54f6668b0f0938d0272) Add AGENTS.md and AI tool configurations for agentic development readiness
   - [`f60a1ecba7e5`](https://github.com/openshift/velero/commit/f60a1ecba7e5d9b4c77692f33495975416bdb6e0) Merge pull request #588 from redhat-chai-bot/ai-readiness/add-agents-md
-- :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.36.1`
 - :chart_with_downwards_trend: `k8s.io/api`: `v0.36.0` → `v0.36.1`
+- :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.36.1`
 - :x: upstream https://github.com/velero-io/velero-plugin-for-gcp:main has commits not in openshift/velero-plugin-for-gcp:oadp-dev
 - :x: 2 direct deps downgraded vs upstream
 
