@@ -4,14 +4,14 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-5/19 repos ready (26%) | 23 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 11 times, 17 opened prs, 20 merged prs
+6/19 repos ready (31%) | 22 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 11 times, 17 opened prs, 20 merged prs
 
 :shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-3)
 
 > Latest PR: [oadp-cli #234](https://github.com/migtools/oadp-cli/pull/234) Wave 5 · **144 days ago**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
-- :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-07)
+- :construction: [Wave 3 — Plugins and Operator (1/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-17)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-dev#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-dev#construction-wave-5--final-dependents-13)
 
@@ -26,7 +26,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-5/19 repos ready (26%) | 23 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 11 times, 17 opened prs, 20 merged prs
+6/19 repos ready (31%) | 22 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 11 times, 17 opened prs, 20 merged prs
 :shield: 3 open CVE fix PR(s)
   • openshift/oadp-operator #2539 — fix(CVE-2026-116591): upgrade github.com/klauspost/compress v1.18.6 -> v1.20.2
     https://github.com/openshift/oadp-operator/pull/2539
@@ -37,7 +37,7 @@
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (3/4)
-  • Wave 3 — Plugins and Operator (0/7)
+  • Wave 3 — Plugins and Operator (1/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (1/3)
 
@@ -56,13 +56,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 2 times, 3 opened prs, 0 merged prs
+3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 2 times, 3 opened prs, 2 merged prs
 
 :white_check_mark: Velero `v1.18.4` — all 14 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [kopia #69](https://github.com/migtools/kopia/pull/69) Wave 1 · **today**
+> Latest PR: [oadp-vmdp #49](https://github.com/migtools/oadp-vmdp/pull/49) Wave 1 · **today**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
@@ -71,8 +71,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 **Open rebase PRs:**
 
-- [kopia #69](https://github.com/migtools/kopia/pull/69) — Wave 1 (2026-12-07)
-- [filebrowser #57](https://github.com/migtools/filebrowser/pull/57) — Wave 1 (2026-12-07)
 - [oadp-vmdp #49](https://github.com/migtools/oadp-vmdp/pull/49) — Wave 1 (2026-12-07)
 
 <details>
@@ -80,7 +78,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 2 times, 3 opened prs, 0 merged prs
+3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 2 times, 3 opened prs, 2 merged prs
 :white_check_mark: Velero v1.18.4 — all 14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -91,10 +89,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 5 — Final Dependents (0/3)
 
 :memo: Open rebase PRs:
-  • kopia #69 — Wave 1 (2026-12-07)
-    https://github.com/migtools/kopia/pull/69
-  • filebrowser #57 — Wave 1 (2026-12-07)
-    https://github.com/migtools/filebrowser/pull/57
   • oadp-vmdp #49 — Wave 1 (2026-12-07)
     https://github.com/migtools/oadp-vmdp/pull/49
 
