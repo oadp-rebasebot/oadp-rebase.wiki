@@ -4,14 +4,14 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-6/19 repos ready (31%) | 21 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 11 times, 17 opened prs, 20 merged prs
+8/19 repos ready (42%) | 15 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 11 times, 17 opened prs, 20 merged prs
 
 :shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-3)
 
 > Latest PR: [oadp-cli #234](https://github.com/migtools/oadp-cli/pull/234) Wave 5 · **144 days ago**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
-- :construction: [Wave 3 — Plugins and Operator (1/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-17)
+- :construction: [Wave 3 — Plugins and Operator (3/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-37)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-dev#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-dev#construction-wave-5--final-dependents-13)
 
@@ -26,7 +26,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-6/19 repos ready (31%) | 21 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 11 times, 17 opened prs, 20 merged prs
+8/19 repos ready (42%) | 15 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 11 times, 17 opened prs, 20 merged prs
 :shield: 3 open CVE fix PR(s)
   • openshift/oadp-operator #2539 — fix(CVE-2026-116591): upgrade github.com/klauspost/compress v1.18.6 -> v1.20.2
     https://github.com/openshift/oadp-operator/pull/2539
@@ -37,7 +37,7 @@
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (3/4)
-  • Wave 3 — Plugins and Operator (1/7)
+  • Wave 3 — Plugins and Operator (3/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (1/3)
 
