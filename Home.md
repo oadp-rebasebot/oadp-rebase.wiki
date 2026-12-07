@@ -128,7 +128,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-9/11 repos ready (81%) | 2 error(s)
+9/11 repos ready (81%) | 2 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 1 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
@@ -148,7 +148,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-9/11 repos ready (81%) | 2 error(s)
+9/11 repos ready (81%) | 2 error(s) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 1 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
 :shield: 1 open CVE fix PR(s)
   • migtools/kopia #68 — Fix CVE-2026-116587, CVE-2026-78661
