@@ -115,21 +115,35 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-11/11 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+11/11 repos ready (100%) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 0 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
-:white_check_mark: No open CVE fix PRs
+:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-2)
 
+> Latest PR: [kopia #68](https://github.com/migtools/kopia/pull/68) Wave 1 · **today**
+
+
+**Open rebase PRs:**
+
+- [kopia #68](https://github.com/migtools/kopia/pull/68) — Wave 1 (2026-12-07)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.4*
-11/11 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+11/11 repos ready (100%) | :mailbox_with_mail: bot triggered 1 times, 2 opened prs, 0 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
-:white_check_mark: No open CVE fix PRs
+:shield: 2 open CVE fix PR(s)
+  • migtools/kopia #68 — Fix CVE-2026-116587, CVE-2026-78661
+    https://github.com/migtools/kopia/pull/68
+  • openshift/restic #82 — Fix CVE-2026-116587, CVE-2026-78661
+    https://github.com/openshift/restic/pull/82
+
+:memo: Open rebase PRs:
+  • kopia #68 — Wave 1 (2026-12-07)
+    https://github.com/migtools/kopia/pull/68
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
