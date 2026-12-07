@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-12-07 13:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-07 14:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **5/19 repos ready (26%)** | 23 errors | 1 warnings
 
@@ -24,10 +24,10 @@ _Generated 2026-12-07 13:14 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-dev](https://github.com/migtools/kopia/tree/oadp-dev) | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-dev) | ✅ | [1.26.0](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | ✅ | [2026-12-07](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/konflux.Dockerfile) |
 
 **filebrowser**
-- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
-- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
+- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
+- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
 - :x: upstream https://github.com/filebrowser/filebrowser:master has commits not in migtools/filebrowser:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
@@ -1261,9 +1261,9 @@ _Generated 2026-12-07 13:14 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`64ebde1d4a8e`](https://github.com/openshift/velero/commit/64ebde1d4a8ec19e73c33e0e6882a3017544f6fe) UPSTREAM: <drop>: update restic @ a4f8eef61 (branch oadp-dev)
   - [`44d2555c7ef2`](https://github.com/openshift/velero/commit/44d2555c7ef282dd192c33f14bf78b2694677894) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
   - [`ae5f22326f18`](https://github.com/openshift/velero/commit/ae5f22326f18d71875ac5cdaef2b21f47bf4c28c) Merge pull request #609 from oadp-rebasebot/rebase-bot-oadp-dev
+- :chart_with_downwards_trend: `k8s.io/client-go`: `v0.36.0` → `v0.36.1`
 - :chart_with_downwards_trend: `k8s.io/api`: `v0.36.0` → `v0.36.1`
 - :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.36.1`
-- :chart_with_downwards_trend: `k8s.io/client-go`: `v0.36.0` → `v0.36.1`
 - :x: upstream https://github.com/velero-io/velero-plugin-for-aws:main has commits not in openshift/velero-plugin-for-aws:oadp-dev
 - :x: 3 direct deps downgraded vs upstream
 
@@ -1772,8 +1772,8 @@ _Generated 2026-12-07 13:14 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`64ebde1d4a8e`](https://github.com/openshift/velero/commit/64ebde1d4a8ec19e73c33e0e6882a3017544f6fe) UPSTREAM: <drop>: update restic @ a4f8eef61 (branch oadp-dev)
   - [`44d2555c7ef2`](https://github.com/openshift/velero/commit/44d2555c7ef282dd192c33f14bf78b2694677894) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
   - [`ae5f22326f18`](https://github.com/openshift/velero/commit/ae5f22326f18d71875ac5cdaef2b21f47bf4c28c) Merge pull request #609 from oadp-rebasebot/rebase-bot-oadp-dev
-- :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.36.1`
 - :chart_with_downwards_trend: `k8s.io/api`: `v0.36.0` → `v0.36.1`
+- :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.36.1`
 - :x: upstream https://github.com/velero-io/velero-plugin-for-microsoft-azure:main has commits not in openshift/velero-plugin-for-microsoft-azure:oadp-dev
 - :x: 2 direct deps downgraded vs upstream
 
