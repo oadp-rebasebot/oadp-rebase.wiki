@@ -1,5 +1,25 @@
 # Auto Rebase Log
 
+## 2026-12-07T15:20:26Z
+
+**Run:** [#176](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/47851866385)
+**Triggered by:** Joeavaikath (workflow_dispatch)
+**Branches:** `oadp-dev`
+**Dry run:** false
+**Overall result:** failure
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kubevirt-velero-plugin-main` | oadp-dev | upstream-changed | ❌ Failed (rc=75) | — |
+| `hypershift-oadp-plugin-main` | oadp-dev | deps-changed | ❌ Failed (rc=75) | — |
+| `oadp-operator-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=75) | — |
+| `velero-plugin-for-aws-oadp-dev` | oadp-dev | upstream-changed | ❌ Failed (rc=75) | — |
+| `velero-plugin-for-legacy-aws-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=75) | — |
+| `velero-plugin-for-microsoft-azure-oadp-dev` | oadp-dev | upstream-changed | ❌ Failed (rc=75) | — |
+| `velero-plugin-for-gcp-oadp-dev` | oadp-dev | upstream-changed | ❌ Failed (rc=75) | — |
+
+---
+
 ## 2026-12-07T14:16:57Z
 
 **Run:** [#175](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/47839164002)
