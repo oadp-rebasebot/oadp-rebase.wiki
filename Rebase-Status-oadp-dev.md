@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-12-08 00:31 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-08 01:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **9/19 repos ready (47%)** | 14 errors | 1 warnings
 
@@ -25,9 +25,9 @@ _Generated 2026-12-08 00:31 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 **filebrowser**
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
 - :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :x: upstream https://github.com/filebrowser/filebrowser:master has commits not in migtools/filebrowser:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
@@ -757,9 +757,9 @@ _Generated 2026-12-08 00:31 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`64ebde1d4a8e`](https://github.com/openshift/velero/commit/64ebde1d4a8ec19e73c33e0e6882a3017544f6fe) UPSTREAM: <drop>: update restic @ a4f8eef61 (branch oadp-dev)
   - [`44d2555c7ef2`](https://github.com/openshift/velero/commit/44d2555c7ef282dd192c33f14bf78b2694677894) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
   - [`ae5f22326f18`](https://github.com/openshift/velero/commit/ae5f22326f18d71875ac5cdaef2b21f47bf4c28c) Merge pull request #609 from oadp-rebasebot/rebase-bot-oadp-dev
-- :chart_with_downwards_trend: `k8s.io/client-go`: `v0.36.0` → `v0.36.1`
 - :chart_with_downwards_trend: `k8s.io/api`: `v0.36.0` → `v0.36.1`
 - :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.36.1`
+- :chart_with_downwards_trend: `k8s.io/client-go`: `v0.36.0` → `v0.36.1`
 - :x: upstream https://github.com/velero-io/velero-plugin-for-aws:main has commits not in openshift/velero-plugin-for-aws:oadp-dev
 - :x: 3 direct deps downgraded vs upstream
 
