@@ -1,5 +1,19 @@
 # Auto Rebase Log
 
+## 2026-12-08T03:42:01Z
+
+**Run:** [#177](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/47980052652)
+**Triggered by:** github-actions[bot] (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** false
+**Overall result:** failure
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `velero-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=75) | — |
+
+---
+
 ## 2026-12-07T15:20:26Z
 
 **Run:** [#176](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/47851866385)
