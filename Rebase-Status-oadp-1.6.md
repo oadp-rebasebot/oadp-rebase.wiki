@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-12-10 15:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-10 15:33 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
@@ -28,12 +28,11 @@ Latest `openshift/velero` commit: `6ec33ac9e956`
 | [openshift/velero-plugin-for-microsoft-azure](https://github.com/openshift/velero-plugin-for-microsoft-azure) | [`c15f70524d0e`](https://github.com/openshift/velero/commit/c15f70524d0e) | :white_check_mark: | :x: |
 
 
-### :shield: Open CVE Fix PRs (2)
+### :shield: Open CVE Fix PRs (1)
 
 | Repo | PR | Opened |
 | --- | --- | --- |
 | [migtools/kopia](https://github.com/migtools/kopia) | [#71 Fix CVE-2026-116587, CVE-2026-63209, CVE-2026-78661](https://github.com/migtools/kopia/pull/71) | 2026-12-10 |
-| [migtools/oadp-vmdp](https://github.com/migtools/oadp-vmdp) | [#50 Fix CVE-2026-116587, CVE-2026-63209, CVE-2026-78661](https://github.com/migtools/oadp-vmdp/pull/50) | 2026-12-10 |
 
 
 ## :white_check_mark: Wave 1 — Independent Dependencies (3/3)
