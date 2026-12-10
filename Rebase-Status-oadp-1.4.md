@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-12-10 07:41 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-10 07:52 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **1/11 repos ready (9%)** | 10 errors
 
@@ -123,15 +123,15 @@ Latest `openshift/velero` commit: `142a1dc71cea`
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `cac232fd9119` → `7d05b94d812f`
   - [`232d3fde1243`](https://github.com/migtools/kopia/commit/232d3fde1243de78fa019942380e209de2bb347d) Fix 2 CVEs
   - [`7d05b94d812f`](https://github.com/migtools/kopia/commit/7d05b94d812f46cc94e6468c17463d54db42c57c) Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `cac232fd9119` → `7d05b94d812f`
+  - [`232d3fde1243`](https://github.com/migtools/kopia/commit/232d3fde1243de78fa019942380e209de2bb347d) Fix 2 CVEs
+  - [`7d05b94d812f`](https://github.com/migtools/kopia/commit/7d05b94d812f46cc94e6468c17463d54db42c57c) Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.4): `b8772004fb30` → `7410908517f7`
   - [`c47b4c0053f2`](https://github.com/openshift/restic/commit/c47b4c0053f252bf668d9d0208f9a36d0e42d73f) Fix 2 CVEs
   - [`7410908517f7`](https://github.com/openshift/restic/commit/7410908517f77ad418043ea60cb3b94b55db00e3) Merge pull request #82 from oadp-rebasebot/cve-fix/restic/oadp-1.4/20261207-1
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `872792ffd31c` → `142a1dc71cea`
   - [`ac548065ea39`](https://github.com/openshift/velero/commit/ac548065ea39a3f0a8883245e5fda0384b9e34a3) UPSTREAM: <carry>: Fix non-constant format string go vet violations
   - [`142a1dc71cea`](https://github.com/openshift/velero/commit/142a1dc71ceacb79b92c716de8d1fcecb833cba3) Merge pull request #610 from redhat-chai-bot/velero-fix-govet-nonconstant-fmtstrings
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `cac232fd9119` → `7d05b94d812f`
-  - [`232d3fde1243`](https://github.com/migtools/kopia/commit/232d3fde1243de78fa019942380e209de2bb347d) Fix 2 CVEs
-  - [`7d05b94d812f`](https://github.com/migtools/kopia/commit/7d05b94d812f46cc94e6468c17463d54db42c57c) Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1
 
 **oadp-cli**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `872792ffd31c` → `142a1dc71cea`
