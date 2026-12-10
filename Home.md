@@ -55,7 +55,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 3 times, 6 opened prs, 3 merged prs
+3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 3 times, 6 opened prs, 4 merged prs
 
 :white_check_mark: Velero `v1.18.4` — all 14 repos aligned
 
@@ -78,15 +78,15 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 3 times, 6 opened prs, 3 merged prs
+3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 3 times, 6 opened prs, 4 merged prs
 :white_check_mark: Velero v1.18.4 — all 14 repos aligned
 :shield: 3 open CVE fix PR(s)
   • migtools/kopia #71 — Fix CVE-2026-116587, CVE-2026-63209, CVE-2026-78661
     https://github.com/migtools/kopia/pull/71
-  • openshift/restic #83 — Fix CVE-2026-116587, CVE-2026-63209, CVE-2026-78661
-    https://github.com/openshift/restic/pull/83
   • migtools/filebrowser #61 — Fix CVE-2026-78661
     https://github.com/migtools/filebrowser/pull/61
+  • migtools/oadp-vmdp #50 — Fix CVE-2026-116587, CVE-2026-63209, CVE-2026-78661
+    https://github.com/migtools/oadp-vmdp/pull/50
 
 :construction: Waves needing attention:
   • Wave 2 — Velero Integration (0/1)
