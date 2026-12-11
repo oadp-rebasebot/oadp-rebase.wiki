@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-12-11 15:35 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-11 16:04 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **2/13 repos ready (15%)** | 11 errors
 
@@ -8,7 +8,7 @@ _Generated 2026-12-11 15:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 All 11 repos pinned at or after `v1.16.2` (`a60808256d36`)
 
-Latest `openshift/velero` commit: `690a2d69aed6`
+Latest `openshift/velero` commit: `a552444dc44a`
 
 | Repo | Pinned Commit | Tag | Latest |
 | --- | --- | :---: | :---: |
@@ -54,39 +54,53 @@ Latest `openshift/velero` commit: `690a2d69aed6`
 | [velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.12.2](https://github.com/velero-io/velero-plugin-for-gcp/tree/v1.12.2) | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-gcp/tree/rebase-bot-oadp-1.5) | ✅ | [1.26.0](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-gcp) | 0/1 | ✅ | [2026-12-11](https://quay.io/repository/konveyor/velero-plugin-for-gcp?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.5/konflux.Dockerfile) |
 
 **kubevirt-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `690a2d69aed6`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `a552444dc44a`
   - [`b8c8bd1cd698`](https://github.com/openshift/velero/commit/b8c8bd1cd6987fda063fb5324c6a6558a815c0e9) dnf install/reinstall on one line
   - [`690a2d69aed6`](https://github.com/openshift/velero/commit/690a2d69aed62856b26bd0cc9ad721c7a1d6354b) Merge pull request #611 from weshayutin/reinstall
+  - [`20be2535759a`](https://github.com/openshift/velero/commit/20be2535759ad77f9ec82b02e21f60343901b75e) OADP-9169: Fix tzdata zoneinfo by using rpm -e + dnf install instead of reinstall
+  - [`a552444dc44a`](https://github.com/openshift/velero/commit/a552444dc44a1a6c1b567cd3cc742fcb8e6e0010) Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix
 
 **hypershift-oadp-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `690a2d69aed6`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `a552444dc44a`
   - [`b8c8bd1cd698`](https://github.com/openshift/velero/commit/b8c8bd1cd6987fda063fb5324c6a6558a815c0e9) dnf install/reinstall on one line
   - [`690a2d69aed6`](https://github.com/openshift/velero/commit/690a2d69aed62856b26bd0cc9ad721c7a1d6354b) Merge pull request #611 from weshayutin/reinstall
+  - [`20be2535759a`](https://github.com/openshift/velero/commit/20be2535759ad77f9ec82b02e21f60343901b75e) OADP-9169: Fix tzdata zoneinfo by using rpm -e + dnf install instead of reinstall
+  - [`a552444dc44a`](https://github.com/openshift/velero/commit/a552444dc44a1a6c1b567cd3cc742fcb8e6e0010) Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix
 
 **oadp-operator**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `690a2d69aed6`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `a552444dc44a`
   - [`b8c8bd1cd698`](https://github.com/openshift/velero/commit/b8c8bd1cd6987fda063fb5324c6a6558a815c0e9) dnf install/reinstall on one line
   - [`690a2d69aed6`](https://github.com/openshift/velero/commit/690a2d69aed62856b26bd0cc9ad721c7a1d6354b) Merge pull request #611 from weshayutin/reinstall
+  - [`20be2535759a`](https://github.com/openshift/velero/commit/20be2535759ad77f9ec82b02e21f60343901b75e) OADP-9169: Fix tzdata zoneinfo by using rpm -e + dnf install instead of reinstall
+  - [`a552444dc44a`](https://github.com/openshift/velero/commit/a552444dc44a1a6c1b567cd3cc742fcb8e6e0010) Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix
 
 **velero-plugin-for-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `690a2d69aed6`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `a552444dc44a`
   - [`b8c8bd1cd698`](https://github.com/openshift/velero/commit/b8c8bd1cd6987fda063fb5324c6a6558a815c0e9) dnf install/reinstall on one line
   - [`690a2d69aed6`](https://github.com/openshift/velero/commit/690a2d69aed62856b26bd0cc9ad721c7a1d6354b) Merge pull request #611 from weshayutin/reinstall
+  - [`20be2535759a`](https://github.com/openshift/velero/commit/20be2535759ad77f9ec82b02e21f60343901b75e) OADP-9169: Fix tzdata zoneinfo by using rpm -e + dnf install instead of reinstall
+  - [`a552444dc44a`](https://github.com/openshift/velero/commit/a552444dc44a1a6c1b567cd3cc742fcb8e6e0010) Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix
 
 **velero-plugin-for-legacy-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `690a2d69aed6`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `a552444dc44a`
   - [`b8c8bd1cd698`](https://github.com/openshift/velero/commit/b8c8bd1cd6987fda063fb5324c6a6558a815c0e9) dnf install/reinstall on one line
   - [`690a2d69aed6`](https://github.com/openshift/velero/commit/690a2d69aed62856b26bd0cc9ad721c7a1d6354b) Merge pull request #611 from weshayutin/reinstall
+  - [`20be2535759a`](https://github.com/openshift/velero/commit/20be2535759ad77f9ec82b02e21f60343901b75e) OADP-9169: Fix tzdata zoneinfo by using rpm -e + dnf install instead of reinstall
+  - [`a552444dc44a`](https://github.com/openshift/velero/commit/a552444dc44a1a6c1b567cd3cc742fcb8e6e0010) Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix
 
 **velero-plugin-for-microsoft-azure**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `690a2d69aed6`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `a552444dc44a`
   - [`b8c8bd1cd698`](https://github.com/openshift/velero/commit/b8c8bd1cd6987fda063fb5324c6a6558a815c0e9) dnf install/reinstall on one line
   - [`690a2d69aed6`](https://github.com/openshift/velero/commit/690a2d69aed62856b26bd0cc9ad721c7a1d6354b) Merge pull request #611 from weshayutin/reinstall
+  - [`20be2535759a`](https://github.com/openshift/velero/commit/20be2535759ad77f9ec82b02e21f60343901b75e) OADP-9169: Fix tzdata zoneinfo by using rpm -e + dnf install instead of reinstall
+  - [`a552444dc44a`](https://github.com/openshift/velero/commit/a552444dc44a1a6c1b567cd3cc742fcb8e6e0010) Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix
 
 **velero-plugin-for-gcp**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `690a2d69aed6`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `a552444dc44a`
   - [`b8c8bd1cd698`](https://github.com/openshift/velero/commit/b8c8bd1cd6987fda063fb5324c6a6558a815c0e9) dnf install/reinstall on one line
   - [`690a2d69aed6`](https://github.com/openshift/velero/commit/690a2d69aed62856b26bd0cc9ad721c7a1d6354b) Merge pull request #611 from weshayutin/reinstall
+  - [`20be2535759a`](https://github.com/openshift/velero/commit/20be2535759ad77f9ec82b02e21f60343901b75e) OADP-9169: Fix tzdata zoneinfo by using rpm -e + dnf install instead of reinstall
+  - [`a552444dc44a`](https://github.com/openshift/velero/commit/a552444dc44a1a6c1b567cd3cc742fcb8e6e0010) Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix
 
 ## :construction: Wave 4 — Downstream Controllers (0/2)
 
@@ -96,14 +110,18 @@ Latest `openshift/velero` commit: `690a2d69aed6`
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.5) | — | [1.26.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 1/2 | — | [2026-12-11](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [golang-builder-v1.26-rhel9](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.5/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `690a2d69aed6`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `a552444dc44a`
   - [`b8c8bd1cd698`](https://github.com/openshift/velero/commit/b8c8bd1cd6987fda063fb5324c6a6558a815c0e9) dnf install/reinstall on one line
   - [`690a2d69aed6`](https://github.com/openshift/velero/commit/690a2d69aed62856b26bd0cc9ad721c7a1d6354b) Merge pull request #611 from weshayutin/reinstall
+  - [`20be2535759a`](https://github.com/openshift/velero/commit/20be2535759ad77f9ec82b02e21f60343901b75e) OADP-9169: Fix tzdata zoneinfo by using rpm -e + dnf install instead of reinstall
+  - [`a552444dc44a`](https://github.com/openshift/velero/commit/a552444dc44a1a6c1b567cd3cc742fcb8e6e0010) Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix
 
 **openshift-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `690a2d69aed6`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `a552444dc44a`
   - [`b8c8bd1cd698`](https://github.com/openshift/velero/commit/b8c8bd1cd6987fda063fb5324c6a6558a815c0e9) dnf install/reinstall on one line
   - [`690a2d69aed6`](https://github.com/openshift/velero/commit/690a2d69aed62856b26bd0cc9ad721c7a1d6354b) Merge pull request #611 from weshayutin/reinstall
+  - [`20be2535759a`](https://github.com/openshift/velero/commit/20be2535759ad77f9ec82b02e21f60343901b75e) OADP-9169: Fix tzdata zoneinfo by using rpm -e + dnf install instead of reinstall
+  - [`a552444dc44a`](https://github.com/openshift/velero/commit/a552444dc44a1a6c1b567cd3cc742fcb8e6e0010) Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix
 
 ## :construction: Wave 5 — Final Dependents (0/2)
 
@@ -113,17 +131,23 @@ Latest `openshift/velero` commit: `690a2d69aed6`
 | [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.5) | — | [1.26.0](https://github.com/migtools/oadp-cli/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 3/4 | — | [2026-12-11](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-cli/blob/oadp-1.5/konflux.Dockerfile) |
 
 **oadp-must-gather**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `690a2d69aed6`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `a552444dc44a`
   - [`b8c8bd1cd698`](https://github.com/openshift/velero/commit/b8c8bd1cd6987fda063fb5324c6a6558a815c0e9) dnf install/reinstall on one line
   - [`690a2d69aed6`](https://github.com/openshift/velero/commit/690a2d69aed62856b26bd0cc9ad721c7a1d6354b) Merge pull request #611 from weshayutin/reinstall
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `690a2d69aed6`
+  - [`20be2535759a`](https://github.com/openshift/velero/commit/20be2535759ad77f9ec82b02e21f60343901b75e) OADP-9169: Fix tzdata zoneinfo by using rpm -e + dnf install instead of reinstall
+  - [`a552444dc44a`](https://github.com/openshift/velero/commit/a552444dc44a1a6c1b567cd3cc742fcb8e6e0010) Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `a552444dc44a`
   - [`b8c8bd1cd698`](https://github.com/openshift/velero/commit/b8c8bd1cd6987fda063fb5324c6a6558a815c0e9) dnf install/reinstall on one line
   - [`690a2d69aed6`](https://github.com/openshift/velero/commit/690a2d69aed62856b26bd0cc9ad721c7a1d6354b) Merge pull request #611 from weshayutin/reinstall
+  - [`20be2535759a`](https://github.com/openshift/velero/commit/20be2535759ad77f9ec82b02e21f60343901b75e) OADP-9169: Fix tzdata zoneinfo by using rpm -e + dnf install instead of reinstall
+  - [`a552444dc44a`](https://github.com/openshift/velero/commit/a552444dc44a1a6c1b567cd3cc742fcb8e6e0010) Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix
 
 **oadp-cli**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `690a2d69aed6`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `a552444dc44a`
   - [`b8c8bd1cd698`](https://github.com/openshift/velero/commit/b8c8bd1cd6987fda063fb5324c6a6558a815c0e9) dnf install/reinstall on one line
   - [`690a2d69aed6`](https://github.com/openshift/velero/commit/690a2d69aed62856b26bd0cc9ad721c7a1d6354b) Merge pull request #611 from weshayutin/reinstall
+  - [`20be2535759a`](https://github.com/openshift/velero/commit/20be2535759ad77f9ec82b02e21f60343901b75e) OADP-9169: Fix tzdata zoneinfo by using rpm -e + dnf install instead of reinstall
+  - [`a552444dc44a`](https://github.com/openshift/velero/commit/a552444dc44a1a6c1b567cd3cc742fcb8e6e0010) Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix
 
 ---
 
