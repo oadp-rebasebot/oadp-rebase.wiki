@@ -55,11 +55,11 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 3 times, 9 opened prs, 7 merged prs
+3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 3 times, 9 opened prs, 8 merged prs
 
 :white_check_mark: Velero `v1.18.4` — all 14 repos aligned
 
-:shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-3)
+:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-2)
 
 > Latest PR: [kopia #72](https://github.com/migtools/kopia/pull/72) Wave 1 · **today**
 
@@ -71,20 +71,17 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 **Open rebase PRs:**
 
 - [kopia #72](https://github.com/migtools/kopia/pull/72) — Wave 1 (2026-12-11)
-- [filebrowser #63](https://github.com/migtools/filebrowser/pull/63) — Wave 1 (2026-12-11)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 3 times, 9 opened prs, 7 merged prs
+3/18 repos ready (16%) | 15 error(s) | :mailbox_with_mail: bot triggered 3 times, 9 opened prs, 8 merged prs
 :white_check_mark: Velero v1.18.4 — all 14 repos aligned
-:shield: 3 open CVE fix PR(s)
+:shield: 2 open CVE fix PR(s)
   • migtools/kopia #72 — Fix CVE-2026-116591
     https://github.com/migtools/kopia/pull/72
-  • migtools/filebrowser #63 — Fix CVE-2026-116591
-    https://github.com/migtools/filebrowser/pull/63
   • migtools/oadp-vmdp #51 — Fix CVE-2026-116591
     https://github.com/migtools/oadp-vmdp/pull/51
 
@@ -97,8 +94,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 :memo: Open rebase PRs:
   • kopia #72 — Wave 1 (2026-12-11)
     https://github.com/migtools/kopia/pull/72
-  • filebrowser #63 — Wave 1 (2026-12-11)
-    https://github.com/migtools/filebrowser/pull/63
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
