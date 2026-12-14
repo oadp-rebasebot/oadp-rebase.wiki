@@ -88,14 +88,15 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-9/13 repos ready (69%) | 4 error(s) | :mailbox_with_mail: bot triggered 4 times, 19 opened prs, 12 merged prs
+8/13 repos ready (61%) | 5 error(s) | :mailbox_with_mail: bot triggered 4 times, 19 opened prs, 13 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
-:shield: 5 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-5)
+:shield: 4 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-4)
 
 > Latest PR: [velero #617](https://github.com/openshift/velero/pull/617) Wave 2 · **today**
 
+- :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.5#construction-wave-5--final-dependents-02)
 
@@ -111,13 +112,11 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.5*
-9/13 repos ready (69%) | 4 error(s) | :mailbox_with_mail: bot triggered 4 times, 19 opened prs, 12 merged prs
+8/13 repos ready (61%) | 5 error(s) | :mailbox_with_mail: bot triggered 4 times, 19 opened prs, 13 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
-:shield: 5 open CVE fix PR(s)
+:shield: 4 open CVE fix PR(s)
   • migtools/kopia #73 — Fix CVE-2026-116591
     https://github.com/migtools/kopia/pull/73
-  • openshift/restic #85 — Fix CVE-2026-116591
-    https://github.com/openshift/restic/pull/85
   • openshift/velero #617 — Fix CVE-2026-116591
     https://github.com/openshift/velero/pull/617
   • migtools/oadp-non-admin #402 — Fix CVE-2026-116591
@@ -126,6 +125,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/openshift/openshift-velero-plugin/pull/516
 
 :construction: Waves needing attention:
+  • Wave 2 — Velero Integration (0/1)
   • Wave 4 — Downstream Controllers (0/2)
   • Wave 5 — Final Dependents (0/2)
 
