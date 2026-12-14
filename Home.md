@@ -92,7 +92,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
-:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
+:white_check_mark: No open CVE fix PRs
 
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.5#construction-wave-5--final-dependents-02)
@@ -104,9 +104,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 *OADP Rebase Status: oadp-1.5*
 9/13 repos ready (69%) | 4 error(s) | :mailbox_with_mail: bot triggered 3 times, 12 opened prs, 12 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
-:shield: 1 open CVE fix PR(s)
-  • openshift/velero-plugin-for-legacy-aws #140 — Fix CVE-2026-116591
-    https://github.com/openshift/velero-plugin-for-legacy-aws/pull/140
+:white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 4 — Downstream Controllers (0/2)
