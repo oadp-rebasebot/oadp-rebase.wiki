@@ -92,9 +92,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
-:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
+:white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-non-admin #402](https://github.com/migtools/oadp-non-admin/pull/402) Wave 4 · **today**
+> Latest PR: [openshift-velero-plugin #515](https://github.com/openshift/openshift-velero-plugin/pull/515) Wave 4 · **today**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
@@ -103,7 +103,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 **Open rebase PRs:**
 
-- [oadp-non-admin #402](https://github.com/migtools/oadp-non-admin/pull/402) — Wave 4 (2026-12-14)
 - [openshift-velero-plugin #515](https://github.com/openshift/openshift-velero-plugin/pull/515) — Wave 4 (2026-12-14)
 
 <details>
@@ -113,9 +112,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 *OADP Rebase Status: oadp-1.5*
 1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 4 times, 19 opened prs, 17 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
-:shield: 1 open CVE fix PR(s)
-  • migtools/oadp-non-admin #402 — Fix CVE-2026-116591
-    https://github.com/migtools/oadp-non-admin/pull/402
+:white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 2 — Velero Integration (0/1)
@@ -124,8 +121,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 5 — Final Dependents (0/2)
 
 :memo: Open rebase PRs:
-  • oadp-non-admin #402 — Wave 4 (2026-12-14)
-    https://github.com/migtools/oadp-non-admin/pull/402
   • openshift-velero-plugin #515 — Wave 4 (2026-12-14)
     https://github.com/openshift/openshift-velero-plugin/pull/515
 
