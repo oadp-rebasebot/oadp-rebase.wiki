@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-12-14 16:35 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-14 17:13 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **8/19 repos ready (42%)** | 15 errors | 1 warnings
 
@@ -25,9 +25,9 @@ _Generated 2026-12-14 16:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 **filebrowser**
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
-- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
-- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
+- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
+- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
 - :x: upstream https://github.com/filebrowser/filebrowser:master has commits not in migtools/filebrowser:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
@@ -59,10 +59,10 @@ _Generated 2026-12-14 16:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :x: upstream https://github.com/kubevirt/kubevirt-velero-plugin:main has commits not in migtools/kubevirt-velero-plugin:main
 
 **velero-plugin-for-aws**
-- :chart_with_downwards_trend: `github.com/aws/smithy-go`: `v1.27.1` → `v1.28.9`
-- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/config`: `v1.32.17` → `v1.33.21`
-- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/service/s3`: `v1.101.0` → `v1.116.0`
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2`: `v1.41.12` → `v1.48.0`
+- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/config`: `v1.32.17` → `v1.33.21`
+- :chart_with_downwards_trend: `github.com/aws/smithy-go`: `v1.27.1` → `v1.28.9`
+- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/service/s3`: `v1.101.0` → `v1.116.0`
 - :x: upstream https://github.com/velero-io/velero-plugin-for-aws:main has commits not in openshift/velero-plugin-for-aws:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
@@ -2866,7 +2866,7 @@ _Generated 2026-12-14 16:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`9484815ab194`](https://github.com/migtools/kopia/commit/9484815ab194b4a62dc24d0ab643e523c6c250b6) Merge pull request #49 from redhat-chai-bot/add-PrasadJoshi12-owners-kopia
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-dev): `4f588ce7dc71` → `c67db976ce18`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-dev): `4f588ce7dc71` → `a54457c9e98a`
   - [`8e049646f0ea`](https://github.com/migtools/kubevirt-datamover-controller/commit/8e049646f0ea57e6158f44e1c5b2682a0aa968cc) fix: clarify error message when restoring an existing VM
   - [`f708d7970c33`](https://github.com/migtools/kubevirt-datamover-controller/commit/f708d7970c33247889ef2a1bc7f771fe6915eb60) Merge pull request #233 from sseago/error-on-pvc-exists
   - [`d423d8aa2710`](https://github.com/migtools/kubevirt-datamover-controller/commit/d423d8aa271066ee293b89692b3636379a4b3c06) fix: default max concurrent data movers to 3
@@ -2883,9 +2883,22 @@ _Generated 2026-12-14 16:35 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`4e755aa80f48`](https://github.com/migtools/kubevirt-datamover-controller/commit/4e755aa80f48205d29db1ac208bf189b1d8e5ddc) style: avoid shadowing the types import in a test helper
   - [`da3980df9829`](https://github.com/migtools/kubevirt-datamover-controller/commit/da3980df982950bdea982b6c07c518c14696372c) Merge pull request #255 from kaovilai/fix-vmb-backup-type-included-volumes
   - [`bf2bddb06943`](https://github.com/migtools/kubevirt-datamover-controller/commit/bf2bddb06943ec7491c474cb5ba5d308bc0b1d55) Merge pull request #251 from redhat-chai-bot/migrate-golang-builder-to-registry-redhat-io
+  - [`074fce793ddf`](https://github.com/migtools/kubevirt-datamover-controller/commit/074fce793ddf7a371f16465a6b84f2cc74426038) DataUpload/DataDownload progress updates for kubevirt-dm (squashing)
+  - [`3186179340a0`](https://github.com/migtools/kubevirt-datamover-controller/commit/3186179340a02b01e494c88d945a5750641ac3cc) fix: log PVC lookup errors and return 0 for raw backup size on failure
+  - [`063aa05d1f73`](https://github.com/migtools/kubevirt-datamover-controller/commit/063aa05d1f73eed66d3a45d591634e30cb45a338) fix: implement io.Seeker in ProgressReader for large uploads
+  - [`110a258fcfbd`](https://github.com/migtools/kubevirt-datamover-controller/commit/110a258fcfbd0feb6a8abe2e2fed5dfe0efc2c43) added TestHandleInProgress_PodSucceeded_CleansUpVMBButPreservesVMBT
+  - [`84a10124010a`](https://github.com/migtools/kubevirt-datamover-controller/commit/84a10124010a719d805e454a2bb4c31290fe4db1) fix: remove rebound PVC existence check to avoid cache lag failures
+  - [`bc4f7304244b`](https://github.com/migtools/kubevirt-datamover-controller/commit/bc4f7304244b9029a81f892a733af1319d8387bf) refactor: extract shared kubeclient and make downloader progress non-fatal
+  - [`f9f38bfdc777`](https://github.com/migtools/kubevirt-datamover-controller/commit/f9f38bfdc7772bb21fa5704add0ed18d5d77eba4) docs: clarify progress reporting for full vs incremental backups
+  - [`8468d0610242`](https://github.com/migtools/kubevirt-datamover-controller/commit/8468d061024250f0b80fe6eee5a7f58ab5ef9b50) fix: extract progress annotation keys to constants and log parse errors
+  - [`45a8c9b80f2c`](https://github.com/migtools/kubevirt-datamover-controller/commit/45a8c9b80f2c8f7bfa8f44b9d5914ae46efea425) refactor: use constants and log parse errors for progress annotations
+  - [`1fe1575b0d9e`](https://github.com/migtools/kubevirt-datamover-controller/commit/1fe1575b0d9ec7c14f61396a2e6c5f47bec124d3) test: add TestUploadQcow2Files_TotalBytes to run_test.go
+  - [`c84bcb5bc0d9`](https://github.com/migtools/kubevirt-datamover-controller/commit/c84bcb5bc0d924cc2f234155a8eb987741730707) fix tests
+  - [`4e0da23bca28`](https://github.com/migtools/kubevirt-datamover-controller/commit/4e0da23bca284b7b1f1985d5f96c1776d46b0769) fix line length linter error
   - [`d8f4b8d34ddf`](https://github.com/migtools/kubevirt-datamover-controller/commit/d8f4b8d34ddf8a53b3b3f4933ecd83bb4c6e32ac) OADP-9072 enforce cluster TLS security profile from operator-supplied flags for datamover
   - [`3afe1a297c16`](https://github.com/migtools/kubevirt-datamover-controller/commit/3afe1a297c169b27f04b9f60a3959bb9c2f8a0cf) OADP-9072 New changes after second round of review
   - [`c67db976ce18`](https://github.com/migtools/kubevirt-datamover-controller/commit/c67db976ce185c5a1257b606d927342954f00bbc) Merge pull request #265 from SharoonAustin06/OADP-9072-kubevirt-tls-changes
+  - [`a54457c9e98a`](https://github.com/migtools/kubevirt-datamover-controller/commit/a54457c9e98a86b8e3db4fe8f038c7cc90f7dbbd) Merge pull request #252 from sseago/bytes-done
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `2091b09b93bb` → `ae5f22326f18`
   - [`2d152b9b847c`](https://github.com/openshift/velero/commit/2d152b9b847c0c8550338af7bf936430b5007bdf) Warn when the volume data backed up by snapshot is not restored
   - [`67e2cf42ea30`](https://github.com/openshift/velero/commit/67e2cf42ea304f353580d03060307e72573c48af) Return on the in-place restore pre-flight failure of an existing pod
