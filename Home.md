@@ -88,13 +88,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 4 times, 19 opened prs, 15 merged prs
+1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 4 times, 19 opened prs, 17 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
-:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-2)
+:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
 
-> Latest PR: [kopia #73](https://github.com/migtools/kopia/pull/73) Wave 1 · **today**
+> Latest PR: [oadp-non-admin #402](https://github.com/migtools/oadp-non-admin/pull/402) Wave 4 · **today**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
@@ -103,7 +103,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 **Open rebase PRs:**
 
-- [kopia #73](https://github.com/migtools/kopia/pull/73) — Wave 1 (2026-12-14)
 - [oadp-non-admin #402](https://github.com/migtools/oadp-non-admin/pull/402) — Wave 4 (2026-12-14)
 - [openshift-velero-plugin #515](https://github.com/openshift/openshift-velero-plugin/pull/515) — Wave 4 (2026-12-14)
 
@@ -112,11 +111,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.5*
-1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 4 times, 19 opened prs, 15 merged prs
+1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 4 times, 19 opened prs, 17 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
-:shield: 2 open CVE fix PR(s)
-  • migtools/kopia #73 — Fix CVE-2026-116591
-    https://github.com/migtools/kopia/pull/73
+:shield: 1 open CVE fix PR(s)
   • migtools/oadp-non-admin #402 — Fix CVE-2026-116591
     https://github.com/migtools/oadp-non-admin/pull/402
 
@@ -127,8 +124,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 5 — Final Dependents (0/2)
 
 :memo: Open rebase PRs:
-  • kopia #73 — Wave 1 (2026-12-14)
-    https://github.com/migtools/kopia/pull/73
   • oadp-non-admin #402 — Wave 4 (2026-12-14)
     https://github.com/migtools/oadp-non-admin/pull/402
   • openshift-velero-plugin #515 — Wave 4 (2026-12-14)
