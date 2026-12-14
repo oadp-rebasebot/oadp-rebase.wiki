@@ -88,29 +88,22 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-2/13 repos ready (15%) | 11 error(s) | :mailbox_with_mail: bot triggered 5 times, 22 opened prs, 20 merged prs
+3/13 repos ready (23%) | 10 error(s) | :mailbox_with_mail: bot triggered 5 times, 22 opened prs, 21 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-must-gather #184](https://github.com/openshift/oadp-must-gather/pull/184) Wave 5 · **today**
-
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
-- :construction: [Wave 5 — Final Dependents (1/2)](Rebase-Status-oadp-1.5#construction-wave-5--final-dependents-12)
-
-**Open rebase PRs:**
-
-- [oadp-must-gather #184](https://github.com/openshift/oadp-must-gather/pull/184) — Wave 5 (2026-12-14)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.5*
-2/13 repos ready (15%) | 11 error(s) | :mailbox_with_mail: bot triggered 5 times, 22 opened prs, 20 merged prs
+3/13 repos ready (23%) | 10 error(s) | :mailbox_with_mail: bot triggered 5 times, 22 opened prs, 21 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -118,11 +111,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 2 — Velero Integration (0/1)
   • Wave 3 — Plugins and Operator (0/7)
   • Wave 4 — Downstream Controllers (0/2)
-  • Wave 5 — Final Dependents (1/2)
-
-:memo: Open rebase PRs:
-  • oadp-must-gather #184 — Wave 5 (2026-12-14)
-    https://github.com/openshift/oadp-must-gather/pull/184
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5
 ```
