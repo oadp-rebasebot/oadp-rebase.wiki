@@ -88,11 +88,11 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-9/13 repos ready (69%) | 4 error(s) | :mailbox_with_mail: bot triggered 3 times, 12 opened prs, 9 merged prs
+9/13 repos ready (69%) | 4 error(s) | :mailbox_with_mail: bot triggered 3 times, 12 opened prs, 10 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
-:shield: 4 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-4)
+:shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-3)
 
 > Latest PR: [oadp-operator #2568](https://github.com/openshift/oadp-operator/pull/2568) Wave 3 · **today**
 
@@ -101,7 +101,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 **Open rebase PRs:**
 
-- [kubevirt-velero-plugin #116](https://github.com/migtools/kubevirt-velero-plugin/pull/116) — Wave 3 (2026-12-14)
 - [oadp-operator #2568](https://github.com/openshift/oadp-operator/pull/2568) — Wave 3 (2026-12-14)
 - [velero-plugin-for-aws #197](https://github.com/openshift/velero-plugin-for-aws/pull/197) — Wave 3 (2026-12-14)
 
@@ -110,11 +109,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.5*
-9/13 repos ready (69%) | 4 error(s) | :mailbox_with_mail: bot triggered 3 times, 12 opened prs, 9 merged prs
+9/13 repos ready (69%) | 4 error(s) | :mailbox_with_mail: bot triggered 3 times, 12 opened prs, 10 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
-:shield: 4 open CVE fix PR(s)
-  • migtools/kubevirt-velero-plugin #116 — Fix CVE-2026-116591
-    https://github.com/migtools/kubevirt-velero-plugin/pull/116
+:shield: 3 open CVE fix PR(s)
   • openshift/oadp-operator #2568 — Fix CVE-2026-116591
     https://github.com/openshift/oadp-operator/pull/2568
   • openshift/velero-plugin-for-aws #197 — Fix CVE-2026-116591
@@ -127,8 +124,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 5 — Final Dependents (0/2)
 
 :memo: Open rebase PRs:
-  • kubevirt-velero-plugin #116 — Wave 3 (2026-12-14)
-    https://github.com/migtools/kubevirt-velero-plugin/pull/116
   • oadp-operator #2568 — Wave 3 (2026-12-14)
     https://github.com/openshift/oadp-operator/pull/2568
   • velero-plugin-for-aws #197 — Wave 3 (2026-12-14)
