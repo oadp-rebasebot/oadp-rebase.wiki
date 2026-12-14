@@ -1,5 +1,22 @@
 # Auto Rebase Log
 
+## 2026-12-14T14:22:31Z
+
+**Run:** [#186](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/49307378984)
+**Triggered by:** Joeavaikath (workflow_dispatch)
+**Branches:** `oadp-dev`
+**Dry run:** false
+**Overall result:** failure
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `oadp-non-admin-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=75) | — |
+| `openshift-velero-plugin-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=75) | — |
+| `kubevirt-datamover-controller-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=75) | — |
+| `oadp-vm-file-restore-oadp-dev` | oadp-dev | deps-changed | ❌ Failed (rc=75) | — |
+
+---
+
 ## 2026-12-14T10:16:55Z
 
 **Run:** [#185](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/49261088822)
