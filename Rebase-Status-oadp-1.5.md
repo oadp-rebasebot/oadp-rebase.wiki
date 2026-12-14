@@ -1,8 +1,8 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-12-14 14:17 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-14 14:23 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
-**1/13 repos ready (7%)** | 12 errors
+**1/13 repos ready (7%)** | 12 errors | 2 warnings
 
 ### :white_check_mark: Velero Tag Alignment
 
@@ -69,6 +69,7 @@ Latest `openshift/velero` commit: `3ebc7cc1787a`
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `a552444dc44a` → `3ebc7cc1787a`
   - [`a0252a4f08c6`](https://github.com/openshift/velero/commit/a0252a4f08c6d5bbfc1de5493e6902fb4d688253) Fix 1 CVEs
   - [`3ebc7cc1787a`](https://github.com/openshift/velero/commit/3ebc7cc1787a77d86564749d4e711223496aa2fc) Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1
+- :warning: API error: GitHub API /repos/migtools/kubevirt-velero-plugin/pulls?state=open&base=oadp-1.5&per_page=100 returned 503
 
 **hypershift-oadp-plugin**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `a552444dc44a` → `3ebc7cc1787a`
@@ -94,6 +95,7 @@ Latest `openshift/velero` commit: `3ebc7cc1787a`
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `a552444dc44a` → `3ebc7cc1787a`
   - [`a0252a4f08c6`](https://github.com/openshift/velero/commit/a0252a4f08c6d5bbfc1de5493e6902fb4d688253) Fix 1 CVEs
   - [`3ebc7cc1787a`](https://github.com/openshift/velero/commit/3ebc7cc1787a77d86564749d4e711223496aa2fc) Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1
+- :warning: API error: GitHub API /repos/openshift/velero-plugin-for-microsoft-azure/pulls?state=open&base=oadp-1.5&per_page=100 returned 503
 
 **velero-plugin-for-gcp**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `a552444dc44a` → `3ebc7cc1787a`
@@ -152,9 +154,6 @@ Latest `openshift/velero` commit: `3ebc7cc1787a`
   - [`a552444dc44a`](https://github.com/openshift/velero/commit/a552444dc44a1a6c1b567cd3cc742fcb8e6e0010) Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix
   - [`a0252a4f08c6`](https://github.com/openshift/velero/commit/a0252a4f08c6d5bbfc1de5493e6902fb4d688253) Fix 1 CVEs
   - [`3ebc7cc1787a`](https://github.com/openshift/velero/commit/3ebc7cc1787a77d86564749d4e711223496aa2fc) Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `d5ed1a45a415` → `90aa5a4dd84f`
-  - [`90179ae5a583`](https://github.com/migtools/kopia/commit/90179ae5a583c630bd2e7393bb4206daaa3dbfdc) Fix 1 CVEs
-  - [`90aa5a4dd84f`](https://github.com/migtools/kopia/commit/90aa5a4dd84f8af4d9c6bc1849f412a7569eb153) Merge pull request #73 from oadp-rebasebot/cve-fix/kopia/oadp-1.5/20261214-1
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `552ff5870b31` → `3ebc7cc1787a`
   - [`b8c8bd1cd698`](https://github.com/openshift/velero/commit/b8c8bd1cd6987fda063fb5324c6a6558a815c0e9) dnf install/reinstall on one line
   - [`690a2d69aed6`](https://github.com/openshift/velero/commit/690a2d69aed62856b26bd0cc9ad721c7a1d6354b) Merge pull request #611 from weshayutin/reinstall
@@ -165,6 +164,9 @@ Latest `openshift/velero` commit: `3ebc7cc1787a`
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.5): `be96c6f6e608` → `c0a42975b9c7`
   - [`3aea605b74c4`](https://github.com/openshift/restic/commit/3aea605b74c4484a2a1eeef362c68a462a372a63) Fix 1 CVEs
   - [`c0a42975b9c7`](https://github.com/openshift/restic/commit/c0a42975b9c787d587faea7e11f495dcb9628c62) Merge pull request #85 from oadp-rebasebot/cve-fix/restic/oadp-1.5/20261214-1
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `d5ed1a45a415` → `90aa5a4dd84f`
+  - [`90179ae5a583`](https://github.com/migtools/kopia/commit/90179ae5a583c630bd2e7393bb4206daaa3dbfdc) Fix 1 CVEs
+  - [`90aa5a4dd84f`](https://github.com/migtools/kopia/commit/90aa5a4dd84f8af4d9c6bc1849f412a7569eb153) Merge pull request #73 from oadp-rebasebot/cve-fix/kopia/oadp-1.5/20261214-1
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.5): `2784bd930c4e` → `90fa42705021`
