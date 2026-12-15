@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-10/19 repos ready (52%) | 12 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 13 times, 17 opened prs, 21 merged prs
+9/19 repos ready (47%) | 13 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 13 times, 17 opened prs, 21 merged prs
 
 :shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-3)
 
@@ -12,7 +12,7 @@
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
-- :construction: [Wave 3 — Plugins and Operator (4/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-47)
+- :construction: [Wave 3 — Plugins and Operator (3/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-37)
 - :construction: [Wave 4 — Downstream Controllers (2/4)](Rebase-Status-oadp-dev#construction-wave-4--downstream-controllers-24)
 - :construction: [Wave 5 — Final Dependents (1/3)](Rebase-Status-oadp-dev#construction-wave-5--final-dependents-13)
 
@@ -26,7 +26,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-10/19 repos ready (52%) | 12 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 13 times, 17 opened prs, 21 merged prs
+9/19 repos ready (47%) | 13 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 13 times, 17 opened prs, 21 merged prs
 :shield: 3 open CVE fix PR(s)
   • openshift/oadp-operator #2539 — fix(CVE-2026-116591): upgrade github.com/klauspost/compress v1.18.6 -> v1.20.2
     https://github.com/openshift/oadp-operator/pull/2539
@@ -38,7 +38,7 @@
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (3/4)
   • Wave 2 — Velero Integration (0/1)
-  • Wave 3 — Plugins and Operator (4/7)
+  • Wave 3 — Plugins and Operator (3/7)
   • Wave 4 — Downstream Controllers (2/4)
   • Wave 5 — Final Dependents (1/3)
 
@@ -129,31 +129,43 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-1/11 repos ready (9%) | 10 error(s) | :mailbox_with_mail: bot triggered 3 times, 2 opened prs, 2 merged prs
+1/11 repos ready (9%) | 10 error(s) | :mailbox_with_mail: bot triggered 4 times, 4 opened prs, 2 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
-:white_check_mark: No open CVE fix PRs
+:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-1)
+
+> Latest PR: [velero #620](https://github.com/openshift/velero/pull/620) Wave 2 · **today**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.4#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-06)
 - :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-01)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-02)
 
+**Open rebase PRs:**
+
+- [velero #620](https://github.com/openshift/velero/pull/620) — Wave 2 (2026-12-15)
+
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.4*
-1/11 repos ready (9%) | 10 error(s) | :mailbox_with_mail: bot triggered 3 times, 2 opened prs, 2 merged prs
+1/11 repos ready (9%) | 10 error(s) | :mailbox_with_mail: bot triggered 4 times, 4 opened prs, 2 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
-:white_check_mark: No open CVE fix PRs
+:shield: 1 open CVE fix PR(s)
+  • openshift/velero #620 — Fix CVE-2026-116587, CVE-2026-116591, CVE-2026-78661
+    https://github.com/openshift/velero/pull/620
 
 :construction: Waves needing attention:
   • Wave 2 — Velero Integration (0/1)
   • Wave 3 — Plugins and Operator (0/6)
   • Wave 4 — Downstream Controllers (0/1)
   • Wave 5 — Final Dependents (0/2)
+
+:memo: Open rebase PRs:
+  • velero #620 — Wave 2 (2026-12-15)
+    https://github.com/openshift/velero/pull/620
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
