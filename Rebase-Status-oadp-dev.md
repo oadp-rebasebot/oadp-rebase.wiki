@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-12-15 17:57 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-15 18:18 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **10/19 repos ready (52%)** | 12 errors | 1 warnings
 
@@ -25,10 +25,10 @@ _Generated 2026-12-15 17:57 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 **filebrowser**
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
-- :x: upstream https://github.com/filebrowser/filebrowser:master has commits not in migtools/filebrowser:oadp-dev
+- :x: upstream https://github.com/filebrowser/filebrowser:master has 49 commit(s) not in migtools/filebrowser:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
 ## :construction: Wave 2 — Velero Integration (0/1)
@@ -39,7 +39,7 @@ _Generated 2026-12-15 17:57 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 **velero**
 - :chart_with_downwards_trend: `github.com/gobwas/glob`: `v0.2.3` → `v1.1.0`
-- :x: upstream https://github.com/velero-io/velero:main has commits not in openshift/velero:oadp-dev
+- :x: upstream https://github.com/velero-io/velero:main has 30 commit(s) not in openshift/velero:oadp-dev
 - :x: 1 direct deps downgraded vs upstream
 
 ## :construction: Wave 3 — Plugins and Operator (3/7)
@@ -56,21 +56,21 @@ _Generated 2026-12-15 17:57 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [main](https://github.com/velero-io/velero-plugin-for-gcp/tree/main) | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-gcp/tree/rebase-bot-oadp-dev) | diverged | [1.27](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-gcp) | 1/1 | ✅ | [2026-12-15](https://quay.io/repository/konveyor/velero-plugin-for-gcp?tab=tags) | [golang-builder-v1.26-rhel9](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-dev/konflux.Dockerfile) |
 
 **kubevirt-velero-plugin**
-- :x: upstream https://github.com/kubevirt/kubevirt-velero-plugin:main has commits not in migtools/kubevirt-velero-plugin:main
+- :x: upstream https://github.com/kubevirt/kubevirt-velero-plugin:main has 14 commit(s) not in migtools/kubevirt-velero-plugin:main
 
 **velero-plugin-for-aws**
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/service/s3`: `v1.101.0` → `v1.116.0`
+- :chart_with_downwards_trend: `github.com/aws/smithy-go`: `v1.27.1` → `v1.28.9`
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/config`: `v1.32.17` → `v1.33.21`
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2`: `v1.41.12` → `v1.48.0`
-- :chart_with_downwards_trend: `github.com/aws/smithy-go`: `v1.27.1` → `v1.28.9`
-- :x: upstream https://github.com/velero-io/velero-plugin-for-aws:main has commits not in openshift/velero-plugin-for-aws:oadp-dev
+- :x: upstream https://github.com/velero-io/velero-plugin-for-aws:main has 4 commit(s) not in openshift/velero-plugin-for-aws:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
 **velero-plugin-for-microsoft-azure**
-- :x: upstream https://github.com/velero-io/velero-plugin-for-microsoft-azure:main has commits not in openshift/velero-plugin-for-microsoft-azure:oadp-dev
+- :x: upstream https://github.com/velero-io/velero-plugin-for-microsoft-azure:main has 2 commit(s) not in openshift/velero-plugin-for-microsoft-azure:oadp-dev
 
 **velero-plugin-for-gcp**
-- :x: upstream https://github.com/velero-io/velero-plugin-for-gcp:main has commits not in openshift/velero-plugin-for-gcp:oadp-dev
+- :x: upstream https://github.com/velero-io/velero-plugin-for-gcp:main has 2 commit(s) not in openshift/velero-plugin-for-gcp:oadp-dev
 
 ## :construction: Wave 4 — Downstream Controllers (3/4)
 
