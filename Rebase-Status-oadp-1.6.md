@@ -1,14 +1,14 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-12-16 11:12 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-16 12:01 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
-**3/18 repos ready (16%)** | 15 errors
+**4/18 repos ready (22%)** | 14 errors
 
 ### :white_check_mark: Velero Tag Alignment
 
 All 14 repos pinned at or after `v1.18.4` (`4ee1e79a7aed`)
 
-Latest `openshift/velero` commit: `e4866c4b7981`
+Latest `openshift/velero` commit: `ae4c1d24fc99`
 
 | Repo | Pinned Commit | Tag | Latest |
 | --- | --- | :---: | :---: |
@@ -40,29 +40,11 @@ Latest `openshift/velero` commit: `e4866c4b7981`
 | [filebrowser](https://github.com/migtools/filebrowser/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v2.63.23](https://github.com/filebrowser/filebrowser/tree/v2.63.23) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-filebrowser-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-filebrowser-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/filebrowser/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/migtools/filebrowser/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/filebrowser) | ✅ | ✅ | [2026-12-16](https://quay.io/repository/konveyor/oadp-vmfr-access-filebrowser?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/filebrowser/blob/oadp-1.6/konflux.Dockerfile) |
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-1.6](https://github.com/migtools/kopia/tree/oadp-1.6) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/migtools/oadp-vmdp/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | ✅ | [2026-12-16](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/oadp-vmdp/blob/oadp-1.6/konflux.Dockerfile) |
 
-## :construction: Wave 2 — Velero Integration (0/1)
+## :white_check_mark: Wave 2 — Velero Integration (1/1)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Upstream | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.18.4](https://github.com/velero-io/velero/tree/v1.18.4) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6) | [#622](https://github.com/openshift/velero/pull/622) | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/openshift/velero/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 0/2 | ✅ | [2026-12-16](https://quay.io/repository/konveyor/velero?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.6/konflux.Dockerfile) |
-
-**velero**
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `47fc4a34751a` → `edc0f1c343b1`
-  - [`c698479f7fda`](https://github.com/migtools/kopia/commit/c698479f7fdaedcd0f884769bf1193e83bf1591d) ci: disable quay binaries push workflow
-  - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6
-  - [`870faaef8bc0`](https://github.com/migtools/kopia/commit/870faaef8bc059aeca12886e30c7b344a0a9b79e) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
-  - [`9582f78fbeb0`](https://github.com/migtools/kopia/commit/9582f78fbeb0635925bad9b049a2c38e374cfc74) Merge pull request #69 from oadp-rebasebot/rebase-bot-oadp-1.6
-  - [`0b8155cc4594`](https://github.com/migtools/kopia/commit/0b8155cc459453bebdc7c23783657c82204ee2f5) Fix 3 CVEs
-  - [`3e62d15b4ad9`](https://github.com/migtools/kopia/commit/3e62d15b4ad99ff69dc013100344bb19a3e611be) Merge pull request #71 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261210-1
-  - [`214a888b4d62`](https://github.com/migtools/kopia/commit/214a888b4d62d9e3f3235fe93532eb63fadaa334) Fix 1 CVEs
-  - [`edc0f1c343b1`](https://github.com/migtools/kopia/commit/edc0f1c343b1238c4ac30c0df150d93195207780) Merge pull request #72 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261211-1
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `616512f2dee8` → `ad8af5afc382`
-  - [`31e761b3436d`](https://github.com/openshift/restic/commit/31e761b3436d1627e607df3d46dace9e9bd15382) ci: disable upstream tests workflow
-  - [`e808d4d5a3b2`](https://github.com/openshift/restic/commit/e808d4d5a3b2033a4163cf7b9b97717fc61c0c2a) Merge pull request #76 from kaovilai/ci/disable-tests-workflow-oadp-1.6
-  - [`d8ed74e5fbb5`](https://github.com/openshift/restic/commit/d8ed74e5fbb5320a4e4c6a351e03677269d87e4c) Fix 3 CVEs
-  - [`30ea6052087d`](https://github.com/openshift/restic/commit/30ea6052087d2915cc61d6a8622941f063d3768e) Merge pull request #83 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261210-1
-  - [`9a6cff94549f`](https://github.com/openshift/restic/commit/9a6cff94549f17ed031b143b427c82a851df511a) Fix 1 CVEs
-  - [`ad8af5afc382`](https://github.com/openshift/restic/commit/ad8af5afc382decd513825d613fdbf871a30a5fb) Merge pull request #84 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261211-1
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.18.4](https://github.com/velero-io/velero/tree/v1.18.4) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/openshift/velero/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 2/2 | ✅ | [2026-12-16](https://quay.io/repository/konveyor/velero?tab=tags) | [rhel_9_golang_1.26](https://github.com/openshift/velero/blob/oadp-1.6/konflux.Dockerfile) |
 
 ## :construction: Wave 3 — Plugins and Operator (0/7)
 
@@ -77,31 +59,43 @@ Latest `openshift/velero` commit: `e4866c4b7981`
 | [velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.4](https://github.com/velero-io/velero-plugin-for-gcp/tree/v1.14.4) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-gcp/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-gcp) | 0/1 | ✅ | [2026-12-16](https://quay.io/repository/konveyor/velero-plugin-for-gcp?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.6/konflux.Dockerfile) |
 
 **kubevirt-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **hypershift-oadp-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **oadp-operator**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `47fc4a34751a` → `edc0f1c343b1`
   - [`c698479f7fda`](https://github.com/migtools/kopia/commit/c698479f7fdaedcd0f884769bf1193e83bf1591d) ci: disable quay binaries push workflow
   - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6
@@ -113,40 +107,56 @@ Latest `openshift/velero` commit: `e4866c4b7981`
   - [`edc0f1c343b1`](https://github.com/migtools/kopia/commit/edc0f1c343b1238c4ac30c0df150d93195207780) Merge pull request #72 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261211-1
 
 **velero-plugin-for-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **velero-plugin-for-legacy-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **velero-plugin-for-microsoft-azure**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **velero-plugin-for-gcp**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 ## :construction: Wave 4 — Downstream Controllers (0/4)
 
@@ -176,13 +186,17 @@ Latest `openshift/velero` commit: `e4866c4b7981`
   - [`6e285898ccac`](https://github.com/openshift/oadp-operator/commit/6e285898ccac281c1b211e960d59c626fb2f1add) Merge pull request #2545 from kaovilai/cherry-pick-2515-to-oadp-1.6
   - [`db91a206c4e3`](https://github.com/openshift/oadp-operator/commit/db91a206c4e372aa787eb78b3fdf25ec62a6ab47) Bump CSV metadata to v1.6.3
   - [`cee15b85b0cf`](https://github.com/openshift/oadp-operator/commit/cee15b85b0cff251c2688c953a0e6e87c7d51dcf) Merge pull request #2561 from redhat-chai-bot/oadp-operator-bump-csv-1.6.3
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **openshift-velero-plugin**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `cee15b85b0cf`
@@ -203,31 +217,43 @@ Latest `openshift/velero` commit: `e4866c4b7981`
   - [`6e285898ccac`](https://github.com/openshift/oadp-operator/commit/6e285898ccac281c1b211e960d59c626fb2f1add) Merge pull request #2545 from kaovilai/cherry-pick-2515-to-oadp-1.6
   - [`db91a206c4e3`](https://github.com/openshift/oadp-operator/commit/db91a206c4e372aa787eb78b3fdf25ec62a6ab47) Bump CSV metadata to v1.6.3
   - [`cee15b85b0cf`](https://github.com/openshift/oadp-operator/commit/cee15b85b0cff251c2688c953a0e6e87c7d51dcf) Merge pull request #2561 from redhat-chai-bot/oadp-operator-bump-csv-1.6.3
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **kubevirt-datamover-controller**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **oadp-vm-file-restore**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 <a id="images-oadp-vm-file-restore"></a>
 - :white_check_mark: [oadp-vm-file-restore](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags): `:oadp-1.6` (2026-12-16)
@@ -261,20 +287,28 @@ Latest `openshift/velero` commit: `e4866c4b7981`
   - [`6e285898ccac`](https://github.com/openshift/oadp-operator/commit/6e285898ccac281c1b211e960d59c626fb2f1add) Merge pull request #2545 from kaovilai/cherry-pick-2515-to-oadp-1.6
   - [`db91a206c4e3`](https://github.com/openshift/oadp-operator/commit/db91a206c4e372aa787eb78b3fdf25ec62a6ab47) Bump CSV metadata to v1.6.3
   - [`cee15b85b0cf`](https://github.com/openshift/oadp-operator/commit/cee15b85b0cff251c2688c953a0e6e87c7d51dcf) Merge pull request #2561 from redhat-chai-bot/oadp-operator-bump-csv-1.6.3
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `616512f2dee8` → `ad8af5afc382`
   - [`31e761b3436d`](https://github.com/openshift/restic/commit/31e761b3436d1627e607df3d46dace9e9bd15382) ci: disable upstream tests workflow
   - [`e808d4d5a3b2`](https://github.com/openshift/restic/commit/e808d4d5a3b2033a4163cf7b9b97717fc61c0c2a) Merge pull request #76 from kaovilai/ci/disable-tests-workflow-oadp-1.6
@@ -311,13 +345,17 @@ Latest `openshift/velero` commit: `e4866c4b7981`
   - [`6e285898ccac`](https://github.com/openshift/oadp-operator/commit/6e285898ccac281c1b211e960d59c626fb2f1add) Merge pull request #2545 from kaovilai/cherry-pick-2515-to-oadp-1.6
   - [`db91a206c4e3`](https://github.com/openshift/oadp-operator/commit/db91a206c4e372aa787eb78b3fdf25ec62a6ab47) Bump CSV metadata to v1.6.3
   - [`cee15b85b0cf`](https://github.com/openshift/oadp-operator/commit/cee15b85b0cff251c2688c953a0e6e87c7d51dcf) Merge pull request #2561 from redhat-chai-bot/oadp-operator-bump-csv-1.6.3
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `47fc4a34751a` → `edc0f1c343b1`
   - [`c698479f7fda`](https://github.com/migtools/kopia/commit/c698479f7fdaedcd0f884769bf1193e83bf1591d) ci: disable quay binaries push workflow
   - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6
@@ -329,13 +367,17 @@ Latest `openshift/velero` commit: `e4866c4b7981`
   - [`edc0f1c343b1`](https://github.com/migtools/kopia/commit/edc0f1c343b1238c4ac30c0df150d93195207780) Merge pull request #72 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261211-1
 
 **kubevirt-datamover-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `e4866c4b7981`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `ae4c1d24fc99`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
   - [`65f25b4d1b23`](https://github.com/openshift/velero/commit/65f25b4d1b237d997f459833a1d8805ae54e3ff8) Reject restores from backups not in a completed or partially failed phase (#9792)
   - [`6ec33ac9e956`](https://github.com/openshift/velero/commit/6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed) Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6
   - [`6962606d14b4`](https://github.com/openshift/velero/commit/6962606d14b457eac534872bf0be17a01dae1917) dnf install/reinstall on one line
   - [`e4866c4b7981`](https://github.com/openshift/velero/commit/e4866c4b7981ad9671633ec57e458af49a10c1c6) Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6
+  - [`b5f3a4152df0`](https://github.com/openshift/velero/commit/b5f3a4152df0c7dfd4f752dbbd827ae0c594f472) UPSTREAM: <drop>: Updating go modules
+  - [`9201212de527`](https://github.com/openshift/velero/commit/9201212de5271ea8be2cab168486de3900ae4911) UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)
+  - [`83ba8f1c2996`](https://github.com/openshift/velero/commit/83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`ae4c1d24fc99`](https://github.com/openshift/velero/commit/ae4c1d24fc99f23c176c9d70c7e773178776624e) Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 ---
 
