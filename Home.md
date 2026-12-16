@@ -8,18 +8,11 @@
 
 :shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-3)
 
-> Latest PR: [oadp-cli #234](https://github.com/migtools/oadp-cli/pull/234) Wave 5 · **153 days ago**
-
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (3/7)](Rebase-Status-oadp-dev#construction-wave-3--plugins-and-operator-37)
 - :construction: [Wave 4 — Downstream Controllers (2/4)](Rebase-Status-oadp-dev#construction-wave-4--downstream-controllers-24)
 - :construction: [Wave 5 — Final Dependents (2/3)](Rebase-Status-oadp-dev#construction-wave-5--final-dependents-23)
-
-**Open rebase PRs:**
-
-- [oadp-must-gather #81](https://github.com/openshift/oadp-must-gather/pull/81) — Wave 5 (2026-03-10)
-- [oadp-cli #234](https://github.com/migtools/oadp-cli/pull/234) — Wave 5 (2026-07-16)
 
 <details>
 <summary>Copy</summary>
@@ -41,12 +34,6 @@
   • Wave 3 — Plugins and Operator (3/7)
   • Wave 4 — Downstream Controllers (2/4)
   • Wave 5 — Final Dependents (2/3)
-
-:memo: Open rebase PRs:
-  • oadp-must-gather #81 — Wave 5 (2026-03-10)
-    https://github.com/openshift/oadp-must-gather/pull/81
-  • oadp-cli #234 — Wave 5 (2026-07-16)
-    https://github.com/migtools/oadp-cli/pull/234
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-dev
 ```
