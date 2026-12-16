@@ -42,23 +42,29 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-3/18 repos ready (16%) | 20 error(s) | :mailbox_with_mail: bot triggered 4 times, 10 opened prs, 10 merged prs
+3/18 repos ready (16%) | 20 error(s) | :mailbox_with_mail: bot triggered 5 times, 11 opened prs, 10 merged prs
 
 :construction: Velero `v1.18.5` — 0/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
 :white_check_mark: No open CVE fix PRs
+
+> Latest PR: [velero #623](https://github.com/openshift/velero/pull/623) Wave 2 · **today**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
 
+**Open rebase PRs:**
+
+- [velero #623](https://github.com/openshift/velero/pull/623) — Wave 2 (2026-12-16)
+
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-3/18 repos ready (16%) | 20 error(s) | :mailbox_with_mail: bot triggered 4 times, 10 opened prs, 10 merged prs
+3/18 repos ready (16%) | 20 error(s) | :mailbox_with_mail: bot triggered 5 times, 11 opened prs, 10 merged prs
 :construction: Velero v1.18.5 — 0/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -67,6 +73,10 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 3 — Plugins and Operator (0/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (0/3)
+
+:memo: Open rebase PRs:
+  • velero #623 — Wave 2 (2026-12-16)
+    https://github.com/openshift/velero/pull/623
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
