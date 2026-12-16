@@ -1,5 +1,24 @@
 # Auto Rebase Log
 
+## 2026-12-16T12:00:43Z
+
+**Run:** [#201](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/49789410777)
+**Triggered by:** github-actions[bot] (workflow_dispatch)
+**Branches:** `oadp-1.4`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `kubevirt-velero-plugin-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | — |
+| `oadp-operator-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | — |
+| `velero-plugin-for-aws-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | — |
+| `velero-plugin-for-legacy-aws-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | — |
+| `velero-plugin-for-microsoft-azure-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | — |
+| `velero-plugin-for-gcp-oadp-1.4` | oadp-1.4 | deps-changed | ✅ Success | — |
+
+---
+
 ## 2026-12-16T08:55:46Z
 
 **Run:** [#200](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/49756576240)
