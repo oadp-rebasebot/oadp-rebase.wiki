@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-12-16 03:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-16 04:13 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **1/11 repos ready (9%)** | 10 errors
 
@@ -41,7 +41,7 @@ Latest `openshift/velero` commit: `4dafbfde73fc`
 
 | Component | Upstream | Rebase CI | PR | Rebase | Upstream | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.0](https://github.com/velero-io/velero/tree/v1.14.0) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4) | [#619](https://github.com/openshift/velero/pull/619) | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.4) | ✅ | [1.26.0](https://github.com/openshift/velero/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 0/2 | ✅ | [2026-12-16](https://quay.io/repository/konveyor/velero?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.4/konflux.Dockerfile) |
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.0](https://github.com/velero-io/velero/tree/v1.14.0) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4) | [#619](https://github.com/openshift/velero/pull/619) | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.4) | ✅ | [1.26.0](https://github.com/openshift/velero/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 0/2 | ✅ | [2026-12-16](https://quay.io/repository/konveyor/velero-restore-helper?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.4/konflux.Dockerfile) |
 
 **velero**
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `cac232fd9119` → `7d05b94d812f`
@@ -177,9 +177,6 @@ Latest `openshift/velero` commit: `4dafbfde73fc`
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `cac232fd9119` → `7d05b94d812f`
   - [`232d3fde1243`](https://github.com/migtools/kopia/commit/232d3fde1243de78fa019942380e209de2bb347d) Fix 2 CVEs
   - [`7d05b94d812f`](https://github.com/migtools/kopia/commit/7d05b94d812f46cc94e6468c17463d54db42c57c) Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `cac232fd9119` → `7d05b94d812f`
-  - [`232d3fde1243`](https://github.com/migtools/kopia/commit/232d3fde1243de78fa019942380e209de2bb347d) Fix 2 CVEs
-  - [`7d05b94d812f`](https://github.com/migtools/kopia/commit/7d05b94d812f46cc94e6468c17463d54db42c57c) Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.4): `b8772004fb30` → `e18d2b89334d`
   - [`c47b4c0053f2`](https://github.com/openshift/restic/commit/c47b4c0053f252bf668d9d0208f9a36d0e42d73f) Fix 2 CVEs
   - [`7410908517f7`](https://github.com/openshift/restic/commit/7410908517f77ad418043ea60cb3b94b55db00e3) Merge pull request #82 from oadp-rebasebot/cve-fix/restic/oadp-1.4/20261207-1
@@ -194,6 +191,9 @@ Latest `openshift/velero` commit: `4dafbfde73fc`
   - [`fc6f73fc0e32`](https://github.com/openshift/velero/commit/fc6f73fc0e32f21788c537ea5c0bc7a8303d6fa2) Merge pull request #615 from redhat-chai-bot/velero-fix-govet-comprehensive
   - [`755f3e186082`](https://github.com/openshift/velero/commit/755f3e186082515364257ffd0bdab3ba7db630a0) Fix 3 CVEs
   - [`4dafbfde73fc`](https://github.com/openshift/velero/commit/4dafbfde73fc4df3bce36f01f01b3ce3631d665c) Merge pull request #620 from oadp-rebasebot/cve-fix/velero/oadp-1.4/20261215-1
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `cac232fd9119` → `7d05b94d812f`
+  - [`232d3fde1243`](https://github.com/migtools/kopia/commit/232d3fde1243de78fa019942380e209de2bb347d) Fix 2 CVEs
+  - [`7d05b94d812f`](https://github.com/migtools/kopia/commit/7d05b94d812f46cc94e6468c17463d54db42c57c) Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1
 
 **oadp-cli**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `872792ffd31c` → `4dafbfde73fc`
