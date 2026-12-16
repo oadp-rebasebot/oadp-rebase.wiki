@@ -111,7 +111,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-1/11 repos ready (9%) | 10 error(s) | :mailbox_with_mail: bot triggered 6 times, 6 opened prs, 4 merged prs
+1/11 repos ready (9%) | 10 error(s) | :mailbox_with_mail: bot triggered 6 times, 6 opened prs, 5 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
@@ -127,14 +127,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 **Open rebase PRs:**
 
 - [kopia #74](https://github.com/migtools/kopia/pull/74) — Wave 1 (2026-12-15)
-- [velero #619](https://github.com/openshift/velero/pull/619) — Wave 2 (2026-12-15)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.4*
-1/11 repos ready (9%) | 10 error(s) | :mailbox_with_mail: bot triggered 6 times, 6 opened prs, 4 merged prs
+1/11 repos ready (9%) | 10 error(s) | :mailbox_with_mail: bot triggered 6 times, 6 opened prs, 5 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
 :shield: 1 open CVE fix PR(s)
   • migtools/kopia #74 — Fix CVE-2026-116591
@@ -149,8 +148,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 :memo: Open rebase PRs:
   • kopia #74 — Wave 1 (2026-12-15)
     https://github.com/migtools/kopia/pull/74
-  • velero #619 — Wave 2 (2026-12-15)
-    https://github.com/openshift/velero/pull/619
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
