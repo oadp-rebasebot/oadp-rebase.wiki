@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-12-17 21:10 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-17 22:09 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **8/19 repos ready (42%)** | 15 errors
 
@@ -26,8 +26,8 @@ _Generated 2026-12-17 21:10 UTC_ | [Rebase Repository](https://github.com/oadp-r
 **filebrowser**
 - :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
-- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
+- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :x: upstream https://github.com/filebrowser/filebrowser:master has 49 commit(s) not in migtools/filebrowser:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
@@ -641,11 +641,16 @@ _Generated 2026-12-17 21:10 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`2754fc2adee9`](https://github.com/openshift/oadp-operator/commit/2754fc2adee98b7d2b04a71cc3a25b47da436d03) Merge pull request #2571 from shubham-pampattiwar/nonadmin-schedule-user-docs
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-dev): `bb0379ade768` → `d56d227da885`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-dev): `bb0379ade768` → `98bb1532dc5f`
   - [`1614404d1fb9`](https://github.com/migtools/kubevirt-datamover-controller/commit/1614404d1fb99bb70608f54d737a167e57381e8e) Group Go security updates in Dependabot
+  - [`b4ecd642a51f`](https://github.com/migtools/kubevirt-datamover-controller/commit/b4ecd642a51f29265c0f83111ad8a5dd1e838e08) perf: event-driven concurrency slot notification with safety-net poll
+  - [`ee5e266ffe61`](https://github.com/migtools/kubevirt-datamover-controller/commit/ee5e266ffe61a7e61243008edd1f2beac2ba926d) Merge branch 'oadp-dev' into kubevirt-datamover-event-driven-slots
   - [`84525cee2a63`](https://github.com/migtools/kubevirt-datamover-controller/commit/84525cee2a634349ff6cbcbbd5c36d44fa724092) Only reconcile DataUploads/DataDownloads in the OADP namespace
+  - [`1c8ec61c4d78`](https://github.com/migtools/kubevirt-datamover-controller/commit/1c8ec61c4d78146b95ab07b9933baa233ae1abdc) Merge branch 'oadp-dev' into kubevirt-datamover-event-driven-slots
   - [`e6efa881e6e2`](https://github.com/migtools/kubevirt-datamover-controller/commit/e6efa881e6e23083467e45b0eb86918b550b79be) Merge pull request #267 from shubham-pampattiwar/fix/scope-du-dd-to-oadp-namespace
+  - [`ecf2bdbfd933`](https://github.com/migtools/kubevirt-datamover-controller/commit/ecf2bdbfd933a2551c486fa3b1e1e682f4f27d99) Merge branch 'oadp-dev' into kubevirt-datamover-event-driven-slots
   - [`d56d227da885`](https://github.com/migtools/kubevirt-datamover-controller/commit/d56d227da885d6eefdddf8ad7049967bdfdb23ef) Merge pull request #250 from kaovilai/dependabot-group-security-updates
+  - [`98bb1532dc5f`](https://github.com/migtools/kubevirt-datamover-controller/commit/98bb1532dc5f638211b48ebf68c5edd9eb74d7ef) Merge pull request #259 from redhat-chai-bot/kubevirt-datamover-event-driven-slots
 
 ---
 
