@@ -121,13 +121,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-2/11 repos ready (18%) | 9 error(s) | :mailbox_with_mail: bot triggered 8 times, 18 opened prs, 11 merged prs
+2/11 repos ready (18%) | 9 error(s) | :mailbox_with_mail: bot triggered 8 times, 18 opened prs, 12 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
-:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-1)
+:white_check_mark: No open CVE fix PRs
 
-> Latest PR: [kubevirt-velero-plugin #119](https://github.com/migtools/kubevirt-velero-plugin/pull/119) Wave 3 · **today**
+> Latest PR: [velero-plugin-for-gcp #201](https://github.com/openshift/velero-plugin-for-gcp/pull/201) Wave 3 · **today**
 
 - :construction: [Wave 3 — Plugins and Operator (0/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-06)
 - :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-01)
@@ -135,7 +135,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 **Open rebase PRs:**
 
-- [kubevirt-velero-plugin #119](https://github.com/migtools/kubevirt-velero-plugin/pull/119) — Wave 3 (2026-12-16)
+- [kubevirt-velero-plugin #118](https://github.com/migtools/kubevirt-velero-plugin/pull/118) — Wave 3 (2026-12-16)
 - [oadp-operator #2575](https://github.com/openshift/oadp-operator/pull/2575) — Wave 3 (2026-12-16)
 - [velero-plugin-for-aws #199](https://github.com/openshift/velero-plugin-for-aws/pull/199) — Wave 3 (2026-12-16)
 - [velero-plugin-for-legacy-aws #142](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/142) — Wave 3 (2026-12-16)
@@ -147,11 +147,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-2/11 repos ready (18%) | 9 error(s) | :mailbox_with_mail: bot triggered 8 times, 18 opened prs, 11 merged prs
+2/11 repos ready (18%) | 9 error(s) | :mailbox_with_mail: bot triggered 8 times, 18 opened prs, 12 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
-:shield: 1 open CVE fix PR(s)
-  • migtools/kubevirt-velero-plugin #119 — fix(deps): Fix CVE-2026-78661, CVE-2026-97044, CVE-2026-97047
-    https://github.com/migtools/kubevirt-velero-plugin/pull/119
+:white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 3 — Plugins and Operator (0/6)
@@ -159,8 +157,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 5 — Final Dependents (0/2)
 
 :memo: Open rebase PRs:
-  • kubevirt-velero-plugin #119 — Wave 3 (2026-12-16)
-    https://github.com/migtools/kubevirt-velero-plugin/pull/119
+  • kubevirt-velero-plugin #118 — Wave 3 (2026-12-16)
+    https://github.com/migtools/kubevirt-velero-plugin/pull/118
   • oadp-operator #2575 — Wave 3 (2026-12-16)
     https://github.com/openshift/oadp-operator/pull/2575
   • velero-plugin-for-aws #199 — Wave 3 (2026-12-16)
