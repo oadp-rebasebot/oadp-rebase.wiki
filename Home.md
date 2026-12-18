@@ -42,11 +42,11 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.7](Rebase-Status-oadp-1.7)
 
-1/18 repos ready (5%) | 39 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+1/18 repos ready (5%) | 39 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 1 merged prs
 
 :construction: Velero `v1.19.0` — 0/13 repos aligned ([details](Rebase-Status-oadp-1.7#velero-tag-alignment))
 
-:shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.7#shield-open-cve-fix-prs-3)
+:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.7#shield-open-cve-fix-prs-2)
 
 > Latest PR: [kopia #76](https://github.com/migtools/kopia/pull/76) Wave 1 · **today**
 
@@ -59,20 +59,17 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 **Open rebase PRs:**
 
 - [kopia #76](https://github.com/migtools/kopia/pull/76) — Wave 1 (2026-12-17)
-- [filebrowser #69](https://github.com/migtools/filebrowser/pull/69) — Wave 1 (2026-12-17)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.7*
-1/18 repos ready (5%) | 39 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+1/18 repos ready (5%) | 39 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 1 merged prs
 :construction: Velero v1.19.0 — 0/13 repos aligned
-:shield: 3 open CVE fix PR(s)
+:shield: 2 open CVE fix PR(s)
   • migtools/kopia #76 — fix(deps): Fix 17 CVEs (CVE-2026-116587, CVE-2026-116591, CVE-2026-63209, ...)
     https://github.com/migtools/kopia/pull/76
-  • migtools/filebrowser #69 — fix(deps): Fix 8 CVEs (CVE-2026-116591, CVE-2026-56854, CVE-2026-46603, ...)
-    https://github.com/migtools/filebrowser/pull/69
   • migtools/oadp-vmdp #52 — fix(deps): Fix 5 CVEs
     https://github.com/migtools/oadp-vmdp/pull/52
 
@@ -86,8 +83,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 :memo: Open rebase PRs:
   • kopia #76 — Wave 1 (2026-12-17)
     https://github.com/migtools/kopia/pull/76
-  • filebrowser #69 — Wave 1 (2026-12-17)
-    https://github.com/migtools/filebrowser/pull/69
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.7
 ```
