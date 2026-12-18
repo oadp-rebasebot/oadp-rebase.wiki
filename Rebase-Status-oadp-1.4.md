@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-12-18 05:12 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-18 06:20 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **6/11 repos ready (54%)** | 5 errors
 
@@ -162,6 +162,11 @@ Latest `openshift/velero` commit: `b18cdc4c91df`
   - [`7d05b94d812f`](https://github.com/migtools/kopia/commit/7d05b94d812f46cc94e6468c17463d54db42c57c) Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1
   - [`014c03e946fd`](https://github.com/migtools/kopia/commit/014c03e946fd2a0ee3d436d9a4eefdd867d794ff) Fix 1 CVEs
   - [`2daf5dc75808`](https://github.com/migtools/kopia/commit/2daf5dc75808f2c1e95eb1205197c0316315543c) Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `cac232fd9119` → `2daf5dc75808`
+  - [`232d3fde1243`](https://github.com/migtools/kopia/commit/232d3fde1243de78fa019942380e209de2bb347d) Fix 2 CVEs
+  - [`7d05b94d812f`](https://github.com/migtools/kopia/commit/7d05b94d812f46cc94e6468c17463d54db42c57c) Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1
+  - [`014c03e946fd`](https://github.com/migtools/kopia/commit/014c03e946fd2a0ee3d436d9a4eefdd867d794ff) Fix 1 CVEs
+  - [`2daf5dc75808`](https://github.com/migtools/kopia/commit/2daf5dc75808f2c1e95eb1205197c0316315543c) Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.4): `b8772004fb30` → `e18d2b89334d`
   - [`c47b4c0053f2`](https://github.com/openshift/restic/commit/c47b4c0053f252bf668d9d0208f9a36d0e42d73f) Fix 2 CVEs
   - [`7410908517f7`](https://github.com/openshift/restic/commit/7410908517f77ad418043ea60cb3b94b55db00e3) Merge pull request #82 from oadp-rebasebot/cve-fix/restic/oadp-1.4/20261207-1
@@ -183,11 +188,6 @@ Latest `openshift/velero` commit: `b18cdc4c91df`
   - [`8de1e6c9a07b`](https://github.com/openshift/velero/commit/8de1e6c9a07b42f00c6302e89e073ca8b6dccb15) UPSTREAM: <drop>: Updating go modules
   - [`56d4fb2b1be3`](https://github.com/openshift/velero/commit/56d4fb2b1be31ccdcb4f88c89a9d101075de011f) UPSTREAM: <drop>: update restic @ e18d2b893 (branch oadp-1.4)
   - [`b18cdc4c91df`](https://github.com/openshift/velero/commit/b18cdc4c91dfc71c2d69d9da886248c950347383) Merge pull request #621 from oadp-rebasebot/rebase-bot-oadp-1.4
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `cac232fd9119` → `2daf5dc75808`
-  - [`232d3fde1243`](https://github.com/migtools/kopia/commit/232d3fde1243de78fa019942380e209de2bb347d) Fix 2 CVEs
-  - [`7d05b94d812f`](https://github.com/migtools/kopia/commit/7d05b94d812f46cc94e6468c17463d54db42c57c) Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1
-  - [`014c03e946fd`](https://github.com/migtools/kopia/commit/014c03e946fd2a0ee3d436d9a4eefdd867d794ff) Fix 1 CVEs
-  - [`2daf5dc75808`](https://github.com/migtools/kopia/commit/2daf5dc75808f2c1e95eb1205197c0316315543c) Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1
 
 **oadp-cli**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `872792ffd31c` → `b18cdc4c91df`
