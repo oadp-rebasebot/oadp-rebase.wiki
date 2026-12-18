@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.7
 
-_Generated 2026-12-18 17:12 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-18 18:15 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **1/18 repos ready (5%)** | 42 errors
 
@@ -69,16 +69,16 @@ Latest `openshift/velero` commit: `7229705382a3`
   - [`06ef7dbbd8d4`](https://github.com/openshift/restic/commit/06ef7dbbd8d41c0c3340fb344a6e6df77241055d) ci: disable upstream tests workflow
   - [`a4f8eef617b9`](https://github.com/openshift/restic/commit/a4f8eef617b9d278d6fa6ab011bbeca30044282f) Merge pull request #77 from kaovilai/ci/disable-tests-workflow-oadp-dev
 - :chart_with_downwards_trend: `k8s.io/api`: `v0.36.0` → `v0.36.1`
-- :chart_with_downwards_trend: `k8s.io/client-go`: `v0.36.0` → `v0.36.1`
-- :chart_with_downwards_trend: `go.yaml.in/yaml/v3`: `v3.0.4` → `v3.0.5`
-- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.82.1` → `v1.83.2`
-- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.46.0` → `v0.49.0`
-- :chart_with_downwards_trend: `github.com/kubernetes-csi/external-snapshotter/client/v8`: `v8.4.0` → `v8.6.0`
-- :chart_with_downwards_trend: `google.golang.org/protobuf`: `v1.36.12-0.20260120151049-f2248ac996af` → `v1.36.12`
-- :chart_with_downwards_trend: `github.com/stretchr/testify`: `v1.11.1` → `v1.12.1`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.37.0` → `v0.43.0`
-- :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.36.1`
 - :chart_with_downwards_trend: `golang.org/x/mod`: `v0.36.0` → `v0.41.0`
+- :chart_with_downwards_trend: `github.com/stretchr/testify`: `v1.11.1` → `v1.12.1`
+- :chart_with_downwards_trend: `k8s.io/client-go`: `v0.36.0` → `v0.36.1`
+- :chart_with_downwards_trend: `golang.org/x/sys`: `v0.46.0` → `v0.49.0`
+- :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.36.1`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.37.0` → `v0.43.0`
+- :chart_with_downwards_trend: `google.golang.org/grpc`: `v1.82.1` → `v1.83.2`
+- :chart_with_downwards_trend: `github.com/kubernetes-csi/external-snapshotter/client/v8`: `v8.4.0` → `v8.6.0`
+- :chart_with_downwards_trend: `go.yaml.in/yaml/v3`: `v3.0.4` → `v3.0.5`
+- :chart_with_downwards_trend: `google.golang.org/protobuf`: `v1.36.12-0.20260120151049-f2248ac996af` → `v1.36.12`
 - :x: branch rebase-bot-oadp-1.7 not found in oadp-rebasebot/velero
 - :x: upstream https://github.com/velero-io/velero:v1.19.0 has 454 commit(s) not in openshift/velero:oadp-1.7
 - :x: 11 direct deps downgraded vs upstream
@@ -87,7 +87,7 @@ Latest `openshift/velero` commit: `7229705382a3`
 
 | Component | Upstream | Rebase CI | PR | Rebase | Upstream | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [kubevirt-velero-plugin](https://github.com/migtools/kubevirt-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [release-v0.10](https://github.com/kubevirt/kubevirt-velero-plugin/tree/release-v0.10) | [![oadp-1.7](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-velero-plugin-oadp-1-7)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-velero-plugin-oadp-1-7) | — | ❌ | diverged | [1.25.0](https://github.com/migtools/kubevirt-velero-plugin/blob/oadp-1.7/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-velero-plugin) | 0/1 | 13 | [2026-12-18](https://quay.io/repository/konveyor/kubevirt-velero-plugin?tab=tags) | [konflux.Dockerfile](https://github.com/openshift-eng/ocp-build-data/blob/oadp-1.7/images/oadp-kubevirt-velero-plugin.yml) |
+| [kubevirt-velero-plugin](https://github.com/migtools/kubevirt-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [release-v0.10](https://github.com/kubevirt/kubevirt-velero-plugin/tree/release-v0.10) | [![oadp-1.7](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-velero-plugin-oadp-1-7)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-velero-plugin-oadp-1-7) | — | ❌ | diverged | [1.25.0](https://github.com/migtools/kubevirt-velero-plugin/blob/oadp-1.7/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-velero-plugin) | 0/1 | 13 | [2026-12-18](https://quay.io/repository/konveyor/kubevirt-velero-plugin?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/kubevirt-velero-plugin/blob/oadp-1.7/konflux.Dockerfile) |
 | [hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.7](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-hypershift-oadp-plugin-oadp-1-7)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-hypershift-oadp-plugin-oadp-1-7) | — | ❌ | — | [1.27](https://github.com/openshift/hypershift-oadp-plugin/blob/oadp-1.7/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/hypershift-oadp-plugin) | 0/1 | — | [2026-12-18](https://quay.io/repository/konveyor/hypershift-oadp-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/hypershift-oadp-plugin/blob/oadp-1.7/konflux.Dockerfile) |
 | [oadp-operator](https://github.com/openshift/oadp-operator/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.7](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-operator-oadp-1-7)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-operator-oadp-1-7) | — | ❌ | — | [1.26.0](https://github.com/openshift/oadp-operator/blob/oadp-1.7/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-operator) | 0/2 | — | [2026-12-18](https://quay.io/repository/konveyor/oadp-operator?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/oadp-operator/blob/oadp-1.7/konflux.Dockerfile) |
 | [velero-plugin-for-aws](https://github.com/openshift/velero-plugin-for-aws/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.15.0](https://github.com/velero-io/velero-plugin-for-aws/tree/v1.15.0) | [![oadp-1.7](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-aws-oadp-1-7)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-aws-oadp-1-7) | — | ❌ | diverged | [1.26.0](https://github.com/openshift/velero-plugin-for-aws/blob/oadp-1.7/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-aws) | 0/1 | 4 | [2026-12-18](https://quay.io/repository/konveyor/velero-plugin-for-aws?tab=tags) | [golang-builder-v1.26-rhel9](https://github.com/openshift/velero-plugin-for-aws/blob/oadp-1.7/konflux.Dockerfile) |
@@ -347,19 +347,19 @@ Latest `openshift/velero` commit: `7229705382a3`
   - [`f60a1ecba7e5`](https://github.com/openshift/velero/commit/f60a1ecba7e5d9b4c77692f33495975416bdb6e0) Merge pull request #588 from redhat-chai-bot/ai-readiness/add-agents-md
   - [`db5ed398d717`](https://github.com/openshift/velero/commit/db5ed398d7175fb130071d77ab2e5c4c9e065a8c) dnf install/reinstall on one line
   - [`7229705382a3`](https://github.com/openshift/velero/commit/7229705382a34caccb2424251b7b5db39aed682a) Merge pull request #613 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.7
-- :chart_with_downwards_trend: `github.com/onsi/gomega`: `v1.37.0` → `v1.40.0`
-- :chart_with_downwards_trend: `github.com/stretchr/testify`: `v1.11.1` → `v1.12.1`
-- :chart_with_downwards_trend: `k8s.io/api`: `v0.33.5` → `v0.36.4`
-- :chart_with_downwards_trend: `k8s.io/klog/v2`: `v2.130.1` → `v2.140.0`
 - :chart_with_downwards_trend: `github.com/onsi/ginkgo/v2`: `v2.23.4` → `v2.28.3`
-- :chart_with_downwards_trend: `github.com/k8snetworkplumbingwg/network-attachment-definition-client`: `v0.0.0-20191119172530-79f836b90111` → `v1.7.7`
-- :chart_with_downwards_trend: `github.com/spf13/pflag`: `v1.0.5` → `v1.0.10`
-- :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.33.5` → `v0.36.4`
 - :chart_with_downwards_trend: `k8s.io/client-go`: `v0.33.5` → `v0.36.4`
-- :chart_with_downwards_trend: `k8s.io/utils`: `v0.0.0-20241210054802-24370beab758` → `v0.0.0-20260319190234-28399d86e0b5`
+- :chart_with_downwards_trend: `k8s.io/klog/v2`: `v2.130.1` → `v2.140.0`
 - :chart_with_downwards_trend: `kubevirt.io/client-go`: `v1.7.1` → `v1.10.0`
 - :chart_with_downwards_trend: `github.com/sirupsen/logrus`: `v1.9.3` → `v1.9.4`
+- :chart_with_downwards_trend: `github.com/stretchr/testify`: `v1.11.1` → `v1.12.1`
+- :chart_with_downwards_trend: `k8s.io/api`: `v0.33.5` → `v0.36.4`
+- :chart_with_downwards_trend: `github.com/k8snetworkplumbingwg/network-attachment-definition-client`: `v0.0.0-20191119172530-79f836b90111` → `v1.7.7`
+- :chart_with_downwards_trend: `github.com/onsi/gomega`: `v1.37.0` → `v1.40.0`
+- :chart_with_downwards_trend: `github.com/spf13/pflag`: `v1.0.5` → `v1.0.10`
+- :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.33.5` → `v0.36.4`
 - :chart_with_downwards_trend: `kubevirt.io/api`: `v1.7.1` → `v1.10.0`
+- :chart_with_downwards_trend: `k8s.io/utils`: `v0.0.0-20241210054802-24370beab758` → `v0.0.0-20260319190234-28399d86e0b5`
 - :x: branch rebase-bot-oadp-1.7 not found in oadp-rebasebot/kubevirt-velero-plugin
 - :x: upstream https://github.com/kubevirt/kubevirt-velero-plugin:release-v0.10 has 14 commit(s) not in migtools/kubevirt-velero-plugin:oadp-1.7
 - :x: 13 direct deps downgraded vs upstream
@@ -1612,9 +1612,9 @@ Latest `openshift/velero` commit: `7229705382a3`
   - [`f60a1ecba7e5`](https://github.com/openshift/velero/commit/f60a1ecba7e5d9b4c77692f33495975416bdb6e0) Merge pull request #588 from redhat-chai-bot/ai-readiness/add-agents-md
   - [`db5ed398d717`](https://github.com/openshift/velero/commit/db5ed398d7175fb130071d77ab2e5c4c9e065a8c) dnf install/reinstall on one line
   - [`7229705382a3`](https://github.com/openshift/velero/commit/7229705382a34caccb2424251b7b5db39aed682a) Merge pull request #613 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.7
-- :chart_with_downwards_trend: `k8s.io/api`: `v0.36.0` → `v0.36.1`
 - :chart_with_downwards_trend: `github.com/stretchr/testify`: `v1.11.1` → `v1.12.1`
 - :chart_with_downwards_trend: `k8s.io/apimachinery`: `v0.36.0` → `v0.36.1`
+- :chart_with_downwards_trend: `k8s.io/api`: `v0.36.0` → `v0.36.1`
 - :x: branch rebase-bot-oadp-1.7 not found in oadp-rebasebot/velero-plugin-for-gcp
 - :x: upstream https://github.com/velero-io/velero-plugin-for-gcp:v1.15.0 has 23 commit(s) not in openshift/velero-plugin-for-gcp:oadp-1.7
 - :x: 3 direct deps downgraded vs upstream
