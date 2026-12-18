@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-12-18 13:21 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-18 13:24 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **8/18 repos ready (44%)** | 11 errors
 
@@ -1151,6 +1151,13 @@ Latest `openshift/velero` commit: `73b13c16347c`
   - [`2d20c595f054`](https://github.com/openshift/velero/commit/2d20c595f054737bd401510c529f904800b1550d) UPSTREAM: <drop>: reconcile go.mod versions with upstream
   - [`172c77df2f72`](https://github.com/openshift/velero/commit/172c77df2f72f1e39ad9b1c36c2f209a5839e608) UPSTREAM: <drop>: Updating go modules
   - [`73b13c16347c`](https://github.com/openshift/velero/commit/73b13c16347c63be6212485148f7478756e8447a) Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `616512f2dee8` → `ad8af5afc382`
+  - [`31e761b3436d`](https://github.com/openshift/restic/commit/31e761b3436d1627e607df3d46dace9e9bd15382) ci: disable upstream tests workflow
+  - [`e808d4d5a3b2`](https://github.com/openshift/restic/commit/e808d4d5a3b2033a4163cf7b9b97717fc61c0c2a) Merge pull request #76 from kaovilai/ci/disable-tests-workflow-oadp-1.6
+  - [`d8ed74e5fbb5`](https://github.com/openshift/restic/commit/d8ed74e5fbb5320a4e4c6a351e03677269d87e4c) Fix 3 CVEs
+  - [`30ea6052087d`](https://github.com/openshift/restic/commit/30ea6052087d2915cc61d6a8622941f063d3768e) Merge pull request #83 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261210-1
+  - [`9a6cff94549f`](https://github.com/openshift/restic/commit/9a6cff94549f17ed031b143b427c82a851df511a) Fix 1 CVEs
+  - [`ad8af5afc382`](https://github.com/openshift/restic/commit/ad8af5afc382decd513825d613fdbf871a30a5fb) Merge pull request #84 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261211-1
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `47fc4a34751a` → `edc0f1c343b1`
   - [`c698479f7fda`](https://github.com/migtools/kopia/commit/c698479f7fdaedcd0f884769bf1193e83bf1591d) ci: disable quay binaries push workflow
   - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6
@@ -1284,13 +1291,6 @@ Latest `openshift/velero` commit: `73b13c16347c`
   - [`2d20c595f054`](https://github.com/openshift/velero/commit/2d20c595f054737bd401510c529f904800b1550d) UPSTREAM: <drop>: reconcile go.mod versions with upstream
   - [`172c77df2f72`](https://github.com/openshift/velero/commit/172c77df2f72f1e39ad9b1c36c2f209a5839e608) UPSTREAM: <drop>: Updating go modules
   - [`73b13c16347c`](https://github.com/openshift/velero/commit/73b13c16347c63be6212485148f7478756e8447a) Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `616512f2dee8` → `ad8af5afc382`
-  - [`31e761b3436d`](https://github.com/openshift/restic/commit/31e761b3436d1627e607df3d46dace9e9bd15382) ci: disable upstream tests workflow
-  - [`e808d4d5a3b2`](https://github.com/openshift/restic/commit/e808d4d5a3b2033a4163cf7b9b97717fc61c0c2a) Merge pull request #76 from kaovilai/ci/disable-tests-workflow-oadp-1.6
-  - [`d8ed74e5fbb5`](https://github.com/openshift/restic/commit/d8ed74e5fbb5320a4e4c6a351e03677269d87e4c) Fix 3 CVEs
-  - [`30ea6052087d`](https://github.com/openshift/restic/commit/30ea6052087d2915cc61d6a8622941f063d3768e) Merge pull request #83 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261210-1
-  - [`9a6cff94549f`](https://github.com/openshift/restic/commit/9a6cff94549f17ed031b143b427c82a851df511a) Fix 1 CVEs
-  - [`ad8af5afc382`](https://github.com/openshift/restic/commit/ad8af5afc382decd513825d613fdbf871a30a5fb) Merge pull request #84 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261211-1
 
 **oadp-cli**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `cee15b85b0cf`
