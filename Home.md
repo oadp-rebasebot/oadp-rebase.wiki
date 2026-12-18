@@ -42,11 +42,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.7](Rebase-Status-oadp-1.7)
 
-1/18 repos ready (5%) | 43 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 2 merged prs
+1/18 repos ready (5%) | 42 error(s) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 2 merged prs
 
 :construction: Velero `v1.19.0` — 0/14 repos aligned ([details](Rebase-Status-oadp-1.7#velero-tag-alignment))
 
 :white_check_mark: No open CVE fix PRs
+
+> Latest PR: [velero #624](https://github.com/openshift/velero/pull/624) Wave 2 · **today**
 
 - :construction: [Wave 1 — Independent Dependencies (1/3)](Rebase-Status-oadp-1.7#construction-wave-1--independent-dependencies-13)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.7#construction-wave-2--velero-integration-01)
@@ -54,12 +56,16 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.7#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.7#construction-wave-5--final-dependents-03)
 
+**Open rebase PRs:**
+
+- [velero #624](https://github.com/openshift/velero/pull/624) — Wave 2 (2026-12-18)
+
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.7*
-1/18 repos ready (5%) | 43 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 2 merged prs
+1/18 repos ready (5%) | 42 error(s) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 2 merged prs
 :construction: Velero v1.19.0 — 0/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -69,6 +75,10 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 3 — Plugins and Operator (0/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (0/3)
+
+:memo: Open rebase PRs:
+  • velero #624 — Wave 2 (2026-12-18)
+    https://github.com/openshift/velero/pull/624
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.7
 ```
