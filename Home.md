@@ -46,7 +46,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :construction: Velero `v1.19.0` — 0/13 repos aligned ([details](Rebase-Status-oadp-1.7#velero-tag-alignment))
 
-:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.7#shield-open-cve-fix-prs-2)
+:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.7#shield-open-cve-fix-prs-1)
 
 > Latest PR: [kopia #76](https://github.com/migtools/kopia/pull/76) Wave 1 · **today**
 
@@ -67,11 +67,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 *OADP Rebase Status: oadp-1.7*
 1/18 repos ready (5%) | 39 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 1 merged prs
 :construction: Velero v1.19.0 — 0/13 repos aligned
-:shield: 2 open CVE fix PR(s)
+:shield: 1 open CVE fix PR(s)
   • migtools/kopia #76 — fix(deps): Fix 17 CVEs (CVE-2026-116587, CVE-2026-116591, CVE-2026-63209, ...)
     https://github.com/migtools/kopia/pull/76
-  • migtools/oadp-vmdp #52 — fix(deps): Fix 5 CVEs
-    https://github.com/migtools/oadp-vmdp/pull/52
 
 :construction: Waves needing attention:
   • Wave 1 — Independent Dependencies (1/3)
