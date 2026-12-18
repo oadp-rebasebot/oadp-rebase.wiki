@@ -162,7 +162,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
-:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-1)
+:white_check_mark: No open CVE fix PRs
 
 - :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-01)
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-02)
@@ -174,9 +174,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 *OADP Rebase Status: oadp-1.4*
 8/11 repos ready (72%) | 3 error(s) | :mailbox_with_mail: bot triggered 9 times, 18 opened prs, 18 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
-:shield: 1 open CVE fix PR(s)
-  • openshift/velero-plugin-for-legacy-aws #145 — Fix 2 CVEs (CVE-2026-97044, CVE-2026-97047): bump golang.org/x/net to v0.64.0
-    https://github.com/openshift/velero-plugin-for-legacy-aws/pull/145
+:white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 4 — Downstream Controllers (0/1)
