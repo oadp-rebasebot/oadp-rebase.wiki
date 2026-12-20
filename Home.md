@@ -48,7 +48,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [velero #624](https://github.com/openshift/velero/pull/624) Wave 2 · **today**
+> Latest PR: [velero #624](https://github.com/openshift/velero/pull/624) Wave 2 · **1 day ago**
 
 - :construction: [Wave 1 — Independent Dependencies (1/3)](Rebase-Status-oadp-1.7#construction-wave-1--independent-dependencies-13)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.7#construction-wave-2--velero-integration-01)
@@ -93,7 +93,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-operator #2578](https://github.com/openshift/oadp-operator/pull/2578) Wave 3 · **2 days ago**
+> Latest PR: [oadp-operator #2578](https://github.com/openshift/oadp-operator/pull/2578) Wave 3 · **3 days ago**
 
 - :construction: [Wave 3 — Plugins and Operator (4/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-47)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
@@ -160,7 +160,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-1)
 
-> Latest PR: [openshift-velero-plugin #523](https://github.com/openshift/openshift-velero-plugin/pull/523) Wave 4 · **today**
+> Latest PR: [openshift-velero-plugin #523](https://github.com/openshift/openshift-velero-plugin/pull/523) Wave 4 · **1 day ago**
 
 - :construction: [Wave 5 — Final Dependents (0/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-02)
 
