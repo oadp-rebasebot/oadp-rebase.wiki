@@ -154,21 +154,33 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-11/11 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+11/11 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 0 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
-:white_check_mark: No open CVE fix PRs
+:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-1)
 
+> Latest PR: [oadp-cli #298](https://github.com/migtools/oadp-cli/pull/298) Wave 5 · **today**
+
+
+**Open rebase PRs:**
+
+- [oadp-cli #298](https://github.com/migtools/oadp-cli/pull/298) — Wave 5 (2026-12-21)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.4*
-11/11 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+11/11 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 0 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
-:white_check_mark: No open CVE fix PRs
+:shield: 1 open CVE fix PR(s)
+  • migtools/oadp-cli #298 — fix(deps): Fix CVE-2026-97044
+    https://github.com/migtools/oadp-cli/pull/298
+
+:memo: Open rebase PRs:
+  • oadp-cli #298 — Wave 5 (2026-12-21)
+    https://github.com/migtools/oadp-cli/pull/298
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
