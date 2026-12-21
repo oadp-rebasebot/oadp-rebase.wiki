@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-12-21 19:09 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-21 20:12 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **8/19 repos ready (42%)** | 15 errors
 
@@ -24,10 +24,10 @@ _Generated 2026-12-21 19:09 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-dev](https://github.com/migtools/kopia/tree/oadp-dev) | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-dev) | ✅ | [1.26.0](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | ✅ | [2026-12-21](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/konflux.Dockerfile) |
 
 **filebrowser**
-- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
-- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
 - :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
+- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
+- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :x: upstream https://github.com/filebrowser/filebrowser:master has 49 commit(s) not in migtools/filebrowser:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
@@ -59,8 +59,8 @@ _Generated 2026-12-21 19:09 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :x: upstream https://github.com/kubevirt/kubevirt-velero-plugin:main has 16 commit(s) not in migtools/kubevirt-velero-plugin:main
 
 **velero-plugin-for-aws**
-- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/service/s3`: `v1.101.0` → `v1.116.0`
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2`: `v1.41.12` → `v1.48.0`
+- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/service/s3`: `v1.101.0` → `v1.116.0`
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/config`: `v1.32.17` → `v1.33.21`
 - :chart_with_downwards_trend: `github.com/aws/smithy-go`: `v1.27.1` → `v1.28.9`
 - :x: upstream https://github.com/velero-io/velero-plugin-for-aws:main has 4 commit(s) not in openshift/velero-plugin-for-aws:oadp-dev
@@ -228,10 +228,21 @@ _Generated 2026-12-21 19:09 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-plugin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-plugin-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-plugin/tree/rebase-bot-oadp-dev) | — | [1.27](https://github.com/migtools/kubevirt-datamover-plugin/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-plugin) | 1/2 | — | [2026-12-21](https://quay.io/repository/konveyor/kubevirt-datamover-plugin?tab=tags) | — |
 
 **oadp-must-gather**
-- :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-dev): `ee868ce53043` → `0266bcdeea8f`
+- :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-dev): `ee868ce53043` → `21d9d57b7b5b`
   - [`f4a86e0ca2b3`](https://github.com/migtools/oadp-non-admin/commit/f4a86e0ca2b38ceb488aa8235d4349f623a33a92) Validate NonAdminBackupStorageLocation credentials before syncing
   - [`65f3f32e76f6`](https://github.com/migtools/oadp-non-admin/commit/65f3f32e76f62f3360a8e3288f65dc2339a1b888) Address review: require static keys, effective spec, secret updates
   - [`0266bcdeea8f`](https://github.com/migtools/oadp-non-admin/commit/0266bcdeea8f369fa58219b40075479cd285ab2b) Merge pull request #405 from shubham-pampattiwar/fix/nabsl-credential-validation
+  - [`6b9a3929ec31`](https://github.com/migtools/oadp-non-admin/commit/6b9a3929ec31be9acf04ec5327a86140e020e654) RFE-9751: Add non-admin backup schedules
+  - [`cd27f4cf2a55`](https://github.com/migtools/oadp-non-admin/commit/cd27f4cf2a55975af9fbcc81837a69bf812d75d7) RFE-9751: Harden NonAdminSchedule ownership, naming, and validation
+  - [`d9cf6c18cc62`](https://github.com/migtools/oadp-non-admin/commit/d9cf6c18cc627df05ba76534677667d3c584c326) RFE-9751: Reap schedule child NonAdminBackups independent of the schedule
+  - [`8daad68f4a91`](https://github.com/migtools/oadp-non-admin/commit/8daad68f4a91f75dd0ad5a22ed2c8a23c2467a03) RFE-9751: Handle schedules without a tenant storage location
+  - [`4dabb99e016d`](https://github.com/migtools/oadp-non-admin/commit/4dabb99e016d61a92dbe6d0918768aa57e793ca6) RFE-9751: Reap pre-Created schedule children on confirmed backup deletion
+  - [`bf41cec9b85f`](https://github.com/migtools/oadp-non-admin/commit/bf41cec9b85fb168ec1108075256b5b28719cc12) RFE-9751: Add NonAdminSchedule naming convention examples
+  - [`7a9f33e2920e`](https://github.com/migtools/oadp-non-admin/commit/7a9f33e2920e44d73b47b37aba56191ece6008a4) RFE-9751: Address review of NonAdminSchedule controller
+  - [`d950d4c57be0`](https://github.com/migtools/oadp-non-admin/commit/d950d4c57be0dc1b77bc98f875a16cd0ec4f866e) RFE-9751: Adapt NonAdminSchedule to velero-io import path and Velero 1.19
+  - [`e7884e42ec42`](https://github.com/migtools/oadp-non-admin/commit/e7884e42ec42f4ea8bfd96aa020aeb8efd4d4328) RFE-9751: Sync bundled Velero CRDs via update-velero-manifests
+  - [`27ad1fa52ecd`](https://github.com/migtools/oadp-non-admin/commit/27ad1fa52ecd3b943120f1b89209fe258056fa43) RFE-9751: Address review feedback on NonAdminSchedule
+  - [`21d9d57b7b5b`](https://github.com/migtools/oadp-non-admin/commit/21d9d57b7b5b7d09bf88e71efc4672c24c192364) Merge pull request #385 from shubham-pampattiwar/rfe-9751-nonadminschedule
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d4ae74be1c9a` → `d312bf9379dd`
   - [`5232502708a8`](https://github.com/openshift/oadp-operator/commit/5232502708a89ba130609bd8d269c5a6b88ecf0d) docs: add design proposal for AllNamespaces install mode
   - [`58f36a79624b`](https://github.com/openshift/oadp-operator/commit/58f36a79624b71cc93dd18e813e372fa2e627a44) docs: present channels and packages as open delivery options
@@ -806,10 +817,21 @@ _Generated 2026-12-21 19:09 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`9484815ab194`](https://github.com/migtools/kopia/commit/9484815ab194b4a62dc24d0ab643e523c6c250b6) Merge pull request #49 from redhat-chai-bot/add-PrasadJoshi12-owners-kopia
 
 **oadp-cli**
-- :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-dev): `ee868ce53043` → `0266bcdeea8f`
+- :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-dev): `ee868ce53043` → `21d9d57b7b5b`
   - [`f4a86e0ca2b3`](https://github.com/migtools/oadp-non-admin/commit/f4a86e0ca2b38ceb488aa8235d4349f623a33a92) Validate NonAdminBackupStorageLocation credentials before syncing
   - [`65f3f32e76f6`](https://github.com/migtools/oadp-non-admin/commit/65f3f32e76f62f3360a8e3288f65dc2339a1b888) Address review: require static keys, effective spec, secret updates
   - [`0266bcdeea8f`](https://github.com/migtools/oadp-non-admin/commit/0266bcdeea8f369fa58219b40075479cd285ab2b) Merge pull request #405 from shubham-pampattiwar/fix/nabsl-credential-validation
+  - [`6b9a3929ec31`](https://github.com/migtools/oadp-non-admin/commit/6b9a3929ec31be9acf04ec5327a86140e020e654) RFE-9751: Add non-admin backup schedules
+  - [`cd27f4cf2a55`](https://github.com/migtools/oadp-non-admin/commit/cd27f4cf2a55975af9fbcc81837a69bf812d75d7) RFE-9751: Harden NonAdminSchedule ownership, naming, and validation
+  - [`d9cf6c18cc62`](https://github.com/migtools/oadp-non-admin/commit/d9cf6c18cc627df05ba76534677667d3c584c326) RFE-9751: Reap schedule child NonAdminBackups independent of the schedule
+  - [`8daad68f4a91`](https://github.com/migtools/oadp-non-admin/commit/8daad68f4a91f75dd0ad5a22ed2c8a23c2467a03) RFE-9751: Handle schedules without a tenant storage location
+  - [`4dabb99e016d`](https://github.com/migtools/oadp-non-admin/commit/4dabb99e016d61a92dbe6d0918768aa57e793ca6) RFE-9751: Reap pre-Created schedule children on confirmed backup deletion
+  - [`bf41cec9b85f`](https://github.com/migtools/oadp-non-admin/commit/bf41cec9b85fb168ec1108075256b5b28719cc12) RFE-9751: Add NonAdminSchedule naming convention examples
+  - [`7a9f33e2920e`](https://github.com/migtools/oadp-non-admin/commit/7a9f33e2920e44d73b47b37aba56191ece6008a4) RFE-9751: Address review of NonAdminSchedule controller
+  - [`d950d4c57be0`](https://github.com/migtools/oadp-non-admin/commit/d950d4c57be0dc1b77bc98f875a16cd0ec4f866e) RFE-9751: Adapt NonAdminSchedule to velero-io import path and Velero 1.19
+  - [`e7884e42ec42`](https://github.com/migtools/oadp-non-admin/commit/e7884e42ec42f4ea8bfd96aa020aeb8efd4d4328) RFE-9751: Sync bundled Velero CRDs via update-velero-manifests
+  - [`27ad1fa52ecd`](https://github.com/migtools/oadp-non-admin/commit/27ad1fa52ecd3b943120f1b89209fe258056fa43) RFE-9751: Address review feedback on NonAdminSchedule
+  - [`21d9d57b7b5b`](https://github.com/migtools/oadp-non-admin/commit/21d9d57b7b5b7d09bf88e71efc4672c24c192364) Merge pull request #385 from shubham-pampattiwar/rfe-9751-nonadminschedule
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d4ae74be1c9a` → `d312bf9379dd`
   - [`5232502708a8`](https://github.com/openshift/oadp-operator/commit/5232502708a89ba130609bd8d269c5a6b88ecf0d) docs: add design proposal for AllNamespaces install mode
   - [`58f36a79624b`](https://github.com/openshift/oadp-operator/commit/58f36a79624b71cc93dd18e813e372fa2e627a44) docs: present channels and packages as open delivery options
