@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-12-21 14:12 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-21 15:11 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **8/19 repos ready (42%)** | 15 errors
 
@@ -25,9 +25,9 @@ _Generated 2026-12-21 14:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 **filebrowser**
 - :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
-- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
 - :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
+- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :x: upstream https://github.com/filebrowser/filebrowser:master has 49 commit(s) not in migtools/filebrowser:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
@@ -60,9 +60,9 @@ _Generated 2026-12-21 14:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 **velero-plugin-for-aws**
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2`: `v1.41.12` → `v1.48.0`
+- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/config`: `v1.32.17` → `v1.33.21`
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/service/s3`: `v1.101.0` → `v1.116.0`
 - :chart_with_downwards_trend: `github.com/aws/smithy-go`: `v1.27.1` → `v1.28.9`
-- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/config`: `v1.32.17` → `v1.33.21`
 - :x: upstream https://github.com/velero-io/velero-plugin-for-aws:main has 4 commit(s) not in openshift/velero-plugin-for-aws:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
@@ -82,27 +82,135 @@ _Generated 2026-12-21 14:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | — | [1.27](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 1/1 | — | [2026-12-21](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.27](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `173acb6f5b10` → `5e0ee42b01d8`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `173acb6f5b10` → `d312bf9379dd`
+  - [`5232502708a8`](https://github.com/openshift/oadp-operator/commit/5232502708a89ba130609bd8d269c5a6b88ecf0d) docs: add design proposal for AllNamespaces install mode
+  - [`58f36a79624b`](https://github.com/openshift/oadp-operator/commit/58f36a79624b71cc93dd18e813e372fa2e627a44) docs: present channels and packages as open delivery options
+  - [`c195387cf5f5`](https://github.com/openshift/oadp-operator/commit/c195387cf5f51c9ecdf7d4c3cf4ed077837adaf6) docs: simplify plan — AllNamespaces as install mode only
+  - [`3bd49f077831`](https://github.com/openshift/oadp-operator/commit/3bd49f077831147712519adc946e19159326d213) docs: merge CSV change into build infra phase
+  - [`4d9cb4feef32`](https://github.com/openshift/oadp-operator/commit/4d9cb4feef32ba5ea6afd90edcda2c1903fd69e3) docs: commit to channel approach, add upgrade path rationale
+  - [`ba0713e845e9`](https://github.com/openshift/oadp-operator/commit/ba0713e845e9a10db029bd872cac7a3079c1f404) docs: add deploy+CI phase before test scenarios
+  - [`d1c375657dce`](https://github.com/openshift/oadp-operator/commit/d1c375657dcef902307933db4fe62fcf56e831eb) docs: address CodeRabbit review feedback
+  - [`87b287e3b333`](https://github.com/openshift/oadp-operator/commit/87b287e3b333608eadab2e09d4a34b0f0b8d0ee1) docs: rewrite plan for single-CSV approach
+  - [`b6360a25e938`](https://github.com/openshift/oadp-operator/commit/b6360a25e9380ec4b9b0f3735d95b69efe0de4b1) docs: incorporate review feedback and dual-mode test results
+  - [`a3469b153fb4`](https://github.com/openshift/oadp-operator/commit/a3469b153fb44d3ecad2d4938701d3824b1c43a6) docs: add Phase 3 for AllNamespaces install e2e tests
+  - [`ec5bcde1abac`](https://github.com/openshift/oadp-operator/commit/ec5bcde1abacc793f287e9246eef40f5c2531a7b) docs: tighten design doc structure and clarity
+  - [`f25f758aa0ca`](https://github.com/openshift/oadp-operator/commit/f25f758aa0ca12d0be38b6ac56ba6ae4cdacea64) docs: expand background with OLMv0/OLMv1 context and improve readability
+  - [`91357ab5a3d1`](https://github.com/openshift/oadp-operator/commit/91357ab5a3d1c8c32e1d5fe7fb30d02f4d9d1221) docs: add sources and address unsupported claims in design doc
+  - [`94a45aa00984`](https://github.com/openshift/oadp-operator/commit/94a45aa0098414c1c5fd780c0d6d37fc0634ff3a) docs: correct WATCH_NAMESPACE approach based on SDK and OLM research
+  - [`daa2d3f31565`](https://github.com/openshift/oadp-operator/commit/daa2d3f315655b261c45c0b43ca366d43e69a97f) feat: add OPERATOR_NAMESPACE env var and Go fallback for AllNamespaces mode
+  - [`da1ca8e57143`](https://github.com/openshift/oadp-operator/commit/da1ca8e571436ff86d7852c98519d59012281758) docs: update validation with confirmed AllNamespaces test results
+  - [`b70795687575`](https://github.com/openshift/oadp-operator/commit/b70795687575d2fee7b867d23d6b8de69900262a) chore: revert implementation files, keep only design doc
+  - [`1057f4e82572`](https://github.com/openshift/oadp-operator/commit/1057f4e8257259f3adc3388aa99b504d739883c1) docs: update Future Enhancements — OPERATOR_NAMESPACE already implemented
+  - [`b00dc815aa9e`](https://github.com/openshift/oadp-operator/commit/b00dc815aa9e7495c60fde63cf4a455e1ca9dab3) docs: move multi-tenant Velero from Non-Goals to Future Considerations
+  - [`0f73e412e778`](https://github.com/openshift/oadp-operator/commit/0f73e412e7786065e52eb9304610dc088ea7ca0a) docs: expand design for multi-tenant DPA support
+  - [`7b49bf08eefc`](https://github.com/openshift/oadp-operator/commit/7b49bf08eefcb7a6e243b025c5bf9909e8c40f3e) docs: present both AllNamespaces install paths in Phase 2
+  - [`f147dae22c4e`](https://github.com/openshift/oadp-operator/commit/f147dae22c4e7cb32e00e4a5437e07b75d2c7a41) docs: record Change 5 velero RBAC design and live verification
+  - [`2f798ca03f3a`](https://github.com/openshift/oadp-operator/commit/2f798ca03f3aa351e3424281832bd7cb8c3c59a1) docs: update commit references after history cleanup
+  - [`e6e8d3a3c614`](https://github.com/openshift/oadp-operator/commit/e6e8d3a3c6141cee80a5bf83c73e5ae30503f189) docs: update Change 5 commit reference to PR branch
+  - [`8d978cf64082`](https://github.com/openshift/oadp-operator/commit/8d978cf6408209011f61a9f01a71f4d85683a207) docs: correct OLMv1 framing and add v0/v1 concept comparison diagrams
+  - [`aef0d58647c8`](https://github.com/openshift/oadp-operator/commit/aef0d58647c8fa4b8296d60b8794aaffe336a79b) docs: record mutex removal, review fixes, and CI results
+  - [`8080e7bcddd3`](https://github.com/openshift/oadp-operator/commit/8080e7bcddd3fb3aeab7b47b05906f30b680d042) docs: record AllNamespaces CI jobs passing on PR 2488
+  - [`43f11b255b0e`](https://github.com/openshift/oadp-operator/commit/43f11b255b0e5df983d605f0e1f92d6a51824dac) docs: record CI evidence chain for the AllNamespaces install
+  - [`91f3e07f5392`](https://github.com/openshift/oadp-operator/commit/91f3e07f5392c0f8890cee01f51095cb2868e014) Add OLMv1 timeline and install-mode wiring docs
+  - [`41c93293938e`](https://github.com/openshift/oadp-operator/commit/41c93293938e574635917f3105fb70c945d57898) docs: add AllNamespaces-only upgrade failure analysis
+  - [`9b06e2458452`](https://github.com/openshift/oadp-operator/commit/9b06e24584524424ac96bf3294642099ac16fdf2) docs: record dual-mode 1.7 validation
+  - [`8b065776d2fe`](https://github.com/openshift/oadp-operator/commit/8b065776d2febb32abe60cca760764f5710bc66f) docs: rewrite AllNamespaces design for dual-mode multi-tenancy
+  - [`fb6b3dbf2b4b`](https://github.com/openshift/oadp-operator/commit/fb6b3dbf2b4be0033ebaf80de51a13d76741e747) docs: scope tenant allowlist to all three OADP CRDs
+  - [`e0d2736a3281`](https://github.com/openshift/oadp-operator/commit/e0d2736a32819b49dced6ba1a423ca225495dd76) docs: adopt reviewer feedback on AllNamespaces design
+  - [`b921294efdbe`](https://github.com/openshift/oadp-operator/commit/b921294efdbe5cadd02857b592775e201f0a6874) docs: add tenant trust model and CVE-2026-133354 reference; sync design with implementation
+  - [`0d724302093a`](https://github.com/openshift/oadp-operator/commit/0d724302093a8ac71776a24c34bc310a5014811f) docs: record live verification of tenant boundary behavior
+  - [`d2663f2416ea`](https://github.com/openshift/oadp-operator/commit/d2663f2416eafccd225944a5bd3183bd637eeddc) docs: fix mermaid diagrams that fail to render on GitHub
+  - [`3fde879b0c68`](https://github.com/openshift/oadp-operator/commit/3fde879b0c68840c7de466e4333c1edc0b45b6fa) docs: add mermaid diagrams to tenant boundary layer and security sections
+  - [`ef5a14c052fb`](https://github.com/openshift/oadp-operator/commit/ef5a14c052fb34f102665cc258c55e0df67bfc8e) docs: scope CloudStorage bucket-ownership diagram to tenant namespaces
+  - [`be847cc6fa4b`](https://github.com/openshift/oadp-operator/commit/be847cc6fa4b724117b595cabfe44b33128d8281) docs: design-doc coherence pass — invariants, structure, new diagrams
+  - [`e3f2cda8da07`](https://github.com/openshift/oadp-operator/commit/e3f2cda8da07f29a79b5902f9f469e3bfd8e4602) docs: explain WATCH_NAMESPACE vs OPERATOR_NAMESPACE; add reading path
+  - [`2081ed15c733`](https://github.com/openshift/oadp-operator/commit/2081ed15c733bbe411ea16475fe0e1dd7bb66a88) docs: draft slim v2 design with linked annexes (new dir, unpushed)
+  - [`2dbca0838bf2`](https://github.com/openshift/oadp-operator/commit/2dbca0838bf246b9db4708409a03b1010596b928) docs: move all diagrams into the v2 working set
+  - [`ab4a7cb04638`](https://github.com/openshift/oadp-operator/commit/ab4a7cb04638a0edd7b8251c641f64a9e0061de5) docs: v2 design — navigation block, pillar diagram, pillar sections
+  - [`96c755a89a2f`](https://github.com/openshift/oadp-operator/commit/96c755a89a2f1e052d8b6b378a2884597f594abf) docs: caption the four allowlist diagrams in §4
+  - [`b3490ee902b8`](https://github.com/openshift/oadp-operator/commit/b3490ee902b8ba15cc07f3dfe92be4b98449b422) docs: rewrite design doc as narrative; wire four-doc corpus
+  - [`f58322c808c3`](https://github.com/openshift/oadp-operator/commit/f58322c808c3488f2723192acb7b99f4bd442c9f) docs(allnamespaces): rewrite v2 design as five-pillar narrative; drop glossary
+  - [`5807cfd997de`](https://github.com/openshift/oadp-operator/commit/5807cfd997de3d9c7d24ef6e4a654bfe3b37a5af) docs(allnamespaces): measure cache scoping alternatives; live-verify split client
   - [`b763715d7d6f`](https://github.com/openshift/oadp-operator/commit/b763715d7d6f482f5833a2c39b91a47fecdaa5f7) Only reconcile OADP CRs in the operator namespace
   - [`eb2ef60547cf`](https://github.com/openshift/oadp-operator/commit/eb2ef60547cf8ed46570d6638dabb74f6941be9b) Add non-admin backup schedules user documentation
+  - [`6203bd419f7d`](https://github.com/openshift/oadp-operator/commit/6203bd419f7d0281abdcbaf5328c15d71f85466f) docs(allnamespaces): all optional operands are operator-namespace-only
+  - [`5686cfce7298`](https://github.com/openshift/oadp-operator/commit/5686cfce7298e14a805e842c02e45fa0911b61c5) docs(allnamespaces): archive v1 design and OLM transition timeline
+  - [`3775e4f13356`](https://github.com/openshift/oadp-operator/commit/3775e4f1335604821fa1ac84cf88c2c1efac5097) docs(allnamespaces): flatten corpus — v2 promoted to parent
+  - [`67fc2d29cf44`](https://github.com/openshift/oadp-operator/commit/67fc2d29cf4465dfe42daae2552e3d7cbac1bc83) docs(allnamespaces): address shubham's two doc nits
   - [`d4ae74be1c9a`](https://github.com/openshift/oadp-operator/commit/d4ae74be1c9a52bfe6c091b4e1b373410125fb0a) Merge pull request #2569 from shubham-pampattiwar/fix/dpt-pvc-namespace
   - [`55dd06a04c67`](https://github.com/openshift/oadp-operator/commit/55dd06a04c670b9cded0fc4c56b4f4f8101f1e7f) Sync NAC CRDs for Velero 1.19 fields
   - [`eeff4ac490b7`](https://github.com/openshift/oadp-operator/commit/eeff4ac490b76e67a6f23be435475519b334b7e1) Merge pull request #2573 from shubham-pampattiwar/nonadmin-schedule-manifests-1.19
+  - [`4a2461c325b3`](https://github.com/openshift/oadp-operator/commit/4a2461c325b3abd7413deb3922b2d9be7f2ce743) docs(allnamespaces): state the tenant credential rule explicitly
   - [`2754fc2adee9`](https://github.com/openshift/oadp-operator/commit/2754fc2adee98b7d2b04a71cc3a25b47da436d03) Merge pull request #2571 from shubham-pampattiwar/nonadmin-schedule-user-docs
   - [`e2c2dadcedcb`](https://github.com/openshift/oadp-operator/commit/e2c2dadcedcb4f0ebfefa6b76e18095f4bb9fb48) Add volumeattributesclasses to restore resource priorities
   - [`5e0ee42b01d8`](https://github.com/openshift/oadp-operator/commit/5e0ee42b01d8bd7c5f48ff9b59ae7e5d09e46b6a) Merge pull request #2579 from redhat-chai-bot/oadp-operator-add-volumeattributesclasses-restore-priority
+  - [`d312bf9379dd`](https://github.com/openshift/oadp-operator/commit/d312bf9379ddf3c3717aec1dc4fa197305f91cbe) Merge pull request #2371 from Joeavaikath/worktree-allnamespaces-plan
 - :x: no ci-operator config for branch oadp-dev in openshift/release
 
 **openshift-velero-plugin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `173acb6f5b10` → `5e0ee42b01d8`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `173acb6f5b10` → `d312bf9379dd`
+  - [`5232502708a8`](https://github.com/openshift/oadp-operator/commit/5232502708a89ba130609bd8d269c5a6b88ecf0d) docs: add design proposal for AllNamespaces install mode
+  - [`58f36a79624b`](https://github.com/openshift/oadp-operator/commit/58f36a79624b71cc93dd18e813e372fa2e627a44) docs: present channels and packages as open delivery options
+  - [`c195387cf5f5`](https://github.com/openshift/oadp-operator/commit/c195387cf5f51c9ecdf7d4c3cf4ed077837adaf6) docs: simplify plan — AllNamespaces as install mode only
+  - [`3bd49f077831`](https://github.com/openshift/oadp-operator/commit/3bd49f077831147712519adc946e19159326d213) docs: merge CSV change into build infra phase
+  - [`4d9cb4feef32`](https://github.com/openshift/oadp-operator/commit/4d9cb4feef32ba5ea6afd90edcda2c1903fd69e3) docs: commit to channel approach, add upgrade path rationale
+  - [`ba0713e845e9`](https://github.com/openshift/oadp-operator/commit/ba0713e845e9a10db029bd872cac7a3079c1f404) docs: add deploy+CI phase before test scenarios
+  - [`d1c375657dce`](https://github.com/openshift/oadp-operator/commit/d1c375657dcef902307933db4fe62fcf56e831eb) docs: address CodeRabbit review feedback
+  - [`87b287e3b333`](https://github.com/openshift/oadp-operator/commit/87b287e3b333608eadab2e09d4a34b0f0b8d0ee1) docs: rewrite plan for single-CSV approach
+  - [`b6360a25e938`](https://github.com/openshift/oadp-operator/commit/b6360a25e9380ec4b9b0f3735d95b69efe0de4b1) docs: incorporate review feedback and dual-mode test results
+  - [`a3469b153fb4`](https://github.com/openshift/oadp-operator/commit/a3469b153fb44d3ecad2d4938701d3824b1c43a6) docs: add Phase 3 for AllNamespaces install e2e tests
+  - [`ec5bcde1abac`](https://github.com/openshift/oadp-operator/commit/ec5bcde1abacc793f287e9246eef40f5c2531a7b) docs: tighten design doc structure and clarity
+  - [`f25f758aa0ca`](https://github.com/openshift/oadp-operator/commit/f25f758aa0ca12d0be38b6ac56ba6ae4cdacea64) docs: expand background with OLMv0/OLMv1 context and improve readability
+  - [`91357ab5a3d1`](https://github.com/openshift/oadp-operator/commit/91357ab5a3d1c8c32e1d5fe7fb30d02f4d9d1221) docs: add sources and address unsupported claims in design doc
+  - [`94a45aa00984`](https://github.com/openshift/oadp-operator/commit/94a45aa0098414c1c5fd780c0d6d37fc0634ff3a) docs: correct WATCH_NAMESPACE approach based on SDK and OLM research
+  - [`daa2d3f31565`](https://github.com/openshift/oadp-operator/commit/daa2d3f315655b261c45c0b43ca366d43e69a97f) feat: add OPERATOR_NAMESPACE env var and Go fallback for AllNamespaces mode
+  - [`da1ca8e57143`](https://github.com/openshift/oadp-operator/commit/da1ca8e571436ff86d7852c98519d59012281758) docs: update validation with confirmed AllNamespaces test results
+  - [`b70795687575`](https://github.com/openshift/oadp-operator/commit/b70795687575d2fee7b867d23d6b8de69900262a) chore: revert implementation files, keep only design doc
+  - [`1057f4e82572`](https://github.com/openshift/oadp-operator/commit/1057f4e8257259f3adc3388aa99b504d739883c1) docs: update Future Enhancements — OPERATOR_NAMESPACE already implemented
+  - [`b00dc815aa9e`](https://github.com/openshift/oadp-operator/commit/b00dc815aa9e7495c60fde63cf4a455e1ca9dab3) docs: move multi-tenant Velero from Non-Goals to Future Considerations
+  - [`0f73e412e778`](https://github.com/openshift/oadp-operator/commit/0f73e412e7786065e52eb9304610dc088ea7ca0a) docs: expand design for multi-tenant DPA support
+  - [`7b49bf08eefc`](https://github.com/openshift/oadp-operator/commit/7b49bf08eefcb7a6e243b025c5bf9909e8c40f3e) docs: present both AllNamespaces install paths in Phase 2
+  - [`f147dae22c4e`](https://github.com/openshift/oadp-operator/commit/f147dae22c4e7cb32e00e4a5437e07b75d2c7a41) docs: record Change 5 velero RBAC design and live verification
+  - [`2f798ca03f3a`](https://github.com/openshift/oadp-operator/commit/2f798ca03f3aa351e3424281832bd7cb8c3c59a1) docs: update commit references after history cleanup
+  - [`e6e8d3a3c614`](https://github.com/openshift/oadp-operator/commit/e6e8d3a3c6141cee80a5bf83c73e5ae30503f189) docs: update Change 5 commit reference to PR branch
+  - [`8d978cf64082`](https://github.com/openshift/oadp-operator/commit/8d978cf6408209011f61a9f01a71f4d85683a207) docs: correct OLMv1 framing and add v0/v1 concept comparison diagrams
+  - [`aef0d58647c8`](https://github.com/openshift/oadp-operator/commit/aef0d58647c8fa4b8296d60b8794aaffe336a79b) docs: record mutex removal, review fixes, and CI results
+  - [`8080e7bcddd3`](https://github.com/openshift/oadp-operator/commit/8080e7bcddd3fb3aeab7b47b05906f30b680d042) docs: record AllNamespaces CI jobs passing on PR 2488
+  - [`43f11b255b0e`](https://github.com/openshift/oadp-operator/commit/43f11b255b0e5df983d605f0e1f92d6a51824dac) docs: record CI evidence chain for the AllNamespaces install
+  - [`91f3e07f5392`](https://github.com/openshift/oadp-operator/commit/91f3e07f5392c0f8890cee01f51095cb2868e014) Add OLMv1 timeline and install-mode wiring docs
+  - [`41c93293938e`](https://github.com/openshift/oadp-operator/commit/41c93293938e574635917f3105fb70c945d57898) docs: add AllNamespaces-only upgrade failure analysis
+  - [`9b06e2458452`](https://github.com/openshift/oadp-operator/commit/9b06e24584524424ac96bf3294642099ac16fdf2) docs: record dual-mode 1.7 validation
+  - [`8b065776d2fe`](https://github.com/openshift/oadp-operator/commit/8b065776d2febb32abe60cca760764f5710bc66f) docs: rewrite AllNamespaces design for dual-mode multi-tenancy
+  - [`fb6b3dbf2b4b`](https://github.com/openshift/oadp-operator/commit/fb6b3dbf2b4be0033ebaf80de51a13d76741e747) docs: scope tenant allowlist to all three OADP CRDs
+  - [`e0d2736a3281`](https://github.com/openshift/oadp-operator/commit/e0d2736a32819b49dced6ba1a423ca225495dd76) docs: adopt reviewer feedback on AllNamespaces design
+  - [`b921294efdbe`](https://github.com/openshift/oadp-operator/commit/b921294efdbe5cadd02857b592775e201f0a6874) docs: add tenant trust model and CVE-2026-133354 reference; sync design with implementation
+  - [`0d724302093a`](https://github.com/openshift/oadp-operator/commit/0d724302093a8ac71776a24c34bc310a5014811f) docs: record live verification of tenant boundary behavior
+  - [`d2663f2416ea`](https://github.com/openshift/oadp-operator/commit/d2663f2416eafccd225944a5bd3183bd637eeddc) docs: fix mermaid diagrams that fail to render on GitHub
+  - [`3fde879b0c68`](https://github.com/openshift/oadp-operator/commit/3fde879b0c68840c7de466e4333c1edc0b45b6fa) docs: add mermaid diagrams to tenant boundary layer and security sections
+  - [`ef5a14c052fb`](https://github.com/openshift/oadp-operator/commit/ef5a14c052fb34f102665cc258c55e0df67bfc8e) docs: scope CloudStorage bucket-ownership diagram to tenant namespaces
+  - [`be847cc6fa4b`](https://github.com/openshift/oadp-operator/commit/be847cc6fa4b724117b595cabfe44b33128d8281) docs: design-doc coherence pass — invariants, structure, new diagrams
+  - [`e3f2cda8da07`](https://github.com/openshift/oadp-operator/commit/e3f2cda8da07f29a79b5902f9f469e3bfd8e4602) docs: explain WATCH_NAMESPACE vs OPERATOR_NAMESPACE; add reading path
+  - [`2081ed15c733`](https://github.com/openshift/oadp-operator/commit/2081ed15c733bbe411ea16475fe0e1dd7bb66a88) docs: draft slim v2 design with linked annexes (new dir, unpushed)
+  - [`2dbca0838bf2`](https://github.com/openshift/oadp-operator/commit/2dbca0838bf246b9db4708409a03b1010596b928) docs: move all diagrams into the v2 working set
+  - [`ab4a7cb04638`](https://github.com/openshift/oadp-operator/commit/ab4a7cb04638a0edd7b8251c641f64a9e0061de5) docs: v2 design — navigation block, pillar diagram, pillar sections
+  - [`96c755a89a2f`](https://github.com/openshift/oadp-operator/commit/96c755a89a2f1e052d8b6b378a2884597f594abf) docs: caption the four allowlist diagrams in §4
+  - [`b3490ee902b8`](https://github.com/openshift/oadp-operator/commit/b3490ee902b8ba15cc07f3dfe92be4b98449b422) docs: rewrite design doc as narrative; wire four-doc corpus
+  - [`f58322c808c3`](https://github.com/openshift/oadp-operator/commit/f58322c808c3488f2723192acb7b99f4bd442c9f) docs(allnamespaces): rewrite v2 design as five-pillar narrative; drop glossary
+  - [`5807cfd997de`](https://github.com/openshift/oadp-operator/commit/5807cfd997de3d9c7d24ef6e4a654bfe3b37a5af) docs(allnamespaces): measure cache scoping alternatives; live-verify split client
   - [`b763715d7d6f`](https://github.com/openshift/oadp-operator/commit/b763715d7d6f482f5833a2c39b91a47fecdaa5f7) Only reconcile OADP CRs in the operator namespace
   - [`eb2ef60547cf`](https://github.com/openshift/oadp-operator/commit/eb2ef60547cf8ed46570d6638dabb74f6941be9b) Add non-admin backup schedules user documentation
+  - [`6203bd419f7d`](https://github.com/openshift/oadp-operator/commit/6203bd419f7d0281abdcbaf5328c15d71f85466f) docs(allnamespaces): all optional operands are operator-namespace-only
+  - [`5686cfce7298`](https://github.com/openshift/oadp-operator/commit/5686cfce7298e14a805e842c02e45fa0911b61c5) docs(allnamespaces): archive v1 design and OLM transition timeline
+  - [`3775e4f13356`](https://github.com/openshift/oadp-operator/commit/3775e4f1335604821fa1ac84cf88c2c1efac5097) docs(allnamespaces): flatten corpus — v2 promoted to parent
+  - [`67fc2d29cf44`](https://github.com/openshift/oadp-operator/commit/67fc2d29cf4465dfe42daae2552e3d7cbac1bc83) docs(allnamespaces): address shubham's two doc nits
   - [`d4ae74be1c9a`](https://github.com/openshift/oadp-operator/commit/d4ae74be1c9a52bfe6c091b4e1b373410125fb0a) Merge pull request #2569 from shubham-pampattiwar/fix/dpt-pvc-namespace
   - [`55dd06a04c67`](https://github.com/openshift/oadp-operator/commit/55dd06a04c670b9cded0fc4c56b4f4f8101f1e7f) Sync NAC CRDs for Velero 1.19 fields
   - [`eeff4ac490b7`](https://github.com/openshift/oadp-operator/commit/eeff4ac490b76e67a6f23be435475519b334b7e1) Merge pull request #2573 from shubham-pampattiwar/nonadmin-schedule-manifests-1.19
+  - [`4a2461c325b3`](https://github.com/openshift/oadp-operator/commit/4a2461c325b3abd7413deb3922b2d9be7f2ce743) docs(allnamespaces): state the tenant credential rule explicitly
   - [`2754fc2adee9`](https://github.com/openshift/oadp-operator/commit/2754fc2adee98b7d2b04a71cc3a25b47da436d03) Merge pull request #2571 from shubham-pampattiwar/nonadmin-schedule-user-docs
   - [`e2c2dadcedcb`](https://github.com/openshift/oadp-operator/commit/e2c2dadcedcb4f0ebfefa6b76e18095f4bb9fb48) Add volumeattributesclasses to restore resource priorities
   - [`5e0ee42b01d8`](https://github.com/openshift/oadp-operator/commit/5e0ee42b01d8bd7c5f48ff9b59ae7e5d09e46b6a) Merge pull request #2579 from redhat-chai-bot/oadp-operator-add-volumeattributesclasses-restore-priority
+  - [`d312bf9379dd`](https://github.com/openshift/oadp-operator/commit/d312bf9379ddf3c3717aec1dc4fa197305f91cbe) Merge pull request #2371 from Joeavaikath/worktree-allnamespaces-plan
 
 **oadp-vm-file-restore**
 
@@ -120,13 +228,67 @@ _Generated 2026-12-21 14:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-plugin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-plugin-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-plugin/tree/rebase-bot-oadp-dev) | — | [1.27](https://github.com/migtools/kubevirt-datamover-plugin/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-plugin) | 1/2 | — | [2026-12-21](https://quay.io/repository/konveyor/kubevirt-datamover-plugin?tab=tags) | — |
 
 **oadp-must-gather**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d4ae74be1c9a` → `5e0ee42b01d8`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d4ae74be1c9a` → `d312bf9379dd`
+  - [`5232502708a8`](https://github.com/openshift/oadp-operator/commit/5232502708a89ba130609bd8d269c5a6b88ecf0d) docs: add design proposal for AllNamespaces install mode
+  - [`58f36a79624b`](https://github.com/openshift/oadp-operator/commit/58f36a79624b71cc93dd18e813e372fa2e627a44) docs: present channels and packages as open delivery options
+  - [`c195387cf5f5`](https://github.com/openshift/oadp-operator/commit/c195387cf5f51c9ecdf7d4c3cf4ed077837adaf6) docs: simplify plan — AllNamespaces as install mode only
+  - [`3bd49f077831`](https://github.com/openshift/oadp-operator/commit/3bd49f077831147712519adc946e19159326d213) docs: merge CSV change into build infra phase
+  - [`4d9cb4feef32`](https://github.com/openshift/oadp-operator/commit/4d9cb4feef32ba5ea6afd90edcda2c1903fd69e3) docs: commit to channel approach, add upgrade path rationale
+  - [`ba0713e845e9`](https://github.com/openshift/oadp-operator/commit/ba0713e845e9a10db029bd872cac7a3079c1f404) docs: add deploy+CI phase before test scenarios
+  - [`d1c375657dce`](https://github.com/openshift/oadp-operator/commit/d1c375657dcef902307933db4fe62fcf56e831eb) docs: address CodeRabbit review feedback
+  - [`87b287e3b333`](https://github.com/openshift/oadp-operator/commit/87b287e3b333608eadab2e09d4a34b0f0b8d0ee1) docs: rewrite plan for single-CSV approach
+  - [`b6360a25e938`](https://github.com/openshift/oadp-operator/commit/b6360a25e9380ec4b9b0f3735d95b69efe0de4b1) docs: incorporate review feedback and dual-mode test results
+  - [`a3469b153fb4`](https://github.com/openshift/oadp-operator/commit/a3469b153fb44d3ecad2d4938701d3824b1c43a6) docs: add Phase 3 for AllNamespaces install e2e tests
+  - [`ec5bcde1abac`](https://github.com/openshift/oadp-operator/commit/ec5bcde1abacc793f287e9246eef40f5c2531a7b) docs: tighten design doc structure and clarity
+  - [`f25f758aa0ca`](https://github.com/openshift/oadp-operator/commit/f25f758aa0ca12d0be38b6ac56ba6ae4cdacea64) docs: expand background with OLMv0/OLMv1 context and improve readability
+  - [`91357ab5a3d1`](https://github.com/openshift/oadp-operator/commit/91357ab5a3d1c8c32e1d5fe7fb30d02f4d9d1221) docs: add sources and address unsupported claims in design doc
+  - [`94a45aa00984`](https://github.com/openshift/oadp-operator/commit/94a45aa0098414c1c5fd780c0d6d37fc0634ff3a) docs: correct WATCH_NAMESPACE approach based on SDK and OLM research
+  - [`daa2d3f31565`](https://github.com/openshift/oadp-operator/commit/daa2d3f315655b261c45c0b43ca366d43e69a97f) feat: add OPERATOR_NAMESPACE env var and Go fallback for AllNamespaces mode
+  - [`da1ca8e57143`](https://github.com/openshift/oadp-operator/commit/da1ca8e571436ff86d7852c98519d59012281758) docs: update validation with confirmed AllNamespaces test results
+  - [`b70795687575`](https://github.com/openshift/oadp-operator/commit/b70795687575d2fee7b867d23d6b8de69900262a) chore: revert implementation files, keep only design doc
+  - [`1057f4e82572`](https://github.com/openshift/oadp-operator/commit/1057f4e8257259f3adc3388aa99b504d739883c1) docs: update Future Enhancements — OPERATOR_NAMESPACE already implemented
+  - [`b00dc815aa9e`](https://github.com/openshift/oadp-operator/commit/b00dc815aa9e7495c60fde63cf4a455e1ca9dab3) docs: move multi-tenant Velero from Non-Goals to Future Considerations
+  - [`0f73e412e778`](https://github.com/openshift/oadp-operator/commit/0f73e412e7786065e52eb9304610dc088ea7ca0a) docs: expand design for multi-tenant DPA support
+  - [`7b49bf08eefc`](https://github.com/openshift/oadp-operator/commit/7b49bf08eefcb7a6e243b025c5bf9909e8c40f3e) docs: present both AllNamespaces install paths in Phase 2
+  - [`f147dae22c4e`](https://github.com/openshift/oadp-operator/commit/f147dae22c4e7cb32e00e4a5437e07b75d2c7a41) docs: record Change 5 velero RBAC design and live verification
+  - [`2f798ca03f3a`](https://github.com/openshift/oadp-operator/commit/2f798ca03f3aa351e3424281832bd7cb8c3c59a1) docs: update commit references after history cleanup
+  - [`e6e8d3a3c614`](https://github.com/openshift/oadp-operator/commit/e6e8d3a3c6141cee80a5bf83c73e5ae30503f189) docs: update Change 5 commit reference to PR branch
+  - [`8d978cf64082`](https://github.com/openshift/oadp-operator/commit/8d978cf6408209011f61a9f01a71f4d85683a207) docs: correct OLMv1 framing and add v0/v1 concept comparison diagrams
+  - [`aef0d58647c8`](https://github.com/openshift/oadp-operator/commit/aef0d58647c8fa4b8296d60b8794aaffe336a79b) docs: record mutex removal, review fixes, and CI results
+  - [`8080e7bcddd3`](https://github.com/openshift/oadp-operator/commit/8080e7bcddd3fb3aeab7b47b05906f30b680d042) docs: record AllNamespaces CI jobs passing on PR 2488
+  - [`43f11b255b0e`](https://github.com/openshift/oadp-operator/commit/43f11b255b0e5df983d605f0e1f92d6a51824dac) docs: record CI evidence chain for the AllNamespaces install
+  - [`91f3e07f5392`](https://github.com/openshift/oadp-operator/commit/91f3e07f5392c0f8890cee01f51095cb2868e014) Add OLMv1 timeline and install-mode wiring docs
+  - [`41c93293938e`](https://github.com/openshift/oadp-operator/commit/41c93293938e574635917f3105fb70c945d57898) docs: add AllNamespaces-only upgrade failure analysis
+  - [`9b06e2458452`](https://github.com/openshift/oadp-operator/commit/9b06e24584524424ac96bf3294642099ac16fdf2) docs: record dual-mode 1.7 validation
+  - [`8b065776d2fe`](https://github.com/openshift/oadp-operator/commit/8b065776d2febb32abe60cca760764f5710bc66f) docs: rewrite AllNamespaces design for dual-mode multi-tenancy
+  - [`fb6b3dbf2b4b`](https://github.com/openshift/oadp-operator/commit/fb6b3dbf2b4be0033ebaf80de51a13d76741e747) docs: scope tenant allowlist to all three OADP CRDs
+  - [`e0d2736a3281`](https://github.com/openshift/oadp-operator/commit/e0d2736a32819b49dced6ba1a423ca225495dd76) docs: adopt reviewer feedback on AllNamespaces design
+  - [`b921294efdbe`](https://github.com/openshift/oadp-operator/commit/b921294efdbe5cadd02857b592775e201f0a6874) docs: add tenant trust model and CVE-2026-133354 reference; sync design with implementation
+  - [`0d724302093a`](https://github.com/openshift/oadp-operator/commit/0d724302093a8ac71776a24c34bc310a5014811f) docs: record live verification of tenant boundary behavior
+  - [`d2663f2416ea`](https://github.com/openshift/oadp-operator/commit/d2663f2416eafccd225944a5bd3183bd637eeddc) docs: fix mermaid diagrams that fail to render on GitHub
+  - [`3fde879b0c68`](https://github.com/openshift/oadp-operator/commit/3fde879b0c68840c7de466e4333c1edc0b45b6fa) docs: add mermaid diagrams to tenant boundary layer and security sections
+  - [`ef5a14c052fb`](https://github.com/openshift/oadp-operator/commit/ef5a14c052fb34f102665cc258c55e0df67bfc8e) docs: scope CloudStorage bucket-ownership diagram to tenant namespaces
+  - [`be847cc6fa4b`](https://github.com/openshift/oadp-operator/commit/be847cc6fa4b724117b595cabfe44b33128d8281) docs: design-doc coherence pass — invariants, structure, new diagrams
+  - [`e3f2cda8da07`](https://github.com/openshift/oadp-operator/commit/e3f2cda8da07f29a79b5902f9f469e3bfd8e4602) docs: explain WATCH_NAMESPACE vs OPERATOR_NAMESPACE; add reading path
+  - [`2081ed15c733`](https://github.com/openshift/oadp-operator/commit/2081ed15c733bbe411ea16475fe0e1dd7bb66a88) docs: draft slim v2 design with linked annexes (new dir, unpushed)
+  - [`2dbca0838bf2`](https://github.com/openshift/oadp-operator/commit/2dbca0838bf246b9db4708409a03b1010596b928) docs: move all diagrams into the v2 working set
+  - [`ab4a7cb04638`](https://github.com/openshift/oadp-operator/commit/ab4a7cb04638a0edd7b8251c641f64a9e0061de5) docs: v2 design — navigation block, pillar diagram, pillar sections
+  - [`96c755a89a2f`](https://github.com/openshift/oadp-operator/commit/96c755a89a2f1e052d8b6b378a2884597f594abf) docs: caption the four allowlist diagrams in §4
+  - [`b3490ee902b8`](https://github.com/openshift/oadp-operator/commit/b3490ee902b8ba15cc07f3dfe92be4b98449b422) docs: rewrite design doc as narrative; wire four-doc corpus
+  - [`f58322c808c3`](https://github.com/openshift/oadp-operator/commit/f58322c808c3488f2723192acb7b99f4bd442c9f) docs(allnamespaces): rewrite v2 design as five-pillar narrative; drop glossary
+  - [`5807cfd997de`](https://github.com/openshift/oadp-operator/commit/5807cfd997de3d9c7d24ef6e4a654bfe3b37a5af) docs(allnamespaces): measure cache scoping alternatives; live-verify split client
   - [`eb2ef60547cf`](https://github.com/openshift/oadp-operator/commit/eb2ef60547cf8ed46570d6638dabb74f6941be9b) Add non-admin backup schedules user documentation
+  - [`6203bd419f7d`](https://github.com/openshift/oadp-operator/commit/6203bd419f7d0281abdcbaf5328c15d71f85466f) docs(allnamespaces): all optional operands are operator-namespace-only
+  - [`5686cfce7298`](https://github.com/openshift/oadp-operator/commit/5686cfce7298e14a805e842c02e45fa0911b61c5) docs(allnamespaces): archive v1 design and OLM transition timeline
+  - [`3775e4f13356`](https://github.com/openshift/oadp-operator/commit/3775e4f1335604821fa1ac84cf88c2c1efac5097) docs(allnamespaces): flatten corpus — v2 promoted to parent
+  - [`67fc2d29cf44`](https://github.com/openshift/oadp-operator/commit/67fc2d29cf4465dfe42daae2552e3d7cbac1bc83) docs(allnamespaces): address shubham's two doc nits
   - [`55dd06a04c67`](https://github.com/openshift/oadp-operator/commit/55dd06a04c670b9cded0fc4c56b4f4f8101f1e7f) Sync NAC CRDs for Velero 1.19 fields
   - [`eeff4ac490b7`](https://github.com/openshift/oadp-operator/commit/eeff4ac490b76e67a6f23be435475519b334b7e1) Merge pull request #2573 from shubham-pampattiwar/nonadmin-schedule-manifests-1.19
+  - [`4a2461c325b3`](https://github.com/openshift/oadp-operator/commit/4a2461c325b3abd7413deb3922b2d9be7f2ce743) docs(allnamespaces): state the tenant credential rule explicitly
   - [`2754fc2adee9`](https://github.com/openshift/oadp-operator/commit/2754fc2adee98b7d2b04a71cc3a25b47da436d03) Merge pull request #2571 from shubham-pampattiwar/nonadmin-schedule-user-docs
   - [`e2c2dadcedcb`](https://github.com/openshift/oadp-operator/commit/e2c2dadcedcb4f0ebfefa6b76e18095f4bb9fb48) Add volumeattributesclasses to restore resource priorities
   - [`5e0ee42b01d8`](https://github.com/openshift/oadp-operator/commit/5e0ee42b01d8bd7c5f48ff9b59ae7e5d09e46b6a) Merge pull request #2579 from redhat-chai-bot/oadp-operator-add-volumeattributesclasses-restore-priority
+  - [`d312bf9379dd`](https://github.com/openshift/oadp-operator/commit/d312bf9379ddf3c3717aec1dc4fa197305f91cbe) Merge pull request #2371 from Joeavaikath/worktree-allnamespaces-plan
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `56ba9c6f9c7f` → `ae5f22326f18`
   - [`2d152b9b847c`](https://github.com/openshift/velero/commit/2d152b9b847c0c8550338af7bf936430b5007bdf) Warn when the volume data backed up by snapshot is not restored
   - [`67e2cf42ea30`](https://github.com/openshift/velero/commit/67e2cf42ea304f353580d03060307e72573c48af) Return on the in-place restore pre-flight failure of an existing pod
@@ -640,13 +802,67 @@ _Generated 2026-12-21 14:12 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`9484815ab194`](https://github.com/migtools/kopia/commit/9484815ab194b4a62dc24d0ab643e523c6c250b6) Merge pull request #49 from redhat-chai-bot/add-PrasadJoshi12-owners-kopia
 
 **oadp-cli**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d4ae74be1c9a` → `5e0ee42b01d8`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d4ae74be1c9a` → `d312bf9379dd`
+  - [`5232502708a8`](https://github.com/openshift/oadp-operator/commit/5232502708a89ba130609bd8d269c5a6b88ecf0d) docs: add design proposal for AllNamespaces install mode
+  - [`58f36a79624b`](https://github.com/openshift/oadp-operator/commit/58f36a79624b71cc93dd18e813e372fa2e627a44) docs: present channels and packages as open delivery options
+  - [`c195387cf5f5`](https://github.com/openshift/oadp-operator/commit/c195387cf5f51c9ecdf7d4c3cf4ed077837adaf6) docs: simplify plan — AllNamespaces as install mode only
+  - [`3bd49f077831`](https://github.com/openshift/oadp-operator/commit/3bd49f077831147712519adc946e19159326d213) docs: merge CSV change into build infra phase
+  - [`4d9cb4feef32`](https://github.com/openshift/oadp-operator/commit/4d9cb4feef32ba5ea6afd90edcda2c1903fd69e3) docs: commit to channel approach, add upgrade path rationale
+  - [`ba0713e845e9`](https://github.com/openshift/oadp-operator/commit/ba0713e845e9a10db029bd872cac7a3079c1f404) docs: add deploy+CI phase before test scenarios
+  - [`d1c375657dce`](https://github.com/openshift/oadp-operator/commit/d1c375657dcef902307933db4fe62fcf56e831eb) docs: address CodeRabbit review feedback
+  - [`87b287e3b333`](https://github.com/openshift/oadp-operator/commit/87b287e3b333608eadab2e09d4a34b0f0b8d0ee1) docs: rewrite plan for single-CSV approach
+  - [`b6360a25e938`](https://github.com/openshift/oadp-operator/commit/b6360a25e9380ec4b9b0f3735d95b69efe0de4b1) docs: incorporate review feedback and dual-mode test results
+  - [`a3469b153fb4`](https://github.com/openshift/oadp-operator/commit/a3469b153fb44d3ecad2d4938701d3824b1c43a6) docs: add Phase 3 for AllNamespaces install e2e tests
+  - [`ec5bcde1abac`](https://github.com/openshift/oadp-operator/commit/ec5bcde1abacc793f287e9246eef40f5c2531a7b) docs: tighten design doc structure and clarity
+  - [`f25f758aa0ca`](https://github.com/openshift/oadp-operator/commit/f25f758aa0ca12d0be38b6ac56ba6ae4cdacea64) docs: expand background with OLMv0/OLMv1 context and improve readability
+  - [`91357ab5a3d1`](https://github.com/openshift/oadp-operator/commit/91357ab5a3d1c8c32e1d5fe7fb30d02f4d9d1221) docs: add sources and address unsupported claims in design doc
+  - [`94a45aa00984`](https://github.com/openshift/oadp-operator/commit/94a45aa0098414c1c5fd780c0d6d37fc0634ff3a) docs: correct WATCH_NAMESPACE approach based on SDK and OLM research
+  - [`daa2d3f31565`](https://github.com/openshift/oadp-operator/commit/daa2d3f315655b261c45c0b43ca366d43e69a97f) feat: add OPERATOR_NAMESPACE env var and Go fallback for AllNamespaces mode
+  - [`da1ca8e57143`](https://github.com/openshift/oadp-operator/commit/da1ca8e571436ff86d7852c98519d59012281758) docs: update validation with confirmed AllNamespaces test results
+  - [`b70795687575`](https://github.com/openshift/oadp-operator/commit/b70795687575d2fee7b867d23d6b8de69900262a) chore: revert implementation files, keep only design doc
+  - [`1057f4e82572`](https://github.com/openshift/oadp-operator/commit/1057f4e8257259f3adc3388aa99b504d739883c1) docs: update Future Enhancements — OPERATOR_NAMESPACE already implemented
+  - [`b00dc815aa9e`](https://github.com/openshift/oadp-operator/commit/b00dc815aa9e7495c60fde63cf4a455e1ca9dab3) docs: move multi-tenant Velero from Non-Goals to Future Considerations
+  - [`0f73e412e778`](https://github.com/openshift/oadp-operator/commit/0f73e412e7786065e52eb9304610dc088ea7ca0a) docs: expand design for multi-tenant DPA support
+  - [`7b49bf08eefc`](https://github.com/openshift/oadp-operator/commit/7b49bf08eefcb7a6e243b025c5bf9909e8c40f3e) docs: present both AllNamespaces install paths in Phase 2
+  - [`f147dae22c4e`](https://github.com/openshift/oadp-operator/commit/f147dae22c4e7cb32e00e4a5437e07b75d2c7a41) docs: record Change 5 velero RBAC design and live verification
+  - [`2f798ca03f3a`](https://github.com/openshift/oadp-operator/commit/2f798ca03f3aa351e3424281832bd7cb8c3c59a1) docs: update commit references after history cleanup
+  - [`e6e8d3a3c614`](https://github.com/openshift/oadp-operator/commit/e6e8d3a3c6141cee80a5bf83c73e5ae30503f189) docs: update Change 5 commit reference to PR branch
+  - [`8d978cf64082`](https://github.com/openshift/oadp-operator/commit/8d978cf6408209011f61a9f01a71f4d85683a207) docs: correct OLMv1 framing and add v0/v1 concept comparison diagrams
+  - [`aef0d58647c8`](https://github.com/openshift/oadp-operator/commit/aef0d58647c8fa4b8296d60b8794aaffe336a79b) docs: record mutex removal, review fixes, and CI results
+  - [`8080e7bcddd3`](https://github.com/openshift/oadp-operator/commit/8080e7bcddd3fb3aeab7b47b05906f30b680d042) docs: record AllNamespaces CI jobs passing on PR 2488
+  - [`43f11b255b0e`](https://github.com/openshift/oadp-operator/commit/43f11b255b0e5df983d605f0e1f92d6a51824dac) docs: record CI evidence chain for the AllNamespaces install
+  - [`91f3e07f5392`](https://github.com/openshift/oadp-operator/commit/91f3e07f5392c0f8890cee01f51095cb2868e014) Add OLMv1 timeline and install-mode wiring docs
+  - [`41c93293938e`](https://github.com/openshift/oadp-operator/commit/41c93293938e574635917f3105fb70c945d57898) docs: add AllNamespaces-only upgrade failure analysis
+  - [`9b06e2458452`](https://github.com/openshift/oadp-operator/commit/9b06e24584524424ac96bf3294642099ac16fdf2) docs: record dual-mode 1.7 validation
+  - [`8b065776d2fe`](https://github.com/openshift/oadp-operator/commit/8b065776d2febb32abe60cca760764f5710bc66f) docs: rewrite AllNamespaces design for dual-mode multi-tenancy
+  - [`fb6b3dbf2b4b`](https://github.com/openshift/oadp-operator/commit/fb6b3dbf2b4be0033ebaf80de51a13d76741e747) docs: scope tenant allowlist to all three OADP CRDs
+  - [`e0d2736a3281`](https://github.com/openshift/oadp-operator/commit/e0d2736a32819b49dced6ba1a423ca225495dd76) docs: adopt reviewer feedback on AllNamespaces design
+  - [`b921294efdbe`](https://github.com/openshift/oadp-operator/commit/b921294efdbe5cadd02857b592775e201f0a6874) docs: add tenant trust model and CVE-2026-133354 reference; sync design with implementation
+  - [`0d724302093a`](https://github.com/openshift/oadp-operator/commit/0d724302093a8ac71776a24c34bc310a5014811f) docs: record live verification of tenant boundary behavior
+  - [`d2663f2416ea`](https://github.com/openshift/oadp-operator/commit/d2663f2416eafccd225944a5bd3183bd637eeddc) docs: fix mermaid diagrams that fail to render on GitHub
+  - [`3fde879b0c68`](https://github.com/openshift/oadp-operator/commit/3fde879b0c68840c7de466e4333c1edc0b45b6fa) docs: add mermaid diagrams to tenant boundary layer and security sections
+  - [`ef5a14c052fb`](https://github.com/openshift/oadp-operator/commit/ef5a14c052fb34f102665cc258c55e0df67bfc8e) docs: scope CloudStorage bucket-ownership diagram to tenant namespaces
+  - [`be847cc6fa4b`](https://github.com/openshift/oadp-operator/commit/be847cc6fa4b724117b595cabfe44b33128d8281) docs: design-doc coherence pass — invariants, structure, new diagrams
+  - [`e3f2cda8da07`](https://github.com/openshift/oadp-operator/commit/e3f2cda8da07f29a79b5902f9f469e3bfd8e4602) docs: explain WATCH_NAMESPACE vs OPERATOR_NAMESPACE; add reading path
+  - [`2081ed15c733`](https://github.com/openshift/oadp-operator/commit/2081ed15c733bbe411ea16475fe0e1dd7bb66a88) docs: draft slim v2 design with linked annexes (new dir, unpushed)
+  - [`2dbca0838bf2`](https://github.com/openshift/oadp-operator/commit/2dbca0838bf246b9db4708409a03b1010596b928) docs: move all diagrams into the v2 working set
+  - [`ab4a7cb04638`](https://github.com/openshift/oadp-operator/commit/ab4a7cb04638a0edd7b8251c641f64a9e0061de5) docs: v2 design — navigation block, pillar diagram, pillar sections
+  - [`96c755a89a2f`](https://github.com/openshift/oadp-operator/commit/96c755a89a2f1e052d8b6b378a2884597f594abf) docs: caption the four allowlist diagrams in §4
+  - [`b3490ee902b8`](https://github.com/openshift/oadp-operator/commit/b3490ee902b8ba15cc07f3dfe92be4b98449b422) docs: rewrite design doc as narrative; wire four-doc corpus
+  - [`f58322c808c3`](https://github.com/openshift/oadp-operator/commit/f58322c808c3488f2723192acb7b99f4bd442c9f) docs(allnamespaces): rewrite v2 design as five-pillar narrative; drop glossary
+  - [`5807cfd997de`](https://github.com/openshift/oadp-operator/commit/5807cfd997de3d9c7d24ef6e4a654bfe3b37a5af) docs(allnamespaces): measure cache scoping alternatives; live-verify split client
   - [`eb2ef60547cf`](https://github.com/openshift/oadp-operator/commit/eb2ef60547cf8ed46570d6638dabb74f6941be9b) Add non-admin backup schedules user documentation
+  - [`6203bd419f7d`](https://github.com/openshift/oadp-operator/commit/6203bd419f7d0281abdcbaf5328c15d71f85466f) docs(allnamespaces): all optional operands are operator-namespace-only
+  - [`5686cfce7298`](https://github.com/openshift/oadp-operator/commit/5686cfce7298e14a805e842c02e45fa0911b61c5) docs(allnamespaces): archive v1 design and OLM transition timeline
+  - [`3775e4f13356`](https://github.com/openshift/oadp-operator/commit/3775e4f1335604821fa1ac84cf88c2c1efac5097) docs(allnamespaces): flatten corpus — v2 promoted to parent
+  - [`67fc2d29cf44`](https://github.com/openshift/oadp-operator/commit/67fc2d29cf4465dfe42daae2552e3d7cbac1bc83) docs(allnamespaces): address shubham's two doc nits
   - [`55dd06a04c67`](https://github.com/openshift/oadp-operator/commit/55dd06a04c670b9cded0fc4c56b4f4f8101f1e7f) Sync NAC CRDs for Velero 1.19 fields
   - [`eeff4ac490b7`](https://github.com/openshift/oadp-operator/commit/eeff4ac490b76e67a6f23be435475519b334b7e1) Merge pull request #2573 from shubham-pampattiwar/nonadmin-schedule-manifests-1.19
+  - [`4a2461c325b3`](https://github.com/openshift/oadp-operator/commit/4a2461c325b3abd7413deb3922b2d9be7f2ce743) docs(allnamespaces): state the tenant credential rule explicitly
   - [`2754fc2adee9`](https://github.com/openshift/oadp-operator/commit/2754fc2adee98b7d2b04a71cc3a25b47da436d03) Merge pull request #2571 from shubham-pampattiwar/nonadmin-schedule-user-docs
   - [`e2c2dadcedcb`](https://github.com/openshift/oadp-operator/commit/e2c2dadcedcb4f0ebfefa6b76e18095f4bb9fb48) Add volumeattributesclasses to restore resource priorities
   - [`5e0ee42b01d8`](https://github.com/openshift/oadp-operator/commit/5e0ee42b01d8bd7c5f48ff9b59ae7e5d09e46b6a) Merge pull request #2579 from redhat-chai-bot/oadp-operator-add-volumeattributesclasses-restore-priority
+  - [`d312bf9379dd`](https://github.com/openshift/oadp-operator/commit/d312bf9379ddf3c3717aec1dc4fa197305f91cbe) Merge pull request #2371 from Joeavaikath/worktree-allnamespaces-plan
 
 **kubevirt-datamover-plugin**
 - :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-dev): `bb0379ade768` → `98bb1532dc5f`
