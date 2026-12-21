@@ -154,35 +154,21 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-10/11 repos ready (90%) | 1 error(s) | :mailbox_with_mail: bot triggered 11 times, 22 opened prs, 21 merged prs
+11/11 repos ready (100%) | :mailbox_with_mail: bot triggered 11 times, 22 opened prs, 22 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-cli #297](https://github.com/migtools/oadp-cli/pull/297) Wave 5 · **today**
-
-- :construction: [Wave 5 — Final Dependents (1/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-12)
-
-**Open rebase PRs:**
-
-- [oadp-cli #297](https://github.com/migtools/oadp-cli/pull/297) — Wave 5 (2026-12-21)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.4*
-10/11 repos ready (90%) | 1 error(s) | :mailbox_with_mail: bot triggered 11 times, 22 opened prs, 21 merged prs
+11/11 repos ready (100%) | :mailbox_with_mail: bot triggered 11 times, 22 opened prs, 22 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
 :white_check_mark: No open CVE fix PRs
-
-:construction: Waves needing attention:
-  • Wave 5 — Final Dependents (1/2)
-
-:memo: Open rebase PRs:
-  • oadp-cli #297 — Wave 5 (2026-12-21)
-    https://github.com/migtools/oadp-cli/pull/297
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
@@ -219,6 +205,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 | Date | Score | Triggered | Opened | Merged |
 |------|-------|-----------|--------|--------|
+| 2026-12-21 | 11/11 repos ready (100%) | 11 | 22 | 22 |
 | 2026-10-23 | 11/11 repos ready (100%) | 18 | 38 | 36 |
 | 2026-08-14 | 11/11 repos ready (100%) | 1 | 1 | 1 |
 | 2026-08-13 | 11/11 repos ready (100%) | 2 | 1 | 1 |
