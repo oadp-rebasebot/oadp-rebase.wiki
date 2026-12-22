@@ -87,22 +87,20 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-3/18 repos ready (16%) | 16 error(s) | :mailbox_with_mail: bot triggered 7 times, 28 opened prs, 26 merged prs
+4/18 repos ready (22%) | 15 error(s) | :mailbox_with_mail: bot triggered 7 times, 28 opened prs, 27 merged prs
 
 :construction: Velero `v1.18.5` — 6/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-1)
 
-> Latest PR: [velero #627](https://github.com/openshift/velero/pull/627) Wave 2 · **today**
+> Latest PR: [oadp-operator #2585](https://github.com/openshift/oadp-operator/pull/2585) Wave 3 · **today**
 
-- :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
 
 **Open rebase PRs:**
 
-- [velero #627](https://github.com/openshift/velero/pull/627) — Wave 2 (2026-12-22)
 - [oadp-operator #2585](https://github.com/openshift/oadp-operator/pull/2585) — Wave 3 (2026-12-22)
 
 <details>
@@ -110,21 +108,18 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-3/18 repos ready (16%) | 16 error(s) | :mailbox_with_mail: bot triggered 7 times, 28 opened prs, 26 merged prs
+4/18 repos ready (22%) | 15 error(s) | :mailbox_with_mail: bot triggered 7 times, 28 opened prs, 27 merged prs
 :construction: Velero v1.18.5 — 6/14 repos aligned
 :shield: 1 open CVE fix PR(s)
   • openshift/oadp-operator #2585 — fix(deps): Fix CVE-2026-97044
     https://github.com/openshift/oadp-operator/pull/2585
 
 :construction: Waves needing attention:
-  • Wave 2 — Velero Integration (0/1)
   • Wave 3 — Plugins and Operator (0/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (0/3)
 
 :memo: Open rebase PRs:
-  • velero #627 — Wave 2 (2026-12-22)
-    https://github.com/openshift/velero/pull/627
   • oadp-operator #2585 — Wave 3 (2026-12-22)
     https://github.com/openshift/oadp-operator/pull/2585
 
