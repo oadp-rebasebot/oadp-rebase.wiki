@@ -87,48 +87,35 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-9/18 repos ready (50%) | 10 error(s) | :mailbox_with_mail: bot triggered 6 times, 20 opened prs, 18 merged prs
+7/18 repos ready (38%) | 12 error(s) | :mailbox_with_mail: bot triggered 6 times, 20 opened prs, 20 merged prs
 
 :construction: Velero `v1.18.5` — 6/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
-:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-2)
+:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-1)
 
-> Latest PR: [kopia #79](https://github.com/migtools/kopia/pull/79) Wave 1 · **today**
-
+- :construction: [Wave 1 — Independent Dependencies (2/3)](Rebase-Status-oadp-1.6#construction-wave-1--independent-dependencies-23)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
-- :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
+- :construction: [Wave 3 — Plugins and Operator (5/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-57)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
-
-**Open rebase PRs:**
-
-- [kopia #79](https://github.com/migtools/kopia/pull/79) — Wave 1 (2026-12-22)
-- [filebrowser #72](https://github.com/migtools/filebrowser/pull/72) — Wave 1 (2026-12-22)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-9/18 repos ready (50%) | 10 error(s) | :mailbox_with_mail: bot triggered 6 times, 20 opened prs, 18 merged prs
+7/18 repos ready (38%) | 12 error(s) | :mailbox_with_mail: bot triggered 6 times, 20 opened prs, 20 merged prs
 :construction: Velero v1.18.5 — 6/14 repos aligned
-:shield: 2 open CVE fix PR(s)
-  • migtools/kopia #79 — fix(deps): Fix CVE-2026-97044
-    https://github.com/migtools/kopia/pull/79
-  • migtools/filebrowser #72 — fix(deps): Fix CVE-2026-97044
-    https://github.com/migtools/filebrowser/pull/72
+:shield: 1 open CVE fix PR(s)
+  • migtools/oadp-vmdp #55 — fix(deps): bump golang.org/x/net to v0.64.0 (CVE-2026-97044)
+    https://github.com/migtools/oadp-vmdp/pull/55
 
 :construction: Waves needing attention:
+  • Wave 1 — Independent Dependencies (2/3)
   • Wave 2 — Velero Integration (0/1)
-  • Wave 3 — Plugins and Operator (6/7)
+  • Wave 3 — Plugins and Operator (5/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (0/3)
-
-:memo: Open rebase PRs:
-  • kopia #79 — Wave 1 (2026-12-22)
-    https://github.com/migtools/kopia/pull/79
-  • filebrowser #72 — Wave 1 (2026-12-22)
-    https://github.com/migtools/filebrowser/pull/72
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
