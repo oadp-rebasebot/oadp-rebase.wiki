@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-12-22 18:04 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-22 18:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 16 errors
 
@@ -968,17 +968,6 @@ Latest `openshift/velero` commit: `3c04b105b6cb`
   - [`73b13c16347c`](https://github.com/openshift/velero/commit/73b13c16347c63be6212485148f7478756e8447a) Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`3524a59dfccf`](https://github.com/openshift/velero/commit/3524a59dfccfd608d84a627246f94498a1387038) fix(deps): Fix 1 CVEs
   - [`3c04b105b6cb`](https://github.com/openshift/velero/commit/3c04b105b6cbe275f7326325df8cd772a10961ee) Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `47fc4a34751a` → `3617826146f6`
-  - [`c698479f7fda`](https://github.com/migtools/kopia/commit/c698479f7fdaedcd0f884769bf1193e83bf1591d) ci: disable quay binaries push workflow
-  - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6
-  - [`870faaef8bc0`](https://github.com/migtools/kopia/commit/870faaef8bc059aeca12886e30c7b344a0a9b79e) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
-  - [`9582f78fbeb0`](https://github.com/migtools/kopia/commit/9582f78fbeb0635925bad9b049a2c38e374cfc74) Merge pull request #69 from oadp-rebasebot/rebase-bot-oadp-1.6
-  - [`0b8155cc4594`](https://github.com/migtools/kopia/commit/0b8155cc459453bebdc7c23783657c82204ee2f5) Fix 3 CVEs
-  - [`3e62d15b4ad9`](https://github.com/migtools/kopia/commit/3e62d15b4ad99ff69dc013100344bb19a3e611be) Merge pull request #71 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261210-1
-  - [`214a888b4d62`](https://github.com/migtools/kopia/commit/214a888b4d62d9e3f3235fe93532eb63fadaa334) Fix 1 CVEs
-  - [`edc0f1c343b1`](https://github.com/migtools/kopia/commit/edc0f1c343b1238c4ac30c0df150d93195207780) Merge pull request #72 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261211-1
-  - [`d3995c339ce3`](https://github.com/migtools/kopia/commit/d3995c339ce3114540b56859049ed4c778e512e6) fix(deps): Fix 1 CVEs
-  - [`3617826146f6`](https://github.com/migtools/kopia/commit/3617826146f6e12d4312fdf54feaeb197e21a5c1) Merge pull request #79 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261222-1
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `c15f70524d0e` → `3c04b105b6cb`
   - [`0bb356af76ef`](https://github.com/openshift/velero/commit/0bb356af76ef89d10248a7bff0528792728e97eb) Add akarol to OWNERS
   - [`063f21d581fe`](https://github.com/openshift/velero/commit/063f21d581fe71ed5cfdb769f5684d41a1fd4298) Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6
@@ -1114,6 +1103,17 @@ Latest `openshift/velero` commit: `3c04b105b6cb`
   - [`ad8af5afc382`](https://github.com/openshift/restic/commit/ad8af5afc382decd513825d613fdbf871a30a5fb) Merge pull request #84 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261211-1
   - [`a4104553b7f8`](https://github.com/openshift/restic/commit/a4104553b7f800adbf87a50a715143dae94ac48f) fix(deps): Fix 1 CVEs
   - [`fcb3cad26d5d`](https://github.com/openshift/restic/commit/fcb3cad26d5d2c7aa51a4f5b9847f9a7d9e41170) Merge pull request #88 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261222-1
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `47fc4a34751a` → `3617826146f6`
+  - [`c698479f7fda`](https://github.com/migtools/kopia/commit/c698479f7fdaedcd0f884769bf1193e83bf1591d) ci: disable quay binaries push workflow
+  - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6
+  - [`870faaef8bc0`](https://github.com/migtools/kopia/commit/870faaef8bc059aeca12886e30c7b344a0a9b79e) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
+  - [`9582f78fbeb0`](https://github.com/migtools/kopia/commit/9582f78fbeb0635925bad9b049a2c38e374cfc74) Merge pull request #69 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`0b8155cc4594`](https://github.com/migtools/kopia/commit/0b8155cc459453bebdc7c23783657c82204ee2f5) Fix 3 CVEs
+  - [`3e62d15b4ad9`](https://github.com/migtools/kopia/commit/3e62d15b4ad99ff69dc013100344bb19a3e611be) Merge pull request #71 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261210-1
+  - [`214a888b4d62`](https://github.com/migtools/kopia/commit/214a888b4d62d9e3f3235fe93532eb63fadaa334) Fix 1 CVEs
+  - [`edc0f1c343b1`](https://github.com/migtools/kopia/commit/edc0f1c343b1238c4ac30c0df150d93195207780) Merge pull request #72 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261211-1
+  - [`d3995c339ce3`](https://github.com/migtools/kopia/commit/d3995c339ce3114540b56859049ed4c778e512e6) fix(deps): Fix 1 CVEs
+  - [`3617826146f6`](https://github.com/migtools/kopia/commit/3617826146f6e12d4312fdf54feaeb197e21a5c1) Merge pull request #79 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261222-1
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `2367e0fd45af` → `d30394306faa`

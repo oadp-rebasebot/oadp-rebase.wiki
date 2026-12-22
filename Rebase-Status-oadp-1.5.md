@@ -1,8 +1,8 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-12-22 18:05 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-22 18:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
-**13/13 repos ready (100%)**
+**11/13 repos ready (84%)** | 2 errors
 
 ### :white_check_mark: Velero Tag Alignment
 
@@ -60,12 +60,32 @@ Latest `openshift/velero` commit: `837d33b38add`
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-1.5) | — | [1.26.0](https://github.com/migtools/oadp-non-admin/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-non-admin) | 2/2 | — | [2026-12-22](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/oadp-non-admin/blob/oadp-1.5/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.5) | — | [1.26.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 2/2 | — | [2026-12-22](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [golang-builder-v1.26-rhel9](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.5/konflux.Dockerfile) |
 
-## :white_check_mark: Wave 5 — Final Dependents (2/2)
+## :construction: Wave 5 — Final Dependents (0/2)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Upstream | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [oadp-must-gather](https://github.com/openshift/oadp-must-gather/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/oadp-must-gather/tree/rebase-bot-oadp-1.5) | — | [1.26.0](https://github.com/openshift/oadp-must-gather/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-must-gather) | 6/6 | — | [2026-12-22](https://quay.io/repository/konveyor/oadp-must-gather?tab=tags) | [rhel_9_golang_1.26](https://github.com/openshift/oadp-must-gather/blob/oadp-1.5/konflux.Dockerfile) |
-| [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.5) | — | [1.26.0](https://github.com/migtools/oadp-cli/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 4/4 | — | [2026-12-22](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/oadp-cli/blob/oadp-1.5/konflux.Dockerfile) |
+| [oadp-must-gather](https://github.com/openshift/oadp-must-gather/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/oadp-must-gather/tree/rebase-bot-oadp-1.5) | — | [1.26.0](https://github.com/openshift/oadp-must-gather/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-must-gather) | 5/6 | — | [2026-12-22](https://quay.io/repository/konveyor/oadp-must-gather?tab=tags) | [rhel_9_golang_1.26](https://github.com/openshift/oadp-must-gather/blob/oadp-1.5/konflux.Dockerfile) |
+| [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.5) | — | [1.26.0](https://github.com/migtools/oadp-cli/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 3/4 | — | [2026-12-22](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/oadp-cli/blob/oadp-1.5/konflux.Dockerfile) |
+
+**oadp-must-gather**
+- :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.5): `6da07e082634` → `531c5b9f2090`
+  - [`ecda1948db60`](https://github.com/migtools/oadp-non-admin/commit/ecda1948db60f7f6c4f04c2f1d2b964fd289720d) Validate NonAdminBackupStorageLocation credentials before syncing
+  - [`d07023d73483`](https://github.com/migtools/oadp-non-admin/commit/d07023d73483d5a47523a23c3b3c5ad38f775648) Address review: require static keys, effective spec, secret updates
+  - [`6a7c62b52118`](https://github.com/migtools/oadp-non-admin/commit/6a7c62b52118966286ffafd1faf97f813faf0f22) Use vmware-tanzu velero module path on oadp-1.5
+  - [`86a8edb117f6`](https://github.com/migtools/oadp-non-admin/commit/86a8edb117f6ec8a96ab302cd3045a1bc03445f8) Exclude the revive add-constant rule on oadp-1.5
+  - [`de34e07598fa`](https://github.com/migtools/oadp-non-admin/commit/de34e07598fafd7092926ced932bc4414a6da8a5) Satisfy the oadp-1.5 lint rules for the credential validation files
+  - [`bf33494e650f`](https://github.com/migtools/oadp-non-admin/commit/bf33494e650f17d93866ae573a28e5cb4411597b) Reuse the existing config-key constant in the azure validation tests
+  - [`531c5b9f2090`](https://github.com/migtools/oadp-non-admin/commit/531c5b9f2090d1f6d196101768d252d275106660) Merge pull request #409 from openshift-cherrypick-robot/cherry-pick-405-to-oadp-1.5
+
+**oadp-cli**
+- :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.5): `6da07e082634` → `531c5b9f2090`
+  - [`ecda1948db60`](https://github.com/migtools/oadp-non-admin/commit/ecda1948db60f7f6c4f04c2f1d2b964fd289720d) Validate NonAdminBackupStorageLocation credentials before syncing
+  - [`d07023d73483`](https://github.com/migtools/oadp-non-admin/commit/d07023d73483d5a47523a23c3b3c5ad38f775648) Address review: require static keys, effective spec, secret updates
+  - [`6a7c62b52118`](https://github.com/migtools/oadp-non-admin/commit/6a7c62b52118966286ffafd1faf97f813faf0f22) Use vmware-tanzu velero module path on oadp-1.5
+  - [`86a8edb117f6`](https://github.com/migtools/oadp-non-admin/commit/86a8edb117f6ec8a96ab302cd3045a1bc03445f8) Exclude the revive add-constant rule on oadp-1.5
+  - [`de34e07598fa`](https://github.com/migtools/oadp-non-admin/commit/de34e07598fafd7092926ced932bc4414a6da8a5) Satisfy the oadp-1.5 lint rules for the credential validation files
+  - [`bf33494e650f`](https://github.com/migtools/oadp-non-admin/commit/bf33494e650f17d93866ae573a28e5cb4411597b) Reuse the existing config-key constant in the azure validation tests
+  - [`531c5b9f2090`](https://github.com/migtools/oadp-non-admin/commit/531c5b9f2090d1f6d196101768d252d275106660) Merge pull request #409 from openshift-cherrypick-robot/cherry-pick-405-to-oadp-1.5
 
 ---
 
