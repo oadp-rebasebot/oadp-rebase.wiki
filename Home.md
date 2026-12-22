@@ -87,39 +87,29 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-9/18 repos ready (50%) | 10 error(s) | :mailbox_with_mail: bot triggered 6 times, 17 opened prs, 17 merged prs
+10/18 repos ready (55%) | 9 error(s) | :mailbox_with_mail: bot triggered 6 times, 17 opened prs, 17 merged prs
 
-:construction: Velero `v1.18.5` — 5/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
+:construction: Velero `v1.18.5` — 6/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [hypershift-oadp-plugin #349](https://github.com/openshift/hypershift-oadp-plugin/pull/349) Wave 3 · **5 days ago**
-
-- :construction: [Wave 3 — Plugins and Operator (5/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-57)
+- :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
-
-**Open rebase PRs:**
-
-- [hypershift-oadp-plugin #349](https://github.com/openshift/hypershift-oadp-plugin/pull/349) — Wave 3 (2026-12-17)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-9/18 repos ready (50%) | 10 error(s) | :mailbox_with_mail: bot triggered 6 times, 17 opened prs, 17 merged prs
-:construction: Velero v1.18.5 — 5/14 repos aligned
+10/18 repos ready (55%) | 9 error(s) | :mailbox_with_mail: bot triggered 6 times, 17 opened prs, 17 merged prs
+:construction: Velero v1.18.5 — 6/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (5/7)
+  • Wave 3 — Plugins and Operator (6/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (0/3)
-
-:memo: Open rebase PRs:
-  • hypershift-oadp-plugin #349 — Wave 3 (2026-12-17)
-    https://github.com/openshift/hypershift-oadp-plugin/pull/349
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
