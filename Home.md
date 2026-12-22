@@ -87,13 +87,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-3/18 repos ready (16%) | 16 error(s) | :mailbox_with_mail: bot triggered 6 times, 27 opened prs, 21 merged prs
+3/18 repos ready (16%) | 16 error(s) | :mailbox_with_mail: bot triggered 7 times, 28 opened prs, 23 merged prs
 
 :construction: Velero `v1.18.5` — 6/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
-:shield: 6 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-6)
+:shield: 4 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-4)
 
-> Latest PR: [velero-plugin-for-gcp #204](https://github.com/openshift/velero-plugin-for-gcp/pull/204) Wave 3 · **today**
+> Latest PR: [velero #627](https://github.com/openshift/velero/pull/627) Wave 2 · **today**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
@@ -102,33 +102,28 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 **Open rebase PRs:**
 
+- [velero #627](https://github.com/openshift/velero/pull/627) — Wave 2 (2026-12-22)
 - [kubevirt-velero-plugin #125](https://github.com/migtools/kubevirt-velero-plugin/pull/125) — Wave 3 (2026-12-22)
-- [hypershift-oadp-plugin #351](https://github.com/openshift/hypershift-oadp-plugin/pull/351) — Wave 3 (2026-12-22)
 - [oadp-operator #2585](https://github.com/openshift/oadp-operator/pull/2585) — Wave 3 (2026-12-22)
 - [velero-plugin-for-aws #202](https://github.com/openshift/velero-plugin-for-aws/pull/202) — Wave 3 (2026-12-22)
 - [velero-plugin-for-microsoft-azure #205](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/205) — Wave 3 (2026-12-22)
-- [velero-plugin-for-gcp #204](https://github.com/openshift/velero-plugin-for-gcp/pull/204) — Wave 3 (2026-12-22)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-3/18 repos ready (16%) | 16 error(s) | :mailbox_with_mail: bot triggered 6 times, 27 opened prs, 21 merged prs
+3/18 repos ready (16%) | 16 error(s) | :mailbox_with_mail: bot triggered 7 times, 28 opened prs, 23 merged prs
 :construction: Velero v1.18.5 — 6/14 repos aligned
-:shield: 6 open CVE fix PR(s)
+:shield: 4 open CVE fix PR(s)
   • migtools/kubevirt-velero-plugin #125 — fix(deps): Fix CVE-2026-97044
     https://github.com/migtools/kubevirt-velero-plugin/pull/125
-  • openshift/hypershift-oadp-plugin #351 — fix(deps): Fix CVE-2026-85280, CVE-2026-97044
-    https://github.com/openshift/hypershift-oadp-plugin/pull/351
   • openshift/oadp-operator #2585 — fix(deps): Fix CVE-2026-97044
     https://github.com/openshift/oadp-operator/pull/2585
   • openshift/velero-plugin-for-aws #202 — fix(deps): Fix CVE-2026-97044
     https://github.com/openshift/velero-plugin-for-aws/pull/202
   • openshift/velero-plugin-for-microsoft-azure #205 — fix(deps): Fix CVE-2026-78661, CVE-2026-97044
     https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/205
-  • openshift/velero-plugin-for-gcp #204 — fix(deps): Fix CVE-2026-97044
-    https://github.com/openshift/velero-plugin-for-gcp/pull/204
 
 :construction: Waves needing attention:
   • Wave 2 — Velero Integration (0/1)
@@ -137,18 +132,16 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
   • Wave 5 — Final Dependents (0/3)
 
 :memo: Open rebase PRs:
+  • velero #627 — Wave 2 (2026-12-22)
+    https://github.com/openshift/velero/pull/627
   • kubevirt-velero-plugin #125 — Wave 3 (2026-12-22)
     https://github.com/migtools/kubevirt-velero-plugin/pull/125
-  • hypershift-oadp-plugin #351 — Wave 3 (2026-12-22)
-    https://github.com/openshift/hypershift-oadp-plugin/pull/351
   • oadp-operator #2585 — Wave 3 (2026-12-22)
     https://github.com/openshift/oadp-operator/pull/2585
   • velero-plugin-for-aws #202 — Wave 3 (2026-12-22)
     https://github.com/openshift/velero-plugin-for-aws/pull/202
   • velero-plugin-for-microsoft-azure #205 — Wave 3 (2026-12-22)
     https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/205
-  • velero-plugin-for-gcp #204 — Wave 3 (2026-12-22)
-    https://github.com/openshift/velero-plugin-for-gcp/pull/204
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
