@@ -87,11 +87,11 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-3/18 repos ready (16%) | 16 error(s) | :mailbox_with_mail: bot triggered 7 times, 28 opened prs, 25 merged prs
+3/18 repos ready (16%) | 16 error(s) | :mailbox_with_mail: bot triggered 7 times, 28 opened prs, 26 merged prs
 
 :construction: Velero `v1.18.5` — 6/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
-:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-2)
+:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-1)
 
 > Latest PR: [velero #627](https://github.com/openshift/velero/pull/627) Wave 2 · **today**
 
@@ -104,20 +104,17 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 - [velero #627](https://github.com/openshift/velero/pull/627) — Wave 2 (2026-12-22)
 - [oadp-operator #2585](https://github.com/openshift/oadp-operator/pull/2585) — Wave 3 (2026-12-22)
-- [velero-plugin-for-aws #202](https://github.com/openshift/velero-plugin-for-aws/pull/202) — Wave 3 (2026-12-22)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-3/18 repos ready (16%) | 16 error(s) | :mailbox_with_mail: bot triggered 7 times, 28 opened prs, 25 merged prs
+3/18 repos ready (16%) | 16 error(s) | :mailbox_with_mail: bot triggered 7 times, 28 opened prs, 26 merged prs
 :construction: Velero v1.18.5 — 6/14 repos aligned
-:shield: 2 open CVE fix PR(s)
+:shield: 1 open CVE fix PR(s)
   • openshift/oadp-operator #2585 — fix(deps): Fix CVE-2026-97044
     https://github.com/openshift/oadp-operator/pull/2585
-  • openshift/velero-plugin-for-aws #202 — fix(deps): Fix CVE-2026-97044
-    https://github.com/openshift/velero-plugin-for-aws/pull/202
 
 :construction: Waves needing attention:
   • Wave 2 — Velero Integration (0/1)
@@ -130,8 +127,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/openshift/velero/pull/627
   • oadp-operator #2585 — Wave 3 (2026-12-22)
     https://github.com/openshift/oadp-operator/pull/2585
-  • velero-plugin-for-aws #202 — Wave 3 (2026-12-22)
-    https://github.com/openshift/velero-plugin-for-aws/pull/202
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
