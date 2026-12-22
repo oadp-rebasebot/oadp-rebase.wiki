@@ -1,8 +1,8 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-12-22 07:58 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-22 08:05 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
-**10/18 repos ready (55%)** | 9 errors
+**9/18 repos ready (50%)** | 10 errors
 
 ### :construction: Velero Tag Alignment
 
@@ -28,12 +28,11 @@ Latest `openshift/velero` commit: `73b13c16347c`
 | [openshift/velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws) | [`73b13c16347c`](https://github.com/openshift/velero/commit/73b13c16347c) | :white_check_mark: | :white_check_mark: |
 
 
-### :shield: Open CVE Fix PRs (3)
+### :shield: Open CVE Fix PRs (2)
 
 | Repo | PR | Opened |
 | --- | --- | --- |
 | [migtools/kopia](https://github.com/migtools/kopia) | [#79 fix(deps): Fix CVE-2026-97044](https://github.com/migtools/kopia/pull/79) | 2026-12-22 |
-| [openshift/restic](https://github.com/openshift/restic) | [#88 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/restic/pull/88) | 2026-12-22 |
 | [migtools/filebrowser](https://github.com/migtools/filebrowser) | [#72 fix(deps): Fix CVE-2026-97044](https://github.com/migtools/filebrowser/pull/72) | 2026-12-22 |
 
 
@@ -46,11 +45,16 @@ Latest `openshift/velero` commit: `73b13c16347c`
 | [filebrowser](https://github.com/migtools/filebrowser/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v2.63.23](https://github.com/filebrowser/filebrowser/tree/v2.63.23) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-filebrowser-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-filebrowser-oadp-1-6) | [#72](https://github.com/migtools/filebrowser/pull/72) | [✅](https://github.com/oadp-rebasebot/filebrowser/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/migtools/filebrowser/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/filebrowser) | ✅ | ✅ | [2026-12-22](https://quay.io/repository/konveyor/oadp-vmfr-access-filebrowser?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/filebrowser/blob/oadp-1.6/konflux.Dockerfile) |
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-1.6](https://github.com/migtools/kopia/tree/oadp-1.6) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/migtools/oadp-vmdp/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | ✅ | [2026-12-22](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/oadp-vmdp/blob/oadp-1.6/konflux.Dockerfile) |
 
-## :white_check_mark: Wave 2 — Velero Integration (1/1)
+## :construction: Wave 2 — Velero Integration (0/1)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Upstream | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.18.5](https://github.com/velero-io/velero/tree/v1.18.5) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/openshift/velero/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 2/2 | ✅ | [2026-12-22](https://quay.io/repository/konveyor/velero?tab=tags) | [rhel_9_golang_1.26](https://github.com/openshift/velero/blob/oadp-1.6/konflux.Dockerfile) |
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.18.5](https://github.com/velero-io/velero/tree/v1.18.5) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/openshift/velero/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 1/2 | ✅ | [2026-12-22](https://quay.io/repository/konveyor/velero?tab=tags) | [rhel_9_golang_1.26](https://github.com/openshift/velero/blob/oadp-1.6/konflux.Dockerfile) |
+
+**velero**
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `ad8af5afc382` → `fcb3cad26d5d`
+  - [`a4104553b7f8`](https://github.com/openshift/restic/commit/a4104553b7f800adbf87a50a715143dae94ac48f) fix(deps): Fix 1 CVEs
+  - [`fcb3cad26d5d`](https://github.com/openshift/restic/commit/fcb3cad26d5d2c7aa51a4f5b9847f9a7d9e41170) Merge pull request #88 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261222-1
 
 ## :construction: Wave 3 — Plugins and Operator (6/7)
 
@@ -198,7 +202,7 @@ Latest `openshift/velero` commit: `73b13c16347c`
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-1.6) | — | [1.26.0](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-non-admin) | 0/2 | — | [2026-12-22](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.6) | — | [1.26.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/2 | — | [2026-12-22](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-1.6) | — | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-12-22](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/konflux.Dockerfile) |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | — | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-12-22](https://quay.io/repository/konveyor/oadp-vmfr-access-sshd?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.26](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | — | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-12-22](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.26](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-non-admin**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `2d9a5c464972` → `b88665785446`
@@ -1029,13 +1033,15 @@ Latest `openshift/velero` commit: `73b13c16347c`
   - [`2d20c595f054`](https://github.com/openshift/velero/commit/2d20c595f054737bd401510c529f904800b1550d) UPSTREAM: <drop>: reconcile go.mod versions with upstream
   - [`172c77df2f72`](https://github.com/openshift/velero/commit/172c77df2f72f1e39ad9b1c36c2f209a5839e608) UPSTREAM: <drop>: Updating go modules
   - [`73b13c16347c`](https://github.com/openshift/velero/commit/73b13c16347c63be6212485148f7478756e8447a) Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `616512f2dee8` → `ad8af5afc382`
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.6): `616512f2dee8` → `fcb3cad26d5d`
   - [`31e761b3436d`](https://github.com/openshift/restic/commit/31e761b3436d1627e607df3d46dace9e9bd15382) ci: disable upstream tests workflow
   - [`e808d4d5a3b2`](https://github.com/openshift/restic/commit/e808d4d5a3b2033a4163cf7b9b97717fc61c0c2a) Merge pull request #76 from kaovilai/ci/disable-tests-workflow-oadp-1.6
   - [`d8ed74e5fbb5`](https://github.com/openshift/restic/commit/d8ed74e5fbb5320a4e4c6a351e03677269d87e4c) Fix 3 CVEs
   - [`30ea6052087d`](https://github.com/openshift/restic/commit/30ea6052087d2915cc61d6a8622941f063d3768e) Merge pull request #83 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261210-1
   - [`9a6cff94549f`](https://github.com/openshift/restic/commit/9a6cff94549f17ed031b143b427c82a851df511a) Fix 1 CVEs
   - [`ad8af5afc382`](https://github.com/openshift/restic/commit/ad8af5afc382decd513825d613fdbf871a30a5fb) Merge pull request #84 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261211-1
+  - [`a4104553b7f8`](https://github.com/openshift/restic/commit/a4104553b7f800adbf87a50a715143dae94ac48f) fix(deps): Fix 1 CVEs
+  - [`fcb3cad26d5d`](https://github.com/openshift/restic/commit/fcb3cad26d5d2c7aa51a4f5b9847f9a7d9e41170) Merge pull request #88 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261222-1
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `47fc4a34751a` → `edc0f1c343b1`
   - [`c698479f7fda`](https://github.com/migtools/kopia/commit/c698479f7fdaedcd0f884769bf1193e83bf1591d) ci: disable quay binaries push workflow
   - [`f83e62070a5d`](https://github.com/migtools/kopia/commit/f83e62070a5dc7db7b75aa0f571f29bf369012dc) Merge pull request #62 from migtools/ci/disable-quay-push-1.6

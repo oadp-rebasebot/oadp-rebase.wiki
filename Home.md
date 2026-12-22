@@ -87,14 +87,15 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-10/18 repos ready (55%) | 9 error(s) | :mailbox_with_mail: bot triggered 6 times, 20 opened prs, 17 merged prs
+9/18 repos ready (50%) | 10 error(s) | :mailbox_with_mail: bot triggered 6 times, 20 opened prs, 18 merged prs
 
 :construction: Velero `v1.18.5` — 6/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
-:shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-3)
+:shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-2)
 
 > Latest PR: [kopia #79](https://github.com/migtools/kopia/pull/79) Wave 1 · **today**
 
+- :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
@@ -109,17 +110,16 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-10/18 repos ready (55%) | 9 error(s) | :mailbox_with_mail: bot triggered 6 times, 20 opened prs, 17 merged prs
+9/18 repos ready (50%) | 10 error(s) | :mailbox_with_mail: bot triggered 6 times, 20 opened prs, 18 merged prs
 :construction: Velero v1.18.5 — 6/14 repos aligned
-:shield: 3 open CVE fix PR(s)
+:shield: 2 open CVE fix PR(s)
   • migtools/kopia #79 — fix(deps): Fix CVE-2026-97044
     https://github.com/migtools/kopia/pull/79
-  • openshift/restic #88 — fix(deps): Fix CVE-2026-97044
-    https://github.com/openshift/restic/pull/88
   • migtools/filebrowser #72 — fix(deps): Fix CVE-2026-97044
     https://github.com/migtools/filebrowser/pull/72
 
 :construction: Waves needing attention:
+  • Wave 2 — Velero Integration (0/1)
   • Wave 3 — Plugins and Operator (6/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (0/3)
