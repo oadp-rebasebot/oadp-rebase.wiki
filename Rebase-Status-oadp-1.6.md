@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-12-22 08:23 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-22 08:30 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **8/18 repos ready (44%)** | 11 errors
 
@@ -28,7 +28,11 @@ Latest `openshift/velero` commit: `73b13c16347c`
 | [openshift/velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws) | [`73b13c16347c`](https://github.com/openshift/velero/commit/73b13c16347c) | :white_check_mark: | :white_check_mark: |
 
 
-### :white_check_mark: No open CVE fix PRs
+### :shield: Open CVE Fix PRs (1)
+
+| Repo | PR | Opened |
+| --- | --- | --- |
+| [openshift/velero](https://github.com/openshift/velero) | [#626 fix(deps): Fix CVE-2026-97044](https://github.com/openshift/velero/pull/626) | 2026-12-22 |
 
 
 ## :white_check_mark: Wave 1 — Independent Dependencies (3/3)
@@ -44,7 +48,7 @@ Latest `openshift/velero` commit: `73b13c16347c`
 
 | Component | Upstream | Rebase CI | PR | Rebase | Upstream | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.18.5](https://github.com/velero-io/velero/tree/v1.18.5) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/openshift/velero/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 0/2 | ✅ | [2026-12-22](https://quay.io/repository/konveyor/velero?tab=tags) | [rhel_9_golang_1.26](https://github.com/openshift/velero/blob/oadp-1.6/konflux.Dockerfile) |
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.18.5](https://github.com/velero-io/velero/tree/v1.18.5) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6) | [#626](https://github.com/openshift/velero/pull/626) | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.6) | ✅ | [1.26.0](https://github.com/openshift/velero/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 0/2 | ✅ | [2026-12-22](https://quay.io/repository/konveyor/velero?tab=tags) | [rhel_9_golang_1.26](https://github.com/openshift/velero/blob/oadp-1.6/konflux.Dockerfile) |
 
 **velero**
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `edc0f1c343b1` → `3617826146f6`
