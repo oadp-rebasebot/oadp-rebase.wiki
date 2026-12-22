@@ -87,13 +87,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-4/18 repos ready (22%) | 15 error(s) | :mailbox_with_mail: bot triggered 9 times, 33 opened prs, 27 merged prs
+4/18 repos ready (22%) | 15 error(s) | :mailbox_with_mail: bot triggered 10 times, 34 opened prs, 27 merged prs
 
 :construction: Velero `v1.18.5` — 6/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-1)
 
-> Latest PR: [velero-plugin-for-aws #203](https://github.com/openshift/velero-plugin-for-aws/pull/203) Wave 3 · **today**
+> Latest PR: [velero-plugin-for-legacy-aws #148](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148) Wave 3 · **today**
 
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
@@ -105,6 +105,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 - [hypershift-oadp-plugin #352](https://github.com/openshift/hypershift-oadp-plugin/pull/352) — Wave 3 (2026-12-22)
 - [oadp-operator #2586](https://github.com/openshift/oadp-operator/pull/2586) — Wave 3 (2026-12-22)
 - [velero-plugin-for-aws #203](https://github.com/openshift/velero-plugin-for-aws/pull/203) — Wave 3 (2026-12-22)
+- [velero-plugin-for-legacy-aws #148](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148) — Wave 3 (2026-12-22)
 - [velero-plugin-for-gcp #205](https://github.com/openshift/velero-plugin-for-gcp/pull/205) — Wave 3 (2026-12-22)
 
 <details>
@@ -112,7 +113,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-4/18 repos ready (22%) | 15 error(s) | :mailbox_with_mail: bot triggered 9 times, 33 opened prs, 27 merged prs
+4/18 repos ready (22%) | 15 error(s) | :mailbox_with_mail: bot triggered 10 times, 34 opened prs, 27 merged prs
 :construction: Velero v1.18.5 — 6/14 repos aligned
 :shield: 1 open CVE fix PR(s)
   • openshift/oadp-operator #2585 — fix(deps): Fix CVE-2026-97044
@@ -132,6 +133,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/openshift/oadp-operator/pull/2586
   • velero-plugin-for-aws #203 — Wave 3 (2026-12-22)
     https://github.com/openshift/velero-plugin-for-aws/pull/203
+  • velero-plugin-for-legacy-aws #148 — Wave 3 (2026-12-22)
+    https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148
   • velero-plugin-for-gcp #205 — Wave 3 (2026-12-22)
     https://github.com/openshift/velero-plugin-for-gcp/pull/205
 
