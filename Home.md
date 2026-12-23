@@ -87,35 +87,21 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-17/18 repos ready (94%) | 2 error(s) | :mailbox_with_mail: bot triggered 17 times, 45 opened prs, 44 merged prs
+18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 17 times, 45 opened prs, 45 merged prs
 
-:construction: Velero `v1.18.5` — 13/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
+:white_check_mark: Velero `v1.18.5` — all 14 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [velero-plugin-for-microsoft-azure #207](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/207) Wave 3 · **today**
-
-- :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
-
-**Open rebase PRs:**
-
-- [velero-plugin-for-microsoft-azure #207](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/207) — Wave 3 (2026-12-23)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-17/18 repos ready (94%) | 2 error(s) | :mailbox_with_mail: bot triggered 17 times, 45 opened prs, 44 merged prs
-:construction: Velero v1.18.5 — 13/14 repos aligned
+18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 17 times, 45 opened prs, 45 merged prs
+:white_check_mark: Velero v1.18.5 — all 14 repos aligned
 :white_check_mark: No open CVE fix PRs
-
-:construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (6/7)
-
-:memo: Open rebase PRs:
-  • velero-plugin-for-microsoft-azure #207 — Wave 3 (2026-12-23)
-    https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/207
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
@@ -192,6 +178,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 | Date | Score | Triggered | Opened | Merged |
 |------|-------|-----------|--------|--------|
+| 2026-12-23 | 18/18 repos ready (100%) | 17 | 45 | 45 |
 | 2026-10-20 | 18/18 repos ready (100%) | 2 | 4 | 4 |
 | 2026-10-14 | 18/18 repos ready (100%) | 4 | 18 | 18 |
 | 2026-10-12 | 18/18 repos ready (100%) | 1 | 0 | 0 |
