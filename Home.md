@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-8/19 repos ready (42%) | 15 error(s) | :mailbox_with_mail: bot triggered 14 times, 17 opened prs, 21 merged prs
+8/19 repos ready (42%) | 16 error(s) | :mailbox_with_mail: bot triggered 14 times, 17 opened prs, 21 merged prs
 
 :shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-3)
 
@@ -19,7 +19,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-8/19 repos ready (42%) | 15 error(s) | :mailbox_with_mail: bot triggered 14 times, 17 opened prs, 21 merged prs
+8/19 repos ready (42%) | 16 error(s) | :mailbox_with_mail: bot triggered 14 times, 17 opened prs, 21 merged prs
 :shield: 3 open CVE fix PR(s)
   • openshift/oadp-operator #2539 — fix(CVE-2026-116591): upgrade github.com/klauspost/compress v1.18.6 -> v1.20.2
     https://github.com/openshift/oadp-operator/pull/2539
@@ -42,7 +42,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.7](Rebase-Status-oadp-1.7)
 
-1/18 repos ready (5%) | 42 error(s) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 2 merged prs
+1/18 repos ready (5%) | 43 error(s) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 2 merged prs
 
 :construction: Velero `v1.19.0` — 0/14 repos aligned ([details](Rebase-Status-oadp-1.7#velero-tag-alignment))
 
@@ -65,7 +65,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.7*
-1/18 repos ready (5%) | 42 error(s) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 2 merged prs
+1/18 repos ready (5%) | 43 error(s) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 2 merged prs
 :construction: Velero v1.19.0 — 0/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -87,13 +87,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-14/18 repos ready (77%) | 5 error(s) | :mailbox_with_mail: bot triggered 15 times, 43 opened prs, 41 merged prs
+14/18 repos ready (77%) | 5 error(s) | :mailbox_with_mail: bot triggered 16 times, 44 opened prs, 41 merged prs
 
 :construction: Velero `v1.18.5` — 10/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-must-gather #192](https://github.com/openshift/oadp-must-gather/pull/192) Wave 5 · **today**
+> Latest PR: [oadp-cli #299](https://github.com/migtools/oadp-cli/pull/299) Wave 5 · **today**
 
 - :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
@@ -101,6 +101,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 **Open rebase PRs:**
 
 - [oadp-must-gather #192](https://github.com/openshift/oadp-must-gather/pull/192) — Wave 5 (2026-12-23)
+- [oadp-cli #299](https://github.com/migtools/oadp-cli/pull/299) — Wave 5 (2026-12-23)
 - [kubevirt-datamover-plugin #82](https://github.com/migtools/kubevirt-datamover-plugin/pull/82) — Wave 5 (2026-12-23)
 
 <details>
@@ -108,7 +109,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-14/18 repos ready (77%) | 5 error(s) | :mailbox_with_mail: bot triggered 15 times, 43 opened prs, 41 merged prs
+14/18 repos ready (77%) | 5 error(s) | :mailbox_with_mail: bot triggered 16 times, 44 opened prs, 41 merged prs
 :construction: Velero v1.18.5 — 10/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -119,6 +120,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 :memo: Open rebase PRs:
   • oadp-must-gather #192 — Wave 5 (2026-12-23)
     https://github.com/openshift/oadp-must-gather/pull/192
+  • oadp-cli #299 — Wave 5 (2026-12-23)
+    https://github.com/migtools/oadp-cli/pull/299
   • kubevirt-datamover-plugin #82 — Wave 5 (2026-12-23)
     https://github.com/migtools/kubevirt-datamover-plugin/pull/82
 
