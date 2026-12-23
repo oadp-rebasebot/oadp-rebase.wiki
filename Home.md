@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-8/19 repos ready (42%) | 15 error(s) | :mailbox_with_mail: bot triggered 14 times, 17 opened prs, 21 merged prs
+8/19 repos ready (42%) | 17 error(s) | :mailbox_with_mail: bot triggered 14 times, 17 opened prs, 21 merged prs
 
 :shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-dev#shield-open-cve-fix-prs-3)
 
@@ -19,7 +19,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-8/19 repos ready (42%) | 15 error(s) | :mailbox_with_mail: bot triggered 14 times, 17 opened prs, 21 merged prs
+8/19 repos ready (42%) | 17 error(s) | :mailbox_with_mail: bot triggered 14 times, 17 opened prs, 21 merged prs
 :shield: 3 open CVE fix PR(s)
   • openshift/oadp-operator #2539 — fix(CVE-2026-116591): upgrade github.com/klauspost/compress v1.18.6 -> v1.20.2
     https://github.com/openshift/oadp-operator/pull/2539
@@ -42,7 +42,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.7](Rebase-Status-oadp-1.7)
 
-1/18 repos ready (5%) | 42 error(s) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 2 merged prs
+1/18 repos ready (5%) | 43 error(s) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 2 merged prs
 
 :construction: Velero `v1.19.0` — 0/14 repos aligned ([details](Rebase-Status-oadp-1.7#velero-tag-alignment))
 
@@ -65,7 +65,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.7*
-1/18 repos ready (5%) | 42 error(s) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 2 merged prs
+1/18 repos ready (5%) | 43 error(s) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 2 merged prs
 :construction: Velero v1.19.0 — 0/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -87,42 +87,51 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-12/18 repos ready (66%) | 7 error(s) | :mailbox_with_mail: bot triggered 12 times, 38 opened prs, 36 merged prs
+13/18 repos ready (72%) | 6 error(s) | :mailbox_with_mail: bot triggered 12 times, 41 opened prs, 38 merged prs
 
-:construction: Velero `v1.18.5` — 8/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
+:construction: Velero `v1.18.5` — 10/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
-:white_check_mark: No open CVE fix PRs
+:shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-3)
 
-> Latest PR: [openshift-velero-plugin #526](https://github.com/openshift/openshift-velero-plugin/pull/526) Wave 4 · **today**
+> Latest PR: [kubevirt-datamover-controller #280](https://github.com/migtools/kubevirt-datamover-controller/pull/280) Wave 4 · **today**
 
 - :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
-- :construction: [Wave 4 — Downstream Controllers (2/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-24)
+- :construction: [Wave 4 — Downstream Controllers (3/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-34)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
 
 **Open rebase PRs:**
 
-- [openshift-velero-plugin #526](https://github.com/openshift/openshift-velero-plugin/pull/526) — Wave 4 (2026-12-23)
-- [kubevirt-datamover-controller #279](https://github.com/migtools/kubevirt-datamover-controller/pull/279) — Wave 4 (2026-12-23)
+- [openshift-velero-plugin #527](https://github.com/openshift/openshift-velero-plugin/pull/527) — Wave 4 (2026-12-23)
+- [kubevirt-datamover-controller #280](https://github.com/migtools/kubevirt-datamover-controller/pull/280) — Wave 4 (2026-12-23)
+- [oadp-vm-file-restore #131](https://github.com/migtools/oadp-vm-file-restore/pull/131) — Wave 4 (2026-12-23)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-12/18 repos ready (66%) | 7 error(s) | :mailbox_with_mail: bot triggered 12 times, 38 opened prs, 36 merged prs
-:construction: Velero v1.18.5 — 8/14 repos aligned
-:white_check_mark: No open CVE fix PRs
+13/18 repos ready (72%) | 6 error(s) | :mailbox_with_mail: bot triggered 12 times, 41 opened prs, 38 merged prs
+:construction: Velero v1.18.5 — 10/14 repos aligned
+:shield: 3 open CVE fix PR(s)
+  • openshift/openshift-velero-plugin #527 — fix(deps): Fix CVE-2026-85280
+    https://github.com/openshift/openshift-velero-plugin/pull/527
+  • migtools/kubevirt-datamover-controller #280 — fix(deps): Fix CVE-2026-85280, CVE-2026-37236
+    https://github.com/migtools/kubevirt-datamover-controller/pull/280
+  • migtools/oadp-vm-file-restore #131 — fix(deps): Fix CVE-2026-37236
+    https://github.com/migtools/oadp-vm-file-restore/pull/131
 
 :construction: Waves needing attention:
   • Wave 3 — Plugins and Operator (6/7)
-  • Wave 4 — Downstream Controllers (2/4)
+  • Wave 4 — Downstream Controllers (3/4)
   • Wave 5 — Final Dependents (0/3)
 
 :memo: Open rebase PRs:
-  • openshift-velero-plugin #526 — Wave 4 (2026-12-23)
-    https://github.com/openshift/openshift-velero-plugin/pull/526
-  • kubevirt-datamover-controller #279 — Wave 4 (2026-12-23)
-    https://github.com/migtools/kubevirt-datamover-controller/pull/279
+  • openshift-velero-plugin #527 — Wave 4 (2026-12-23)
+    https://github.com/openshift/openshift-velero-plugin/pull/527
+  • kubevirt-datamover-controller #280 — Wave 4 (2026-12-23)
+    https://github.com/migtools/kubevirt-datamover-controller/pull/280
+  • oadp-vm-file-restore #131 — Wave 4 (2026-12-23)
+    https://github.com/migtools/oadp-vm-file-restore/pull/131
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
