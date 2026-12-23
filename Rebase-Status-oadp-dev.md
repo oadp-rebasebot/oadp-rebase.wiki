@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-12-23 18:13 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-23 19:10 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **8/19 repos ready (42%)** | 15 errors
 
@@ -24,10 +24,10 @@ _Generated 2026-12-23 18:13 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-dev](https://github.com/migtools/kopia/tree/oadp-dev) | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-dev) | ✅ | [1.26.0](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | ✅ | [2026-12-23](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/konflux.Dockerfile) |
 
 **filebrowser**
+- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
+- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
-- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
-- :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
 - :x: upstream https://github.com/filebrowser/filebrowser:master has 49 commit(s) not in migtools/filebrowser:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
@@ -59,10 +59,10 @@ _Generated 2026-12-23 18:13 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :x: upstream https://github.com/kubevirt/kubevirt-velero-plugin:main has 16 commit(s) not in migtools/kubevirt-velero-plugin:main
 
 **velero-plugin-for-aws**
-- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2`: `v1.41.12` → `v1.48.0`
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/config`: `v1.32.17` → `v1.33.21`
-- :chart_with_downwards_trend: `github.com/aws/smithy-go`: `v1.27.1` → `v1.28.9`
+- :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2`: `v1.41.12` → `v1.48.0`
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/service/s3`: `v1.101.0` → `v1.116.0`
+- :chart_with_downwards_trend: `github.com/aws/smithy-go`: `v1.27.1` → `v1.28.9`
 - :x: upstream https://github.com/velero-io/velero-plugin-for-aws:main has 4 commit(s) not in openshift/velero-plugin-for-aws:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
@@ -304,6 +304,15 @@ _Generated 2026-12-23 18:13 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`e2c2dadcedcb`](https://github.com/openshift/oadp-operator/commit/e2c2dadcedcb4f0ebfefa6b76e18095f4bb9fb48) Add volumeattributesclasses to restore resource priorities
   - [`5e0ee42b01d8`](https://github.com/openshift/oadp-operator/commit/5e0ee42b01d8bd7c5f48ff9b59ae7e5d09e46b6a) Merge pull request #2579 from redhat-chai-bot/oadp-operator-add-volumeattributesclasses-restore-priority
   - [`d312bf9379dd`](https://github.com/openshift/oadp-operator/commit/d312bf9379ddf3c3717aec1dc4fa197305f91cbe) Merge pull request #2371 from Joeavaikath/worktree-allnamespaces-plan
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-dev): `35c7b5331189` → `a4f8eef617b9`
+  - [`6e205d2a7dd7`](https://github.com/openshift/restic/commit/6e205d2a7dd7fa8cf9eb78faa66064d33b8b1d3c) CVE fixes from velero
+  - [`8c4c3fbfe03e`](https://github.com/openshift/restic/commit/8c4c3fbfe03e831fe1e81bb8ec486aae94bfeabb) Merge pull request #42 from sseago/go-mod-cve
+  - [`356d18040ed4`](https://github.com/openshift/restic/commit/356d18040ed456a5ae70b0847dec53c8c87660dc) fix CVE-2026-33186
+  - [`179f18d3d9a1`](https://github.com/openshift/restic/commit/179f18d3d9a1a06081bdc5d3952a27f30d786277) using go 1.26
+  - [`e986314c2dfb`](https://github.com/openshift/restic/commit/e986314c2dfb2bac3986825402bbbd743b2711a8) Group all Go dependency updates in Dependabot
+  - [`21e781dec020`](https://github.com/openshift/restic/commit/21e781dec020ce840755c1ecdd86f42e673cc6ee) Merge pull request #63 from openshift/dependabot-group-go-deps
+  - [`06ef7dbbd8d4`](https://github.com/openshift/restic/commit/06ef7dbbd8d41c0c3340fb344a6e6df77241055d) ci: disable upstream tests workflow
+  - [`a4f8eef617b9`](https://github.com/openshift/restic/commit/a4f8eef617b9d278d6fa6ab011bbeca30044282f) Merge pull request #77 from kaovilai/ci/disable-tests-workflow-oadp-dev
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-dev): `20bfabbfc7a0` → `9484815ab194`
   - [`19af93f2b1b3`](https://github.com/migtools/kopia/commit/19af93f2b1b3a325f6c9221f1bcba2baa2c28cd9) refactor(ci): enable wsl_v5:return linter (#4975)
   - [`657fda216adc`](https://github.com/migtools/kopia/commit/657fda216adc67b1da98e488bf5938a9dd97b065) chore(ci): upgrade to golangci-lint 2.6.1 (#4973)
@@ -806,15 +815,6 @@ _Generated 2026-12-23 18:13 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`64ebde1d4a8e`](https://github.com/openshift/velero/commit/64ebde1d4a8ec19e73c33e0e6882a3017544f6fe) UPSTREAM: <drop>: update restic @ a4f8eef61 (branch oadp-dev)
   - [`44d2555c7ef2`](https://github.com/openshift/velero/commit/44d2555c7ef282dd192c33f14bf78b2694677894) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
   - [`ae5f22326f18`](https://github.com/openshift/velero/commit/ae5f22326f18d71875ac5cdaef2b21f47bf4c28c) Merge pull request #609 from oadp-rebasebot/rebase-bot-oadp-dev
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-dev): `35c7b5331189` → `a4f8eef617b9`
-  - [`6e205d2a7dd7`](https://github.com/openshift/restic/commit/6e205d2a7dd7fa8cf9eb78faa66064d33b8b1d3c) CVE fixes from velero
-  - [`8c4c3fbfe03e`](https://github.com/openshift/restic/commit/8c4c3fbfe03e831fe1e81bb8ec486aae94bfeabb) Merge pull request #42 from sseago/go-mod-cve
-  - [`356d18040ed4`](https://github.com/openshift/restic/commit/356d18040ed456a5ae70b0847dec53c8c87660dc) fix CVE-2026-33186
-  - [`179f18d3d9a1`](https://github.com/openshift/restic/commit/179f18d3d9a1a06081bdc5d3952a27f30d786277) using go 1.26
-  - [`e986314c2dfb`](https://github.com/openshift/restic/commit/e986314c2dfb2bac3986825402bbbd743b2711a8) Group all Go dependency updates in Dependabot
-  - [`21e781dec020`](https://github.com/openshift/restic/commit/21e781dec020ce840755c1ecdd86f42e673cc6ee) Merge pull request #63 from openshift/dependabot-group-go-deps
-  - [`06ef7dbbd8d4`](https://github.com/openshift/restic/commit/06ef7dbbd8d41c0c3340fb344a6e6df77241055d) ci: disable upstream tests workflow
-  - [`a4f8eef617b9`](https://github.com/openshift/restic/commit/a4f8eef617b9d278d6fa6ab011bbeca30044282f) Merge pull request #77 from kaovilai/ci/disable-tests-workflow-oadp-dev
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-dev): `ee868ce53043` → `21d9d57b7b5b`
