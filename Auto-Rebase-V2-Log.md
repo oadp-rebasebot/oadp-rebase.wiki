@@ -1,5 +1,21 @@
 # Auto Rebase Log
 
+## 2026-12-23T11:04:46Z
+
+**Run:** [#217](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/51315029548)
+**Triggered by:** akarol (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** false
+**Overall result:** failure
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `oadp-must-gather-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=75) | — |
+| `oadp-cli-oadp-1.6` | oadp-1.6 | deps-changed | ❌ Failed (rc=75) | — |
+| `kubevirt-datamover-plugin-oadp-1.6` | oadp-1.6 | deps-changed | ✅ Success | — |
+
+---
+
 ## 2026-12-23T10:49:12Z
 
 **Run:** [#216](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/51311928429)
