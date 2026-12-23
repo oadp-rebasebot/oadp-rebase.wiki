@@ -87,7 +87,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-6/18 repos ready (33%) | 13 error(s) | :mailbox_with_mail: bot triggered 10 times, 34 opened prs, 31 merged prs
+8/18 repos ready (44%) | 11 error(s) | :mailbox_with_mail: bot triggered 10 times, 34 opened prs, 32 merged prs
 
 :construction: Velero `v1.18.5` — 6/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
@@ -95,14 +95,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 > Latest PR: [velero-plugin-for-legacy-aws #148](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148) Wave 3 · **today**
 
-- :construction: [Wave 3 — Plugins and Operator (2/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-27)
+- :construction: [Wave 3 — Plugins and Operator (4/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-47)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
 
 **Open rebase PRs:**
 
 - [oadp-operator #2586](https://github.com/openshift/oadp-operator/pull/2586) — Wave 3 (2026-12-22)
-- [velero-plugin-for-aws #203](https://github.com/openshift/velero-plugin-for-aws/pull/203) — Wave 3 (2026-12-22)
 - [velero-plugin-for-legacy-aws #148](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148) — Wave 3 (2026-12-22)
 
 <details>
@@ -110,20 +109,18 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-6/18 repos ready (33%) | 13 error(s) | :mailbox_with_mail: bot triggered 10 times, 34 opened prs, 31 merged prs
+8/18 repos ready (44%) | 11 error(s) | :mailbox_with_mail: bot triggered 10 times, 34 opened prs, 32 merged prs
 :construction: Velero v1.18.5 — 6/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (2/7)
+  • Wave 3 — Plugins and Operator (4/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (0/3)
 
 :memo: Open rebase PRs:
   • oadp-operator #2586 — Wave 3 (2026-12-22)
     https://github.com/openshift/oadp-operator/pull/2586
-  • velero-plugin-for-aws #203 — Wave 3 (2026-12-22)
-    https://github.com/openshift/velero-plugin-for-aws/pull/203
   • velero-plugin-for-legacy-aws #148 — Wave 3 (2026-12-22)
     https://github.com/openshift/velero-plugin-for-legacy-aws/pull/148
 
