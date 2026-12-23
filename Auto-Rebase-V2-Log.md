@@ -1,5 +1,19 @@
 # Auto Rebase Log
 
+## 2026-12-23T13:28:01Z
+
+**Run:** [#219](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/51342651146)
+**Triggered by:** github-actions[bot] (workflow_dispatch)
+**Branches:** `oadp-1.6`
+**Dry run:** false
+**Overall result:** success
+
+| Target | Branch | Reason | Status | PR |
+|--------|--------|--------|--------|----|
+| `velero-plugin-for-microsoft-azure-oadp-1.6` | oadp-1.6 | upstream-changed | ✅ Success | — |
+
+---
+
 ## 2026-12-23T11:33:59Z
 
 **Run:** [#218](https://github.com/oadp-rebasebot/oadp-rebase/actions/runs/51320454505)
