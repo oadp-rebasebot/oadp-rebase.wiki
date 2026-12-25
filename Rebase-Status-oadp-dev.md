@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-12-25 02:16 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-12-25 03:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **8/19 repos ready (42%)** | 15 errors
 
@@ -60,9 +60,9 @@ _Generated 2026-12-25 02:16 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 **velero-plugin-for-aws**
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2`: `v1.41.12` → `v1.48.0`
-- :chart_with_downwards_trend: `github.com/aws/smithy-go`: `v1.27.1` → `v1.28.9`
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/config`: `v1.32.17` → `v1.33.21`
 - :chart_with_downwards_trend: `github.com/aws/aws-sdk-go-v2/service/s3`: `v1.101.0` → `v1.116.0`
+- :chart_with_downwards_trend: `github.com/aws/smithy-go`: `v1.27.1` → `v1.28.9`
 - :x: upstream https://github.com/velero-io/velero-plugin-for-aws:main has 4 commit(s) not in openshift/velero-plugin-for-aws:oadp-dev
 - :x: 4 direct deps downgraded vs upstream
 
